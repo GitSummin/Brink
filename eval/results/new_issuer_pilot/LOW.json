@@ -1,0 +1,421 @@
+{
+  "state": {
+    "ticker": "LOW",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "2d106d80-9fb4-4401-8035-995d89be9c25",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0000060667",
+    "filing_accession": "0000060667-26-000029",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-03-23",
+    "filing_primary_document": "low-20260130.htm",
+    "issuer_id": "0000060667",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0000060667-26-000029",
+      "form_label": "10-K",
+      "filed_at": "2026-03-23",
+      "report_date": "2026-01-30",
+      "raw": {
+        "primary_document": "low-20260130.htm",
+        "cik": "0000060667"
+      }
+    },
+    "d_value": 2350.0,
+    "cash_value": 982.0,
+    "cash_period_end": "2026-01-30",
+    "_balance_sheet_value": null,
+    "_maturity_value": 2350000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "2025_credit_agreement_0",
+        "label": "2025 Credit Agreement",
+        "resource_type": "revolving",
+        "description": "2025 Credit Agreement(revolving) 가용(미인출) 금액 미확인",
+        "query": "2025 Credit Agreement available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K '2025 Credit Agreement' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "2025",
+          "Credit Agreement"
+        ]
+      },
+      {
+        "name": "2023_credit_agreement_1",
+        "label": "2023 Credit Agreement",
+        "resource_type": "revolving",
+        "description": "2023 Credit Agreement(revolving) 가용(미인출) 금액 미확인",
+        "query": "2023 Credit Agreement available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K '2023 Credit Agreement' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "2023",
+          "Credit Agreement"
+        ]
+      },
+      {
+        "name": "364_day_unsecured_revolving_credit_agreement_2",
+        "label": "364-day Unsecured Revolving Credit Agreement",
+        "resource_type": "revolving",
+        "description": "364-day Unsecured Revolving Credit Agreement(revolving) 가용(미인출) 금액 미확인",
+        "query": "364-day Unsecured Revolving Credit Agreement available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K '364-day Unsecured Revolving Credit Agreement' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "364-day",
+          "Revolving"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "확인 안 됨",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 기말 총부채(= LongTermDebtNoncurrent + LongTermDebtCurrent) 태그 둘 다 없음",
+        "[XBRL] 기말 기준일을 확정할 수 없어 기초 잔액 조회 불가",
+        "[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 발행: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 상환: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)",
+        "[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "발행",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기타 조정",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.006762
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "e95807f9-89a8-4fdf-8b95-d69a123537b9",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0000060667-26-000029",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "0e7dc96c-f24b-488f-9b5d-ec7d81091cef",
+        "description": "현금성 자산",
+        "accession": "0000060667-26-000029",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "4d3753b0-1c72-493c-94c2-a20335bc3ec6",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000060667-26-000029",
+        "source": "full_text"
+      },
+      {
+        "span_id": "0f80829e-eb78-4bca-a931-2432b141b3b8",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000060667-26-000029",
+        "source": "full_text"
+      },
+      {
+        "span_id": "0efa8533-e598-4955-a43c-4dd1d303d5d6",
+        "description": "2025 Credit Agreement 가용액 (원문)",
+        "accession": "0000060667-26-000029",
+        "source": "full_text"
+      },
+      {
+        "span_id": "fa857893-57c1-4a06-936a-d0f413583e8b",
+        "description": "2025 Credit Agreement 가용액 (원문)",
+        "accession": "0000060667-26-000029",
+        "source": "full_text"
+      },
+      {
+        "span_id": "d74cee90-60d2-4e7d-8a4b-fea0cd1daa42",
+        "description": "2025 Credit Agreement 가용액 (원문)",
+        "accession": "0000060667-26-000029",
+        "source": "full_text"
+      },
+      {
+        "span_id": "ff9833f5-f7e2-469d-96a8-4e68ddf94287",
+        "description": "2023 Credit Agreement 가용액 (원문)",
+        "accession": "0000060667-26-000029",
+        "source": "full_text"
+      },
+      {
+        "span_id": "947e7030-baeb-45bf-8087-d2fd7c3337bf",
+        "description": "2023 Credit Agreement 가용액 (원문)",
+        "accession": "0000060667-26-000029",
+        "source": "full_text"
+      },
+      {
+        "span_id": "28313fef-c4dd-42e0-a447-45b5b66dda19",
+        "description": "2023 Credit Agreement 가용액 (원문)",
+        "accession": "0000060667-26-000029",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=2,350.0, 현금=982.0 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 3건 발견: '2025 Credit Agreement', '2023 Credit Agreement', '364-day Unsecured Revolving Credit Agreement'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "4d3753b0-1c72-493c-94c2-a20335bc3ec6",
+          "0f80829e-eb78-4bca-a931-2432b141b3b8"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 확인 안 됨",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 3건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 1368.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] '2025 Credit Agreement' 선택 — 세 후보 모두 'revolving' 유형으로 동일한 과거 이력(94% 반전율, 평균비용 $0.0031, π=306.3)을 가지고 있어 기대효용 측면에서 차이가 없습니다. 이런 동률 상황에서는 만기가 가장 가까운(또는 가장 최근에 체결되어 현재 가용 한도 변동 가능성이 가장 직접적으로 12개월 내 상환 의무와 연결되는) 시설부터 확인하는 것이 합리적입니다. 2025 Credit Agreement는 명칭상 가장 최근 또는 현재 유효한 주요 리볼빙 시설일 가능성이 높아, 가용(미인출) 금액을 확인하면 현금 982.0백만 달러에 더해 부족액 상한 1368.0백만 달러를 즉시 해소하거나 축소할 수 있는 핵심 변수입니다. 또한 동일 유형 조사 이력상 평균 2.9회 호출로 빠르게 결론을 낼 수 있어 조사 비용 대비 판정 반전 가능성이 가장 크다고 판단해 이를 최우선으로 선택합니다. 이후 결과에 따라 364일 리볼빙 및 2023 Credit Agreement도 순차적으로 확인할 수 있습니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[근거검증 통과] '2025 Credit Agreement' 원문 근거로 가용액 2.0 확인 (신뢰도 0.95)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "0efa8533-e598-4955-a43c-4dd1d303d5d6",
+          "fa857893-57c1-4a06-936a-d0f413583e8b",
+          "d74cee90-60d2-4e7d-8a4b-fea0cd1daa42"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "recompute",
+        "description": "1/3개 자원 반영 후 재계산 — 아직 미결 — 남은 미확인(2023 Credit Agreement, 364-day Unsecured Revolving Credit Agreement) 중 하나를 더 조사해야 판정을 확정할 수 있음",
+        "g_min": null,
+        "g_max": 1366.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "rank_unknowns",
+        "description": "[라운드 2] '2023 Credit Agreement' 선택 — 두 후보 모두 revolving 유형으로 과거 이력(93% 뒤집음, 평균비용 $0.0035, π=265.0)이 동일하여 기대효용 측면에서는 동률입니다. 이런 경우 조사 우선순위는 명목 규모가 크고 D(12개월 내 상환 의무, 2,350백만 달러) 대비 가용 한도 영향이 더 클 가능성이 높은 자산을 먼저 확인하는 것이 합리적입니다. 2023 Credit Agreement는 일반적으로 364일 한도보다 장기·대규모 시설로 설계되는 경우가 많아, 가용(미인출) 금액이 확인될 경우 현재 부족액 범위([-inf, 1366.0])를 임계값(τ=0) 아래로 끌어내려 판정을 반전시킬 잠재력이 더 크다고 판단됩니다. 또한 동일한 조사 비용과 호출 횟수 구조를 가지므로, 먼저 이 변수를 확인해 큰 폭의 범위 축소를 시도한 후 필요 시 364-day 시설을 추가 조사하는 순서가 비용 대비 효율적입니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "investigate",
+        "description": "[근거검증 통과] '2023 Credit Agreement' 원문 근거로 가용액 2,000.0 확인 (신뢰도 0.95)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "ff9833f5-f7e2-469d-96a8-4e68ddf94287",
+          "947e7030-baeb-45bf-8087-d2fd7c3337bf",
+          "28313fef-c4dd-42e0-a447-45b5b66dda19"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 10,
+        "stage": "recompute",
+        "description": "2/3개 자원 반영 후 재계산 — 남은 미확인(364-day Unsecured Revolving Credit Agreement)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -634.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 11,
+        "stage": "falsify_conclusion",
+        "description": "예산 소진 — 반증 탐색을 완료하지 못함 (기존 잠정 판정 유지, 미검증 표시)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 12,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: incomplete_budget)",
+        "g_min": null,
+        "g_max": -634.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 13,
+    "llm_calls_used": 7,
+    "cost_usd_used": 0.115588,
+    "pre_g_min": null,
+    "pre_g_max": 1368.0,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [
+      "364_day_unsecured_revolving_credit_agreement_2"
+    ],
+    "investigated_names": [
+      "2025_credit_agreement_0",
+      "2023_credit_agreement_1"
+    ],
+    "resolved_resources": {
+      "2025_credit_agreement_0": 2.0,
+      "2023_credit_agreement_1": 2000.0
+    },
+    "resolved_spans": {
+      "2025_credit_agreement_0": "0efa8533-e598-4955-a43c-4dd1d303d5d6",
+      "2023_credit_agreement_1": "ff9833f5-f7e2-469d-96a8-4e68ddf94287"
+    },
+    "resolved_resource_sources": {
+      "2025_credit_agreement_0": {
+        "accession": "0000060667-26-000029",
+        "as_of": "2026-03-23",
+        "period_end": "2026-01-30",
+        "primary_document": "low-20260130.htm"
+      },
+      "2023_credit_agreement_1": {
+        "accession": "0000060667-26-000029",
+        "as_of": "2026-03-23",
+        "period_end": "2026-01-30",
+        "primary_document": "low-20260130.htm"
+      }
+    },
+    "rank_round": 2,
+    "current_unknown_name": "2023_credit_agreement_1",
+    "current_unknown_reason": "두 후보 모두 revolving 유형으로 과거 이력(93% 뒤집음, 평균비용 $0.0035, π=265.0)이 동일하여 기대효용 측면에서는 동률입니다. 이런 경우 조사 우선순위는 명목 규모가 크고 D(12개월 내 상환 의무, 2,350백만 달러) 대비 가용 한도 영향이 더 클 가능성이 높은 자산을 먼저 확인하는 것이 합리적입니다. 2023 Credit Agreement는 일반적으로 364일 한도보다 장기·대규모 시설로 설계되는 경우가 많아, 가용(미인출) 금액이 확인될 경우 현재 부족액 범위([-inf, 1366.0])를 임계값(τ=0) 아래로 끌어내려 판정을 반전시킬 잠재력이 더 크다고 판단됩니다. 또한 동일한 조사 비용과 호출 횟수 구조를 가지므로, 먼저 이 변수를 확인해 큰 폭의 범위 축소를 시도한 후 필요 시 364-day 시설을 추가 조사하는 순서가 비용 대비 효율적입니다.",
+    "round_start_tool_calls_used": 10,
+    "round_start_llm_calls_used": 4,
+    "round_start_cost_usd_used": 0.060642,
+    "ready_for_recompute": true,
+    "final_g_min": null,
+    "final_g_max": -634.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 21812,
+    "output_tokens": 1599,
+    "falsification_status": "incomplete_budget",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T15:53:14.039017+00:00",
+    "commit": "c4049ec",
+    "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+  },
+  "company": "LOWES COMPANIES INC"
+}

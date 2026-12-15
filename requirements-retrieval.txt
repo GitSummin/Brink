@@ -1,0 +1,47 @@
+# Opt-in dependencies for hybrid retrieval: bge-m3 dense index
+# (app/retrieval/hybrid_index.py) + bge-reranker-v2-m3
+# (app/retrieval/reranker.py).
+#
+# Kept out of the main requirements.txt on purpose. Hybrid retrieval is
+# opt-in -- every production call site uses the BM25-only locate_sections,
+# and eval/hybrid_search_pilot.py is the sole importer of these packages.
+# torch + transformers add hundreds of MB, which would bloat the runtime
+# Docker image for a path nobody takes by default. Install both files only
+# if you need it:
+#     pip install -r requirements.txt -r requirements-retrieval.txt
+#
+# torch's +cpu wheels are not on the default PyPI index (verified), so the
+# index line below must come first.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.15.0+cpu
+sentence-transformers==6.3.0
+transformers==5.26.0
+tokenizers==0.23.3
+huggingface-hub==2.6.0
+safetensors==0.8.0
+scikit-learn==1.9.1
+hf-xet==1.8.0
+kernels==0.19.1
+
+# Transitive dependencies of torch / transformers / sentence-transformers,
+# pinned to the versions actually resolved in the dev venv.
+cloudpickle==3.1.3
+colorama==0.4.6
+filelock==4.2.4
+fsspec==2026.9.0
+joblib==1.6.0
+markdown-it-py==4.3.0
+MarkupSafe==3.0.4
+mdurl==0.1.2
+mpmath==1.3.0
+narwhals==2.30.0
+networkx==3.6.1
+regex==2026.12.6
+rich==15.0.0
+shellingham==1.5.4
+sympy==1.14.0
+threadpoolctl==3.8.0
+tomlkit==0.15.3
+tqdm==4.70.1
+typer==0.29.3

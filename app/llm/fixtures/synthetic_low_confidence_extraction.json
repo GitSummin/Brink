@@ -1,0 +1,17 @@
+{
+  "_comment": "합성(가상) 테스트 응답 — 고도화 3단계(신뢰도 인식 추출) 트리거 검증용. 실제 RRX 사례가 아님. RRX FY2025 10-K의 실제 가용액(1,500.0)을 그대로 재사용해 value_is_evidenced_in_text/facility_identity_plausible/단위 스케일 검사는 그대로 통과시키고, confidence만 0.6으로 낮춰 should_cross_check의 low_confidence 트리거만 단독으로 발동시키는 용도.",
+  "parsed": {
+    "facility_name": "2025 Revolving Facility",
+    "committed_amount": 1500.0,
+    "drawn_amount": 0.0,
+    "available_amount": 1500.0,
+    "maturity_date": null,
+    "currency": "USD",
+    "value_status": "disclosed",
+    "confidence": 0.6,
+    "ambiguity": {
+      "is_ambiguous": false,
+      "branches": []
+    }
+  }
+}

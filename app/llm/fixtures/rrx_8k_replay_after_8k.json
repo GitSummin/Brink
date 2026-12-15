@@ -1,0 +1,17 @@
+{
+  "_comment": "고정 테스트 응답 — 8-K 재생 '접수 후' 값. 실제 8-K(accession 0000082811-25-000220, filed 2025-11-25, Item 1.01) 원문 — '...(ii) an unsecured revolving line of credit...in an aggregate principal amount of up to $1,500,000,000, maturing on November 21, 2030...'. 실제 Claude(claude-haiku-4-5) 응답으로 검증: committed_amount=1,500,000,000(원문이 '$1,500.0 million'이 아니라 '$1,500,000,000' 전체 숫자로 표기되어 raw dollar로 추출됨 — replay_8k._to_millions가 /1e6 정규화), available_amount는 원문에 인출 현황이 명시되지 않아 null로 정직하게 남음(조작 없음) — replay_8k.py가 committed+drawn(미명시/0)로부터 파생(value_status='derived')해 사용. 입력 1,415/출력 210 토큰, $0.002465.",
+  "parsed": {
+    "facility_name": "Revolving Facility",
+    "committed_amount": 1500000000.0,
+    "drawn_amount": null,
+    "available_amount": null,
+    "maturity_date": "2030-11-21",
+    "currency": "USD",
+    "value_status": "disclosed",
+    "confidence": 0.95,
+    "ambiguity": {
+      "is_ambiguous": false,
+      "branches": []
+    }
+  }
+}

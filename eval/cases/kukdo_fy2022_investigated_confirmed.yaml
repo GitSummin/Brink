@@ -1,0 +1,33 @@
+case_id: kukdo_fy2022_investigated_confirmed
+issuer: "국도화학 (KukDo Chemical, 007690)"
+market: KR
+as_of: "2023-04-01"
+tau: 0.0
+task: investigate
+variant_of: kukdo_fy2022_pre_investigation_undetermined
+label_status: confirmed
+verified_via: real_call  # 실제 OpenDART 원문(document.xml)으로 약정한도/사용액 직접 확인
+expected_verdict: sufficiency_confirmed
+expected_g_min: -.inf
+expected_g_max: -19633.638762  # 40,364.761144 - 29,398.399906 - 30,600.0 — 블라인드 실행+
+  # 수기 재검산(2026-12-05)으로 수정: 기존 -19633.648745는 뺄셈 오기(원래 손계산 실수)
+inputs:
+  d_value: 40364.761144
+  cash_value: 29398.399906
+  resolved:
+    credit_line_availability: 30600.0  # 원화대출한도 약정한도 104,600,000 - 사용액 74,000,000(천원) -> 백만원
+currency: KRW
+unit: 백만원
+evidence:
+  - accession: "20230302000553"
+    form: "사업보고서"
+    filed_at: "2023-03-02"
+    period_end: "2022-12-31"
+    claim: >
+      "원화대출한도 / 신한은행 외 / 약정한도 104,600,000 / 사 용 액
+      74,000,000" (원문, 천원 단위) — 가용액 = 30,600,000천원 = 30,600.0백만원
+notes: >
+  kukdo_fy2022_pre_investigation_undetermined(조사 전, 미결)에서 신용한도
+  가용액을 실제 원문으로 확인해 충족확정으로 전환 — '조사가 실제로 판정을
+  바꾸는' 사례의 첫 real 예시(FY2023 케이스는 조사 전에도 이미 확정이라
+  이 전환을 보여주지 못함).

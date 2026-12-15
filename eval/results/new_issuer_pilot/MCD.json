@@ -1,0 +1,317 @@
+{
+  "state": {
+    "ticker": "MCD",
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "case_id": "242f6518-9dd4-456b-a97e-e315741d7434",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 14,
+    "max_llm_calls": 8,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0000063908",
+    "filing_accession": "0000063908-26-000035",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-24",
+    "filing_primary_document": "mcd-20251231.htm",
+    "issuer_id": "0000063908",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0000063908-26-000035",
+      "form_label": "10-K",
+      "filed_at": "2026-02-24",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "mcd-20251231.htm",
+        "cik": "0000063908"
+      }
+    },
+    "d_value": 0.0,
+    "cash_value": 774.0,
+    "d_tag": "LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths",
+    "d_value_anchor": 0.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": 725000000.0,
+    "_maturity_value": 0.0,
+    "credit_facility_candidates": [
+      {
+        "name": "commercial_paper_program_0",
+        "label": "Commercial Paper Program",
+        "resource_type": "other",
+        "description": "Commercial Paper Program(other) 가용(미인출) 금액 미확인",
+        "query": "Commercial Paper Program available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'Commercial Paper Program' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "commercial paper",
+          "$5.0 billion"
+        ]
+      },
+      {
+        "name": "committed_line_of_credit_agreement_1",
+        "label": "Committed Line of Credit Agreement",
+        "resource_type": "revolving",
+        "description": "Committed Line of Credit Agreement(revolving) 가용(미인출) 금액 미확인",
+        "query": "Committed Line of Credit Agreement available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'Committed Line of Credit Agreement' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "committed line of credit",
+          "$4.0 billion"
+        ]
+      },
+      {
+        "name": "board_authorized_borrowing_capacity_2",
+        "label": "Board-Authorized Borrowing Capacity",
+        "resource_type": "other",
+        "description": "Board-Authorized Borrowing Capacity(other) 가용(미인출) 금액 미확인",
+        "query": "Board-Authorized Borrowing Capacity available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'Board-Authorized Borrowing Capacity' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "borrowing capacity",
+          "$15.0 billion"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "Total debt obligations (long-term debt included in the Consolidated Balance Sheet)",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 채무 범위 불일치 — 기말은 ['LongTermDebtCurrent', 'LongTermDebtNoncurrent'], 기초는 ['LongTermDebtNoncurrent']만 보고(유동·비유동 재분류로 비교 범위 자체가 달라졌을 수 있음)",
+        "[원문] 기초 잔액: LLM이 인용한 구절이 원문에서 확인되지 않아 거부(환각 의심)",
+        "[원문] 기말 잔액: LLM이 인용한 구절이 원문에서 확인되지 않아 거부(환각 의심)",
+        "[원문] 발행: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 상환: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0000063908-26-000035"
+        },
+        {
+          "label": "발행",
+          "value": null,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0000063908-26-000035"
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0000063908-26-000035"
+        },
+        {
+          "label": "기타 조정",
+          "value": null,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0000063908-26-000035"
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0000063908-26-000035"
+        }
+      ],
+      "materiality_applied": false,
+      "flag": null,
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.013859
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [
+      "만기 스케줄 태그(1년 내 계약상 상환 원금)=0.0와 대차대조표 유동성 분류 태그=725,000,000.0가 100.0% 차이 — 두 수치는 서로 다른 측정 대상(계약 만기 vs GAAP 유동부채 분류)이므로 만기 스케줄 태그를 D(12개월 상환 의무)로 채택하고 이 불일치를 근거에 남긴다."
+    ],
+    "provenance": [
+      {
+        "span_id": "c1fdbfff-175c-4e64-b3cd-ddf98929500e",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0000063908-26-000035",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "145423b5-c707-4e5d-b624-ddcbdcd30ebd",
+        "description": "현금성 자산",
+        "accession": "0000063908-26-000035",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "370206c7-134a-487d-944f-abb12cfdeaf1",
+        "description": "대차대조표 유동성 분류 태그 (비교용)",
+        "accession": "0000063908-26-000035",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "f9175c5d-2410-47c6-a4a4-bda81057d731",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000063908-26-000035",
+        "source": "full_text"
+      },
+      {
+        "span_id": "2b3e8293-96f4-472c-a634-c8fce43a17fc",
+        "description": "반증 탐색: 10-Q 2026-11-06 신용시설 가용액 재확인",
+        "accession": "0000063908-26-000083",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=0.0, 현금=774.0 — 신용시설 가용액 아직 미확인 (아키타입: 현금풍부형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 3건 발견: 'Commercial Paper Program', 'Committed Line of Credit Agreement', 'Board-Authorized Borrowing Capacity'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "f9175c5d-2410-47c6-a4a4-bda81057d731"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: Total debt obligations (long-term debt included in the Consolidated Balance Sheet)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "check_constraints",
+        "description": "만기 스케줄 태그(1년 내 계약상 상환 원금)=0.0와 대차대조표 유동성 분류 태그=725,000,000.0가 100.0% 차이 — 두 수치는 서로 다른 측정 대상(계약 만기 vs GAAP 유동부채 분류)이므로 만기 스케줄 태그를 D(12개월 상환 의무)로 채택하고 이 불일치를 근거에 남긴다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "initial_solve",
+        "description": "미확인 자원 3건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -774.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "recompute",
+        "description": "0/3개 자원 반영 후 재계산 — 남은 미확인(Commercial Paper Program, Committed Line of Credit Agreement, Board-Authorized Borrowing Capacity)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -774.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "falsify_conclusion",
+        "description": "'10-Q 2026-11-06'이 D 태그(LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths)를 보고하지 않아 상환의무 증가 방향은 대조 불가 — 다른 태그로 대체 비교하지 않음(측정치가 달라짐)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": null,
+        "g_max": -774.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 10,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.0058779999999999995,
+    "pre_g_min": null,
+    "pre_g_max": -774.0,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "commercial_paper_program_0",
+      "committed_line_of_credit_agreement_1",
+      "board_authorized_borrowing_capacity_2"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -774.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 4018,
+    "output_tokens": 372,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "generated_at": "2026-12-11T02:29:05.834512+00:00",
+    "commit": "40b5f82",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0059)"
+  },
+  "company": "MCDONALDS CORP"
+}

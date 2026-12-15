@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}발행사 분석 — Brink{% endblock %}
+{% block extra_head %}
+<style>
+/* "새 발행사 분석" 탭 안의 시장(미국/한국) 선택 — cases.html의 시장
+   탭과 같은 .issuer-tab 패턴 재사용, 실행 폼 위에서 한 줄만 차지하도록
+   폭만 좁게 덮어쓴다. */
+.common-market-tabs { margin-bottom: 14px; }
+.common-market-tabs .issuer-tab { flex: 0 0 auto; min-width: 140px; text-align: center; }
+</style>
+{% endblock %}
+{% block content %}
+<div class="wrap" style="max-width: 980px;">
+  <div class="page-head">
+    <h1 class="page-title">발행사 차환 여력 분석</h1>
+    <p class="page-lede">발행사를 선택해 실행하면 최종 판정·부족액 범위·판정 근거를 바로 확인할 수 있습니다.<br class="br-lg">
+    상세 근거와 실행 로그는 펼쳐서 볼 수 있습니다.<br class="br-lg">
+    RRX·국도화학·Tupperware는 바로 실행해 볼 수 있고,<br class="br-lg">
+    <span class="nowrap">"새 발행사 분석"</span> 탭에서는 미국·한국의 임의 발행사를 직접 분석합니다.</p>
+    <p class="page-lede-sub">판정 방식이 궁금하시면 <a class="text-link" href="/methodology">분석 방법</a>에서 계산 과정과 네 단계 분석 절차를 확인하실 수 있습니다.</p>
+  </div>
+
+  <div class="issuer-tabs" id="issuer-tabs"></div>
+
+  {# 저장 결과를 보러 온 경우(?view=) 폼을 접어 결론이 먼저 보이게 한다 —
+     2026-12-15 실측에서 판정이 y1,106px(뷰포트 1,000px)에 있어 스크롤해야
+     결론이 보였다. 토글은 JS가 ?view= 진입에서만 켠다. #}
+  <button type="button" class="secondary" id="run-panel-toggle" style="display:none;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>다른 발행사 분석하기</button>
+
+  <div class="panel" id="run-panel">
+    <h2 id="run-panel-title"></h2>
+    <div class="sub" id="run-panel-sub"></div>
+    <div id="common-market-row"></div>
+    <div class="field-row" id="run-panel-fields"></div>
+    <div class="btn-row"><button id="run-btn"></button></div>
+    <div id="run-state-box"></div>
+  </div>
+
+  <div id="result-panel"></div>
+
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script src="/assets/js/analysis-common.js?v={{ commit or 'dev' }}"></script>
+<script src="/assets/js/analysis.js?v={{ commit or 'dev' }}"></script>
+{% endblock %}

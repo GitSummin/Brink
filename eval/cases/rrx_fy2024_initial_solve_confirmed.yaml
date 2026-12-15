@@ -1,0 +1,33 @@
+case_id: rrx_fy2024_initial_solve_confirmed
+issuer: RRX
+market: US
+as_of: "2025-03-01"  # FY2024 10-K 접수 직후
+tau: 0.0
+task: initial_solve  # 현금만으로 이미 덮여 신용시설 조사가 전혀 필요 없는 가장 단순한 경로
+variant_of: null
+label_status: confirmed
+verified_via: real_call  # 실제 EDGAR XBRL 조회로 검증(이번 세션)
+expected_verdict: sufficiency_confirmed
+expected_g_min: -.inf  # 실제 블라인드 실행+XBRL 검증(2026-12-05)으로 수정: 신용시설은
+  # 상한 공시 없음(LineOfCreditFacilityMaximumBorrowingCapacity 등 4개 태그 전부 None) —
+  # graph.py 설계 원칙("상한 미공시 시 미확인은 상한 없음")대로 g_min=-inf가 맞음.
+  # 기존 -388.5는 "미확인 변수를 solve에서 아예 뺀다"는 틀린 가정으로 손으로 적은 값.
+expected_g_max: -388.5
+inputs:
+  d_value: 5.0  # LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths(원 단위->백만달러)
+  cash_value: 393.5
+  resolved: {}
+  unresolved: []  # 신용시설을 몰라도 이미 확정 — 조사 자체가 발생하지 않음
+currency: USD
+unit: 백만 달러
+evidence:
+  - accession: "0000082811-25-000046"
+    form: 10-K
+    filed_at: "2025-02-21"
+    period_end: "2024-12-31"
+    claim: "D=$5.0 million(XBRL 태그), 현금=$393.5 million(XBRL 태그) — 신용시설 몰라도 이미 압도적으로 충족"
+notes: >
+  rrx_base_revolver_confirmed(FY2025, 접수일 2026-02-20)와는 다른 시점
+  (FY2024, 접수일 2025-02-21) — 같은 발행사지만 그 해는 D가 극히 작아
+  "조사 자체가 필요 없는" 가장 단순한 initial_solve 경로를 real 데이터로
+  보여준다.

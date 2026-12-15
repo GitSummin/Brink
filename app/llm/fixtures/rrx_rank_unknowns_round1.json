@@ -1,0 +1,7 @@
+{
+  "_comment": "고정 테스트 응답 — 라운드 1(두 후보 모두 미확인 상태). 2025 Revolving Facility($1,500M 한도 추정)가 2025 Term Facility($850M 한도)보다 한도가 크고 유동성 섹션에서 먼저 논의되어 판정 반전 가능성이 더 크다고 보고 우선 선택.",
+  "parsed": {
+    "selected_name": "revolving_facility_availability",
+    "reason": "2025 Revolving Facility는 2025 Term Facility보다 한도가 크고(최대 $1,500M vs $850M), 유동성 섹션에서 먼저 논의되어 가용액 확인 시 판정을 반전시킬 가능성이 더 크다. 먼저 조사한다."
+  }
+}

@@ -1,0 +1,616 @@
+{
+  "state": {
+    "ticker": "002790",
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "case_id": "c6a8fd1d-60f1-4d04-ae11-3c2aaf5c32b4",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 66,
+    "max_llm_calls": 60,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "00154462",
+    "filing_accession": "20260318000825",
+    "filing_form": "사업보고서 (2025.12)",
+    "filing_filed_at": "2026-03-18",
+    "issuer_id": "00154462",
+    "market": "kr-dart",
+    "filing_ref": {
+      "id": "20260318000825",
+      "form_label": "사업보고서 (2025.12)",
+      "filed_at": "2026-03-18",
+      "report_date": null,
+      "raw": {
+        "corp_code": "00154462",
+        "corp_name": "아모레퍼시픽홀딩스",
+        "stock_code": "002790"
+      }
+    },
+    "d_value": 256253.631834,
+    "cash_value": 596631.42227,
+    "d_tag": "단기차입금",
+    "d_value_anchor": 256253.631834,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": null,
+    "credit_facility_candidates": [
+      {
+        "name": "facility_0",
+        "label": "우리은행 파생한도",
+        "resource_type": "other",
+        "description": "우리은행 파생한도(other) 가용(미인출) 금액 미확인",
+        "query": "우리은행 파생한도 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '우리은행 파생한도' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "파생한도",
+          "우리은행"
+        ]
+      },
+      {
+        "name": "facility_1",
+        "label": "한국씨티은행 파생한도",
+        "resource_type": "other",
+        "description": "한국씨티은행 파생한도(other) 가용(미인출) 금액 미확인",
+        "query": "한국씨티은행 파생한도 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '한국씨티은행 파생한도' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "파생한도",
+          "씨티은행"
+        ]
+      },
+      {
+        "name": "sc_2",
+        "label": "SC은행 파생한도",
+        "resource_type": "other",
+        "description": "SC은행 파생한도(other) 가용(미인출) 금액 미확인",
+        "query": "SC은행 파생한도 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A 'SC은행 파생한도' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "파생한도",
+          "SC은행"
+        ]
+      },
+      {
+        "name": "facility_3",
+        "label": "우리은행 전자방식 외상매출채권담보대출",
+        "resource_type": "other",
+        "description": "우리은행 전자방식 외상매출채권담보대출(other) 가용(미인출) 금액 미확인",
+        "query": "우리은행 전자방식 외상매출채권담보대출 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '우리은행 전자방식 외상매출채권담보대출' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "외상매출채권담보대출",
+          "우리은행"
+        ]
+      },
+      {
+        "name": "l_c_4",
+        "label": "우리은행 L/C거래",
+        "resource_type": "letter_of_credit",
+        "description": "우리은행 L/C거래(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "우리은행 L/C거래 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '우리은행 L/C거래' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "L/C거래",
+          "우리은행"
+        ]
+      },
+      {
+        "name": "kdb_1_5",
+        "label": "KDB산업은행 운영자금대출1",
+        "resource_type": "other",
+        "description": "KDB산업은행 운영자금대출1(other) 가용(미인출) 금액 미확인",
+        "query": "KDB산업은행 운영자금대출1 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A 'KDB산업은행 운영자금대출1' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "운영자금대출",
+          "산업은행"
+        ]
+      },
+      {
+        "name": "facility_6",
+        "label": "우리은행 운영자금대출",
+        "resource_type": "other",
+        "description": "우리은행 운영자금대출(other) 가용(미인출) 금액 미확인",
+        "query": "우리은행 운영자금대출 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '우리은행 운영자금대출' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "운영자금대출",
+          "우리은행"
+        ]
+      },
+      {
+        "name": "kdb_2_7",
+        "label": "KDB산업은행 운영자금대출2",
+        "resource_type": "other",
+        "description": "KDB산업은행 운영자금대출2(other) 가용(미인출) 금액 미확인",
+        "query": "KDB산업은행 운영자금대출2 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A 'KDB산업은행 운영자금대출2' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "운영자금대출",
+          "산업은행"
+        ]
+      },
+      {
+        "name": "kdb_8",
+        "label": "KDB산업은행 일반자금대출",
+        "resource_type": "other",
+        "description": "KDB산업은행 일반자금대출(other) 가용(미인출) 금액 미확인",
+        "query": "KDB산업은행 일반자금대출 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A 'KDB산업은행 일반자금대출' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "일반자금대출",
+          "산업은행"
+        ]
+      },
+      {
+        "name": "kdb_9",
+        "label": "KDB산업은행 시설자금대출",
+        "resource_type": "other",
+        "description": "KDB산업은행 시설자금대출(other) 가용(미인출) 금액 미확인",
+        "query": "KDB산업은행 시설자금대출 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A 'KDB산업은행 시설자금대출' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "시설자금대출",
+          "산업은행"
+        ]
+      },
+      {
+        "name": "facility_10",
+        "label": "신한은행 기업운전일반대출",
+        "resource_type": "other",
+        "description": "신한은행 기업운전일반대출(other) 가용(미인출) 금액 미확인",
+        "query": "신한은행 기업운전일반대출 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '신한은행 기업운전일반대출' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "기업운전일반대출",
+          "신한은행"
+        ]
+      },
+      {
+        "name": "facility_11",
+        "label": "우리은행 기업운전일반대출",
+        "resource_type": "other",
+        "description": "우리은행 기업운전일반대출(other) 가용(미인출) 금액 미확인",
+        "query": "우리은행 기업운전일반대출 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '우리은행 기업운전일반대출' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "기업운전일반대출",
+          "우리은행"
+        ]
+      },
+      {
+        "name": "facility_12",
+        "label": "우리은행 당좌차월",
+        "resource_type": "other",
+        "description": "우리은행 당좌차월(other) 가용(미인출) 금액 미확인",
+        "query": "우리은행 당좌차월 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '우리은행 당좌차월' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "당좌차월",
+          "우리은행"
+        ]
+      },
+      {
+        "name": "keb_hana_bank_paris_branch_13",
+        "label": "KEB Hana Bank Paris Branch 당좌차월",
+        "resource_type": "other",
+        "description": "KEB Hana Bank Paris Branch 당좌차월(other) 가용(미인출) 금액 미확인",
+        "query": "KEB Hana Bank Paris Branch 당좌차월 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A 'KEB Hana Bank Paris Branch 당좌차월' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "당좌차월",
+          "KEB Hana"
+        ]
+      },
+      {
+        "name": "hang_seng_bank_14",
+        "label": "Hang Seng Bank 당좌차월 등",
+        "resource_type": "other",
+        "description": "Hang Seng Bank 당좌차월 등(other) 가용(미인출) 금액 미확인",
+        "query": "Hang Seng Bank 당좌차월 등 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A 'Hang Seng Bank 당좌차월 등' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "당좌차월",
+          "Hang Seng"
+        ]
+      },
+      {
+        "name": "citi_n_a_hong_kong_15",
+        "label": "CITI N. A HONG KONG 단기차입금",
+        "resource_type": "other",
+        "description": "CITI N. A HONG KONG 단기차입금(other) 가용(미인출) 금액 미확인",
+        "query": "CITI N. A HONG KONG 단기차입금 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A 'CITI N. A HONG KONG 단기차입금' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "단기차입금",
+          "CITI"
+        ]
+      },
+      {
+        "name": "mizuho_bank_ltd_16",
+        "label": "Mizuho Bank, Ltd 단기차입금",
+        "resource_type": "other",
+        "description": "Mizuho Bank, Ltd 단기차입금(other) 가용(미인출) 금액 미확인",
+        "query": "Mizuho Bank, Ltd 단기차입금 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A 'Mizuho Bank, Ltd 단기차입금' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "단기차입금",
+          "Mizuho"
+        ]
+      },
+      {
+        "name": "jpmorgan_chase_bank_china_company_limited_shanghai_branch_17",
+        "label": "JPMORGAN CHASE BANK (CHINA) COMPANY LIMITED SHANGHAI BRANCH 단기차입금",
+        "resource_type": "other",
+        "description": "JPMORGAN CHASE BANK (CHINA) COMPANY LIMITED SHANGHAI BRANCH 단기차입금(other) 가용(미인출) 금액 미확인",
+        "query": "JPMORGAN CHASE BANK (CHINA) COMPANY LIMITED SHANGHAI BRANCH 단기차입금 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A 'JPMORGAN CHASE BANK (CHINA) COMPANY LIMITED SHANGHAI BRANCH 단기차입금' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "단기차입금",
+          "JPMorgan"
+        ]
+      },
+      {
+        "name": "citibank_china_co_ltd_18",
+        "label": "Citibank (China) Co., Ltd. 단기차입금",
+        "resource_type": "other",
+        "description": "Citibank (China) Co., Ltd. 단기차입금(other) 가용(미인출) 금액 미확인",
+        "query": "Citibank (China) Co., Ltd. 단기차입금 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A 'Citibank (China) Co., Ltd. 단기차입금' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "단기차입금",
+          "Citibank China"
+        ]
+      },
+      {
+        "name": "dbs_bank_china_limited_19",
+        "label": "DBS Bank (China) Limited",
+        "resource_type": "other",
+        "description": "DBS Bank (China) Limited(other) 가용(미인출) 금액 미확인",
+        "query": "DBS Bank (China) Limited 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A 'DBS Bank (China) Limited' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "DBS Bank",
+          "China"
+        ]
+      },
+      {
+        "name": "citibank_europe_plc_20",
+        "label": "Citibank Europe PLC 단기차입금",
+        "resource_type": "other",
+        "description": "Citibank Europe PLC 단기차입금(other) 가용(미인출) 금액 미확인",
+        "query": "Citibank Europe PLC 단기차입금 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A 'Citibank Europe PLC 단기차입금' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "단기차입금",
+          "Citibank Europe"
+        ]
+      },
+      {
+        "name": "keb_hana_bank_paris_branch_21",
+        "label": "KEB Hana Bank Paris Branch 단기차입금",
+        "resource_type": "other",
+        "description": "KEB Hana Bank Paris Branch 단기차입금(other) 가용(미인출) 금액 미확인",
+        "query": "KEB Hana Bank Paris Branch 단기차입금 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A 'KEB Hana Bank Paris Branch 단기차입금' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "단기차입금",
+          "KEB Hana"
+        ]
+      },
+      {
+        "name": "citibank_n_a_sydney_branch_22",
+        "label": "Citibank N. A. Sydney Branch 단기차입금",
+        "resource_type": "other",
+        "description": "Citibank N. A. Sydney Branch 단기차입금(other) 가용(미인출) 금액 미확인",
+        "query": "Citibank N. A. Sydney Branch 단기차입금 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A 'Citibank N. A. Sydney Branch 단기차입금' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "단기차입금",
+          "Citibank Sydney"
+        ]
+      },
+      {
+        "name": "citibank_n_a_1_23",
+        "label": "Citibank N. A. 단기차입금1",
+        "resource_type": "other",
+        "description": "Citibank N. A. 단기차입금1(other) 가용(미인출) 금액 미확인",
+        "query": "Citibank N. A. 단기차입금1 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A 'Citibank N. A. 단기차입금1' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "단기차입금",
+          "Citibank N.A."
+        ]
+      },
+      {
+        "name": "dbs_bank_ltd_1_24",
+        "label": "DBS BANK LTD 단기차입금1",
+        "resource_type": "other",
+        "description": "DBS BANK LTD 단기차입금1(other) 가용(미인출) 금액 미확인",
+        "query": "DBS BANK LTD 단기차입금1 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A 'DBS BANK LTD 단기차입금1' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "단기차입금",
+          "DBS Bank"
+        ]
+      },
+      {
+        "name": "citibank_n_a_canadian_branch_25",
+        "label": "Citibank N. A. Canadian Branch 단기차입금",
+        "resource_type": "other",
+        "description": "Citibank N. A. Canadian Branch 단기차입금(other) 가용(미인출) 금액 미확인",
+        "query": "Citibank N. A. Canadian Branch 단기차입금 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A 'Citibank N. A. Canadian Branch 단기차입금' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "단기차입금",
+          "Citibank Canada"
+        ]
+      },
+      {
+        "name": "jp_morgan_chase_bank_26",
+        "label": "JP Morgan Chase Bank 단기차입금",
+        "resource_type": "other",
+        "description": "JP Morgan Chase Bank 단기차입금(other) 가용(미인출) 금액 미확인",
+        "query": "JP Morgan Chase Bank 단기차입금 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A 'JP Morgan Chase Bank 단기차입금' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "단기차입금",
+          "JPMorgan"
+        ]
+      },
+      {
+        "name": "citibank_n_a_2_27",
+        "label": "Citibank N. A. 단기차입금2",
+        "resource_type": "other",
+        "description": "Citibank N. A. 단기차입금2(other) 가용(미인출) 금액 미확인",
+        "query": "Citibank N. A. 단기차입금2 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A 'Citibank N. A. 단기차입금2' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "단기차입금",
+          "Citibank N.A."
+        ]
+      },
+      {
+        "name": "dbs_bank_ltd_2_28",
+        "label": "DBS BANK LTD 단기차입금2",
+        "resource_type": "other",
+        "description": "DBS BANK LTD 단기차입금2(other) 가용(미인출) 금액 미확인",
+        "query": "DBS BANK LTD 단기차입금2 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A 'DBS BANK LTD 단기차입금2' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "단기차입금",
+          "DBS Bank"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "장기차입금 합계(유동성 대체분 포함, 사채 제외)",
+      "source": "account_fact",
+      "reasons": [
+        "기말 장기차입금·유동성장기부채 계정 둘 다 없음"
+      ],
+      "basis": [
+        {
+          "label": "장기차입금",
+          "value": null,
+          "period_end": null,
+          "tag": "장기차입금",
+          "accession": null
+        },
+        {
+          "label": "유동성장기부채",
+          "value": null,
+          "period_end": null,
+          "tag": "유동성장기부채",
+          "accession": null
+        }
+      ],
+      "materiality_applied": false,
+      "flag": null,
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "50c9872b-3a89-473c-b7d3-f1ead8d1167f",
+        "description": "12개월 내 상환 원금 (대차대조표 유동성 분류 태그 — 만기 스케줄 태그 없음)",
+        "accession": "20260318000825",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "c52481d6-6354-4c0f-91d1-08441d4e4372",
+        "description": "현금성 자산",
+        "accession": "20260318000825",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "2d166c15-56d6-438c-a412-8b7562271132",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "20260318000825",
+        "source": "full_text"
+      },
+      {
+        "span_id": "854465d1-9ddc-4fe0-9c31-76e9c3f7a48d",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "20260318000825",
+        "source": "full_text"
+      },
+      {
+        "span_id": "94d13474-f064-4118-a698-4dc2e923e349",
+        "description": "반증 탐색: 분기보고서 (2026.09) 2026-11-16 신용시설 가용액 재확인",
+        "accession": "20261116001591",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=256,253.6, 현금=596,631.4 — 신용시설 가용액 아직 미확인 (아키타입: 현금풍부형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 29건 발견: '우리은행 파생한도', '한국씨티은행 파생한도', 'SC은행 파생한도', '우리은행 전자방식 외상매출채권담보대출', '우리은행 L/C거래', 'KDB산업은행 운영자금대출1', '우리은행 운영자금대출', 'KDB산업은행 운영자금대출2', 'KDB산업은행 일반자금대출', 'KDB산업은행 시설자금대출', '신한은행 기업운전일반대출', '우리은행 기업운전일반대출', '우리은행 당좌차월', 'KEB Hana Bank Paris Branch 당좌차월', 'Hang Seng Bank 당좌차월 등', 'CITI N. A HONG KONG 단기차입금', 'Mizuho Bank, Ltd 단기차입금', 'JPMORGAN CHASE BANK (CHINA) COMPANY LIMITED SHANGHAI BRANCH 단기차입금', 'Citibank (China) Co., Ltd. 단기차입금', 'DBS Bank (China) Limited', 'Citibank Europe PLC 단기차입금', 'KEB Hana Bank Paris Branch 단기차입금', 'Citibank N. A. Sydney Branch 단기차입금', 'Citibank N. A. 단기차입금1', 'DBS BANK LTD 단기차입금1', 'Citibank N. A. Canadian Branch 단기차입금', 'JP Morgan Chase Bank 단기차입금', 'Citibank N. A. 단기차입금2', 'DBS BANK LTD 단기차입금2'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "2d166c15-56d6-438c-a412-8b7562271132",
+          "854465d1-9ddc-4fe0-9c31-76e9c3f7a48d"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 장기차입금 합계(유동성 대체분 포함, 사채 제외)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 29건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -340377.790436,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "recompute",
+        "description": "0/29개 자원 반영 후 재계산 — 남은 미확인(우리은행 파생한도, 한국씨티은행 파생한도, SC은행 파생한도, 우리은행 전자방식 외상매출채권담보대출, 우리은행 L/C거래, KDB산업은행 운영자금대출1, 우리은행 운영자금대출, KDB산업은행 운영자금대출2, KDB산업은행 일반자금대출, KDB산업은행 시설자금대출, 신한은행 기업운전일반대출, 우리은행 기업운전일반대출, 우리은행 당좌차월, KEB Hana Bank Paris Branch 당좌차월, Hang Seng Bank 당좌차월 등, CITI N. A HONG KONG 단기차입금, Mizuho Bank, Ltd 단기차입금, JPMORGAN CHASE BANK (CHINA) COMPANY LIMITED SHANGHAI BRANCH 단기차입금, Citibank (China) Co., Ltd. 단기차입금, DBS Bank (China) Limited, Citibank Europe PLC 단기차입금, KEB Hana Bank Paris Branch 단기차입금, Citibank N. A. Sydney Branch 단기차입금, Citibank N. A. 단기차입금1, DBS BANK LTD 단기차입금1, Citibank N. A. Canadian Branch 단기차입금, JP Morgan Chase Bank 단기차입금, Citibank N. A. 단기차입금2, DBS BANK LTD 단기차입금2)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -340377.790436,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "falsify_conclusion",
+        "description": "[비교 불가] '분기보고서 (2026.09) 2026-11-16' 확인 — 추출값(2,000.0)이 기존 확정값(미확인)과 스케일이 맞지 않아 비교 불가 — 금액 크기로 단위를 추정하지 않음 (기존 잠정 판정 유지, 미검증 표시)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "94d13474-f064-4118-a698-4dc2e923e349"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: incomplete_evidence_error)",
+        "g_min": null,
+        "g_max": -340377.790436,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 11,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.018636,
+    "pre_g_min": null,
+    "pre_g_max": -340377.790436,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "facility_0",
+      "facility_1",
+      "sc_2",
+      "facility_3",
+      "l_c_4",
+      "kdb_1_5",
+      "facility_6",
+      "kdb_2_7",
+      "kdb_8",
+      "kdb_9",
+      "facility_10",
+      "facility_11",
+      "facility_12",
+      "keb_hana_bank_paris_branch_13",
+      "hang_seng_bank_14",
+      "citi_n_a_hong_kong_15",
+      "mizuho_bank_ltd_16",
+      "jpmorgan_chase_bank_china_company_limited_shanghai_branch_17",
+      "citibank_china_co_ltd_18",
+      "dbs_bank_china_limited_19",
+      "citibank_europe_plc_20",
+      "keb_hana_bank_paris_branch_21",
+      "citibank_n_a_sydney_branch_22",
+      "citibank_n_a_1_23",
+      "dbs_bank_ltd_1_24",
+      "citibank_n_a_canadian_branch_25",
+      "jp_morgan_chase_bank_26",
+      "citibank_n_a_2_27",
+      "dbs_bank_ltd_2_28"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -340377.790436,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 7101,
+    "output_tokens": 2307,
+    "falsification_status": "incomplete_evidence_error",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "generated_at": "2026-12-11T01:43:48.151385+00:00",
+    "commit": "51d02df",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0186)"
+  },
+  "company": "아모레퍼시픽홀딩스"
+}

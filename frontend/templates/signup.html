@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+{% block title %}회원가입 — Brink{% endblock %}
+{% block content %}
+<div class="wrap">
+  <div class="auth-card">
+    <h1>회원가입</h1>
+    <p class="sub">신규 발행사 분석을 실행하고 결과를 내 이력에 저장하려면 가입이 필요합니다. 기존 RRX 샘플과 분석 사례는 가입 없이도 확인할 수 있습니다.</p>
+    <form class="auth-form" id="signup-form" novalidate>
+      <div id="form-error-slot"></div>
+      <div class="field">
+        <label for="email">이메일</label>
+        <input type="email" id="email" name="email" required autocomplete="email" />
+        <div class="field-error" id="email-error"></div>
+      </div>
+      <div class="field">
+        <label for="display_name">이름(선택)</label>
+        <input type="text" id="display_name" name="display_name" autocomplete="name" />
+      </div>
+      <div class="field">
+        <label for="password">비밀번호(8자 이상)</label>
+        <input type="password" id="password" name="password" required autocomplete="new-password" minlength="8" />
+        <div class="field-error" id="password-error"></div>
+      </div>
+      <button type="submit" id="submit-btn">가입하기</button>
+      <p class="auth-consent">가입하면 <a href="/privacy">개인정보 처리방침</a>에 동의하는 것으로 봅니다.</p>
+    </form>
+    {# login.html과 동일 — next 안의 ?/&가 쿼리스트링을 깨뜨리지 않게 인코딩. #}
+    <div class="auth-switch">이미 계정이 있으신가요? <a href="/login{% if request.query_params.get('next') %}?next={{ request.query_params.get('next') | urlencode }}{% endif %}">로그인</a></div>
+  </div>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+const form = document.getElementById("signup-form");
+const submitBtn = document.getElementById("submit-btn");
+const next = new URLSearchParams(location.search).get("next") || "/";
+
+function clearErrors() {
+  document.getElementById("form-error-slot").innerHTML = "";
+  document.getElementById("email-error").textContent = "";
+  document.getElementById("password-error").textContent = "";
+}
+function showFormError(message) {
+  document.getElementById("form-error-slot").innerHTML = `<div class="form-error">${message}</div>`;
+}
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  clearErrors();
+
+  const email = document.getElementById("email").value.trim();
+  const password = document.getElementById("password").value;
+  const displayName = document.getElementById("display_name").value.trim();
+
+  let hasError = false;
+  if (!email || !email.includes("@")) {
+    document.getElementById("email-error").textContent = "올바른 이메일 형식이 아닙니다.";
+    hasError = true;
+  }
+  if (!password || password.length < 8) {
+    document.getElementById("password-error").textContent = "비밀번호는 최소 8자 이상이어야 합니다.";
+    hasError = true;
+  }
+  if (hasError) return;
+
+  submitBtn.disabled = true;
+  submitBtn.textContent = "처리 중...";
+  try {
+    const resp = await fetch("/api/auth/signup", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "X-Requested-With": "brink-fetch", "X-CSRF-Token": window.brinkCsrfToken() },
+      body: JSON.stringify({ email, password, display_name: displayName || null }),
+    });
+    const data = await resp.json().catch(() => ({}));
+    if (!resp.ok) throw new Error(data.detail || `가입에 실패했습니다(${resp.status}).`);
+    window.location.href = next;
+  } catch (err) {
+    showFormError(err.message);
+    submitBtn.disabled = false;
+    submitBtn.textContent = "가입하기";
+  }
+});
+</script>
+{% endblock %}

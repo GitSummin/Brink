@@ -1,0 +1,48 @@
+case_id: rrx_fy2024_quasi_debt_included
+issuer: RRX
+market: US
+as_of: "2025-03-01"
+tau: 0.0
+task: sweep_debt_like  # graph.py의 sweep_debt_like(발행사 비특정 공통 함수) 재사용 — 그리드의 RRX T1×sweep_debt_like 칸
+variant_of: rrx_fy2024_initial_solve_confirmed
+has_quasi_debt: true  # 실제로 준부채(공급망금융)가 존재하고 D에 반영됨 — rrx_quasi_debt_included(FY2025, $42.0M)와 짝을 이루는 FY2024 시점
+label_status: confirmed
+verified_via: real_call  # 실제 Claude(haiku-4.5) 호출로 검증(2026-12-06)
+expected_verdict: sufficiency_confirmed  # 현금(393.5)이 D(5.0)·D+준부채(46.0) 모두를 압도 — 반영 전후 판정 불변
+expected_g_min: -.inf
+expected_g_max: -347.5  # 46.0 - 393.5
+inputs:
+  d_value_pre_quasi_debt: 5.0
+  d_value: 46.0  # 5.0 + 41.0
+  cash_value: 393.5
+  resolved: {}
+  unresolved: []
+currency: USD
+unit: 백만 달러
+evidence:
+  - accession: "0000082811-25-000046"
+    form: 10-K
+    filed_at: "2025-02-21"
+    period_end: "2024-12-31"
+    claim: >
+      Supplier Finance Program(Bank of America) 롤포워드 — 기초 $60.8M +
+      신규 $169.7M - 정산 $189.5M = 기말 $41.0M, 매입채무(Accounts Payable)
+      분류. 같은 프로그램이 FY2025 10-K(rrx_quasi_debt_included)엔 기말
+      $42.0M로 이어짐(기초 $41.0M + 신규 $173.0M - 정산 $172.0M).
+notes: >
+  **rrx_quasi_debt_included(FY2025, $42.0M)와 짝을 이루는 FY2024 시점**:
+  같은 공급망금융 프로그램이 매년 롤포워드되는 것을 실제 두 시점(FY2024
+  $41.0M, FY2025 $42.0M)에서 확인했다 — 기말(FY2024)=기초(FY2025) 정합도
+  그대로 맞는다(두 케이스를 독립적으로 만들었는데 우연히 발견된 교차검증).
+
+  RRX T1(FY2024)은 현금(393.5)이 D(5.0)를 이미 크게 압도해 판정 자체는
+  준부채 반영 여부와 무관하게 sufficiency_confirmed로 불변이다(G_max
+  -388.5 → -347.5로 범위만 좁아짐) — rrx_quasi_debt_included와 같은
+  "반영되지만 판정은 안 바뀌는" 패턴.
+
+  **보고서 정정**: 이전 보고에서 "RRX의 남은 4칸(investigate/falsify/
+  sweep/dd)은 공시 근거 부족"이라고 뭉뚱그렸었는데, 재확인해보니 sweep_
+  debt_like는 실제로 real 데이터가 있었다(이 케이스) — "공시 근거 부족"
+  판정은 investigate 1칸에만 해당한다(현금이 D를 이미 덮어 조사 자체가
+  발생하지 않음, test_graph_engine.py의 기존 회귀 테스트로 확인됨). 자세한
+  재분류는 eval/cases/README.md 참고.

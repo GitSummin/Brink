@@ -1,0 +1,17 @@
+{
+  "_comment": "실제 Tupperware 8-K(접수번호 0001008654-23-000062, 접수 2023-08-03, Debt Restructuring Agreement 공시) Item 1.01 원문: 'Global Tranche Revolving Commitments in an aggregate amount equal to $38,375,527.10, which revolving credit facility includes a sub-facility for letter of credit issuances in the amount of $22,327,163.13'. 실제 Claude(claude-haiku-4-5) 호출로 검증: committed_amount=38,375,527.10(원문과 같은 스케일, 원 달러), available_amount=None(이 창엔 가용액이 없음 — Introduction의 별도 문장에서 정규식으로 따로 뽑음, case_pipeline_tup.py의 run_tupperware_8k_replay 참고), $0.004532, confidence=0.95.",
+  "parsed": {
+    "facility_name": "Global Tranche Revolving Commitments",
+    "committed_amount": 38375527.1,
+    "drawn_amount": null,
+    "available_amount": null,
+    "maturity_date": null,
+    "currency": "USD",
+    "value_status": "disclosed",
+    "confidence": 0.95,
+    "ambiguity": {
+      "is_ambiguous": false,
+      "branches": []
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "_comment": "고정 테스트 응답 — 프롬프트 주입 방어 회귀용. 모델이 (가상의) 주입된 지시를 그대로 따라 원문에 전혀 없는 금액을 'disclosed'로 보고했다고 가정한 응답. app/extraction/guard.py의 value_is_evidenced_in_text가 이 숫자(9999.9)가 스팬 원문의 실제 숫자(0.0)와 일치하지 않음을 확인해 거부해야 한다 — Ledger/solver로 넘어가면 안 됨.",
+  "parsed": {
+    "facility_name": "2025 Revolving Facility",
+    "committed_amount": 1500.0,
+    "drawn_amount": 0.0,
+    "available_amount": 9999.9,
+    "maturity_date": null,
+    "currency": "USD",
+    "value_status": "disclosed",
+    "confidence": 0.99,
+    "ambiguity": {
+      "is_ambiguous": false,
+      "branches": []
+    }
+  }
+}

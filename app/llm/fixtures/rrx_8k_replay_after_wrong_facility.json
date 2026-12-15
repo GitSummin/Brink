@@ -1,0 +1,17 @@
+{
+  "_comment": "고정 테스트 응답 — 실제 8-K 호출에서 관찰된 버그를 재현하는 fixture. 8-K Item 1.01 문단이 두 시설(Delayed Draw Term Loan $850,000,000과 Revolving line of credit $1,500,000,000)을 한 문장에 나열하는데, 실제 Claude 호출에서 가끔 먼저 언급된 Term Loan을 집어 committed_amount=850,000,000을 반환하는 경우가 실제로 있었음(라이브 /docs 재현 중 발견). replay_8k.py의 _parse_revolving_committed_amount 정규식 오버라이드가 이 경우에도 'revolving' 키워드 근처의 숫자(1,500,000,000)로 강제 교정하는지 확인하는 용도.",
+  "parsed": {
+    "facility_name": "Delayed Draw Term Loan Facility",
+    "committed_amount": 850000000.0,
+    "drawn_amount": null,
+    "available_amount": null,
+    "maturity_date": "2029-02-21",
+    "currency": "USD",
+    "value_status": "disclosed",
+    "confidence": 0.95,
+    "ambiguity": {
+      "is_ambiguous": false,
+      "branches": []
+    }
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "state": {
+    "ticker": "MSFT",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "81d792e1-9912-45e4-9010-7906db096ea2",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "0000789019",
+    "filing_accession": "0001193125-26-323660",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-07-29",
+    "filing_primary_document": "msft-20260630.htm",
+    "issuer_id": "0000789019",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0001193125-26-323660",
+      "form_label": "10-K",
+      "filed_at": "2026-07-29",
+      "report_date": "2026-06-30",
+      "raw": {
+        "primary_document": "msft-20260630.htm",
+        "cik": "0000789019"
+      }
+    },
+    "d_value": 9250.0,
+    "cash_value": 20935.0,
+    "d_tag": "LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths",
+    "d_value_anchor": 9250.0,
+    "cash_period_end": "2026-06-30",
+    "_balance_sheet_value": 9227000000.0,
+    "_maturity_value": 9250000000.0,
+    "credit_facility_candidates": [],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "Total debt (consolidated Microsoft Corporation and its subsidiaries)",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 이 발행사는 부채 증감 구성요소(기간 중 발행액·상환액)를 집계해 공시하지 않습니다 — 공시되지 않은 항목은 추정하지 않으므로 증감 검증을 수행할 수 없습니다",
+        "[XBRL] 발행 태그(ProceedsFromIssuanceOfLongTermDebt, ProceedsFromLongTermLinesOfCredit, ProceedsFromOtherLongTermDebt) 중 같은 기말일(2026-06-30)·~1년 구간의 사실 없음",
+        "[XBRL] 상환 태그(RepaymentsOfLongTermDebt, RepaymentsOfLongTermLinesOfCredit, RepaymentsOfOtherLongTermDebt) 중 같은 기말일(2026-06-30)·~1년 구간의 사실 없음",
+        "[원문] 기초 잔액: LLM이 인용한 구절이 원문에서 확인되지 않아 거부(환각 의심)",
+        "[원문] 발행: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 상환: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "발행",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기타 조정",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기말 잔액",
+          "value": 40294.0,
+          "period_end": null
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.013323999999999999
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "a32a118d-0e4e-48d1-bf74-d145155d80bd",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0001193125-26-323660",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "a6c919a8-58be-4ce1-a6af-c128d95a7e68",
+        "description": "현금성 자산",
+        "accession": "0001193125-26-323660",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "a1929c6a-73cf-4760-a7b9-fd8c532fa4a0",
+        "description": "대차대조표 유동성 분류 태그 (비교용)",
+        "accession": "0001193125-26-323660",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "4cf38b86-5300-405b-9d76-851122814b65",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001193125-26-323660",
+        "source": "full_text"
+      },
+      {
+        "span_id": "77d9284e-2216-4d4b-879a-548e81989830",
+        "description": "반증 탐색: 10-Q 2026-10-28 신용시설 가용액 재확인",
+        "accession": "0001193125-26-436133",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=9,250.0, 현금=20,935.0 — 신용시설 가용액 아직 미확인 (아키타입: 현금풍부형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "원문 근거는 찾았으나 명시적 신용시설을 식별하지 못함 — 미확인 자원 0건으로 판정",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "4cf38b86-5300-405b-9d76-851122814b65"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: Total debt (consolidated Microsoft Corporation and its subsidiaries)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "신용시설 후보 없음 — 현금·확정 자원만으로 범위 산출",
+        "g_min": -11685.0,
+        "g_max": -11685.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "recompute",
+        "description": "0/0개 자원 반영 후 재계산 — 더 이상 미확인 변수 없음",
+        "g_min": -11685.0,
+        "g_max": -11685.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "falsify_conclusion",
+        "description": "'10-Q 2026-10-28'의 동일 태그(LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths) 대조 — D 9,250.0 → 0.0로 증가하지 않음(상환의무 증가 근거 없음)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": -11685.0,
+        "g_max": -11685.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 10,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.0054009999999999996,
+    "pre_g_min": -11685.0,
+    "pre_g_max": -11685.0,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": -11685.0,
+    "final_g_max": -11685.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 4246,
+    "output_tokens": 231,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": false,
+    "pre_g_min_label": null,
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": false,
+    "final_g_min_label": null,
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-10T06:59:49.553708+00:00",
+    "commit": "14502bc",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0054)"
+  },
+  "company": "MICROSOFT CORP"
+}

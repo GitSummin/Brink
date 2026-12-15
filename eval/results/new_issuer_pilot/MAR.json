@@ -1,0 +1,344 @@
+{
+  "state": {
+    "ticker": "MAR",
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "case_id": "32a54930-d20f-43a8-866d-58fb18f0c102",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "0001048286",
+    "filing_accession": "0001048286-26-000007",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-10",
+    "filing_primary_document": "mar-20251231.htm",
+    "issuer_id": "0001048286",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0001048286-26-000007",
+      "form_label": "10-K",
+      "filed_at": "2026-02-10",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "mar-20251231.htm",
+        "cik": "0001048286"
+      }
+    },
+    "d_value": 1209.0,
+    "cash_value": 358.0,
+    "d_tag": "LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths",
+    "candidate_upper_bounds": {
+      "multicurrency_revolving_credit_agreement_0": 4500.0
+    },
+    "d_value_anchor": 1209.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": 1209000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "multicurrency_revolving_credit_agreement_0",
+        "label": "multicurrency revolving credit agreement",
+        "resource_type": "revolving",
+        "description": "multicurrency revolving credit agreement(revolving) 가용(미인출) 금액 미확인",
+        "query": "multicurrency revolving credit agreement available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'multicurrency revolving credit agreement' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "revolving",
+          "credit",
+          "multicurrency"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "확인 안 됨",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 기말 총부채(= LongTermDebtNoncurrent + LongTermDebtCurrent) 태그 둘 다 없음",
+        "[XBRL] 기말 기준일을 확정할 수 없어 기초 잔액 조회 불가",
+        "[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 발행: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 상환: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)",
+        "[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0001048286-26-000007"
+        },
+        {
+          "label": "발행",
+          "value": null,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0001048286-26-000007"
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0001048286-26-000007"
+        },
+        {
+          "label": "기타 조정",
+          "value": null,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0001048286-26-000007"
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0001048286-26-000007"
+        }
+      ],
+      "materiality_applied": false,
+      "flag": null,
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.015628
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "54a9c8e3-bc08-4427-ad57-93cd4ebd325c",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0001048286-26-000007",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "35781a10-a69d-4af1-af48-b73f67a6513d",
+        "description": "현금성 자산",
+        "accession": "0001048286-26-000007",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "9869cee1-793b-41b1-8978-5d26cadd2b49",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001048286-26-000007",
+        "source": "full_text"
+      },
+      {
+        "span_id": "9839e281-f6e7-4e15-ac27-13017db1137b",
+        "description": "multicurrency revolving credit agreement 가용액 (원문)",
+        "accession": "0001048286-26-000007",
+        "source": "full_text"
+      },
+      {
+        "span_id": "22e7c835-2b22-46aa-8fc7-5aef0b136610",
+        "description": "multicurrency revolving credit agreement 가용액 (원문)",
+        "accession": "0001048286-26-000007",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=1,209.0, 현금=358.0 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 1건 발견: 'multicurrency revolving credit agreement'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "9869cee1-793b-41b1-8978-5d26cadd2b49"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 확인 안 됨",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 1건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 851.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] 'multicurrency revolving credit agreement' 선택 — 현재 부족액 범위 [-inf, 851.0]가 미결 상태인 상황에서, multicurrency revolving credit agreement의 가용(미인출) 한도는 공시에서 직접 확인 가능한 항목으로 조사 비용이 낮다. 과거 이력상 이 유형('revolving')은 265건 중 173건(65%)에서 판정을 뒤집었고 평균 비용은 $0.0227로 매우 낮으며, π(뒤집은 비율/비용) 지표가 28.8로 매우 높아 비용 대비 효율이 발행사 아키타입 평균(23% 뒤집음, 비용 $0.0352)보다 훨씬 우수하다. 또한 가용 리볼빙 한도가 확인되면 유동성 보강 여력이 직접적으로 D(1,209.0백만)와 현금(358.0백만) 간 부족액 계산에 더해져 임계값 τ=0.0 대비 범위가 반전될 가능성이 크다. 따라서 이 변수를 최우선으로 조사하는 것이 타당하다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[추출 실패] 'multicurrency revolving credit agreement' 조사했으나 가용액을 특정하지 못함(value_status=unknown) — 다만 약정한도 4,500.0는 공시로 확인돼 이 자원의 상한으로 반영(가용액 ≤ 한도) — 남은 후보 없음(모두 확인), 근거 부족으로 미결 종료",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "9839e281-f6e7-4e15-ac27-13017db1137b",
+          "22e7c835-2b22-46aa-8fc7-5aef0b136610"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "draft_dd_question",
+        "description": "'multicurrency revolving credit agreement' 손익분기값 851.0 산출 — 실사 질의 1건 작성: 현재 multicurrency revolving credit agreement(revolving) 하에서 아직 인출되지 않은 가용 한도(미인출 금액)가 851.0 USD 이상입니까?",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "terminal",
+        "description": "공시된 약정한도를 미확인 자원의 상한으로 반영해 재계산 — 범위 [하한 미확정, 851.0] → [-3,649.0, 851.0], 판정 undetermined → undetermined",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "terminal",
+        "description": "최종 판정: undetermined (종료 사유: evidence_exhausted, 반증탐색: not_run)",
+        "g_min": -3649.0,
+        "g_max": 851.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 10,
+    "llm_calls_used": 4,
+    "cost_usd_used": 0.027846,
+    "pre_g_min": null,
+    "pre_g_max": 851.0,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [],
+    "investigated_names": [
+      "multicurrency_revolving_credit_agreement_0"
+    ],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 1,
+    "current_unknown_name": "multicurrency_revolving_credit_agreement_0",
+    "current_unknown_reason": "현재 부족액 범위 [-inf, 851.0]가 미결 상태인 상황에서, multicurrency revolving credit agreement의 가용(미인출) 한도는 공시에서 직접 확인 가능한 항목으로 조사 비용이 낮다. 과거 이력상 이 유형('revolving')은 265건 중 173건(65%)에서 판정을 뒤집었고 평균 비용은 $0.0227로 매우 낮으며, π(뒤집은 비율/비용) 지표가 28.8로 매우 높아 비용 대비 효율이 발행사 아키타입 평균(23% 뒤집음, 비용 $0.0352)보다 훨씬 우수하다. 또한 가용 리볼빙 한도가 확인되면 유동성 보강 여력이 직접적으로 D(1,209.0백만)와 현금(358.0백만) 간 부족액 계산에 더해져 임계값 τ=0.0 대비 범위가 반전될 가능성이 크다. 따라서 이 변수를 최우선으로 조사하는 것이 타당하다.",
+    "round_start_tool_calls_used": 7,
+    "round_start_llm_calls_used": 1,
+    "round_start_cost_usd_used": 0.002586,
+    "ready_for_recompute": false,
+    "_route_after_investigate": "draft_dd_question",
+    "dd_question": {
+      "computable": true,
+      "decisive_variable": "multicurrency_revolving_credit_agreement_0",
+      "decisive_variable_label": "multicurrency revolving credit agreement",
+      "question_text": "현재 multicurrency revolving credit agreement(revolving) 하에서 아직 인출되지 않은 가용 한도(미인출 금액)가 851.0 USD 이상입니까?",
+      "breakeven_value": 851.0,
+      "if_yes": "가용 한도가 851.0 USD 이상으로 확인될 경우, 해당 손익분기 기준을 충족하는 것으로 판정되어 차환 위험이 해당 항목에 한해 완화된 것으로 평가합니다.",
+      "if_no": "가용 한도가 851.0 USD 미만인 경우, 손익분기 기준을 충족하지 못하는 것으로 판정되어 차환 위험이 완화되지 않은 것으로 평가되며 추가 검토 또는 보완 조치가 필요합니다.",
+      "required_data": [
+        "최신 10-Q 'multicurrency revolving credit agreement' 가용액 공시, 또는 발행사 IR 확인 회신"
+      ],
+      "basis": [
+        {
+          "figure": "D (12개월 내 상환 의무)",
+          "value": 1209.0,
+          "as_of": "2026-02-10",
+          "accession": "0001048286-26-000007"
+        },
+        {
+          "figure": "현금성 자산",
+          "value": 358.0,
+          "as_of": "2026-02-10",
+          "accession": "0001048286-26-000007"
+        }
+      ]
+    },
+    "final_g_min": -3649.0,
+    "final_g_max": 851.0,
+    "final_verdict": "undetermined",
+    "terminal_reason": "evidence_exhausted",
+    "model_id": "claude-sonnet-5",
+    "input_tokens": 9990,
+    "output_tokens": 1072,
+    "falsification_status": "not_run",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": false,
+    "final_g_min_label": null,
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "generated_at": "2026-12-11T02:03:30.624239+00:00",
+    "commit": "51d02df",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0278)"
+  },
+  "company": "MARRIOTT INTERNATIONAL INC /MD/"
+}

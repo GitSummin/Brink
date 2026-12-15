@@ -1,0 +1,53 @@
+﻿ticker,company,name_source,cik,fiscal_year_end,form,accession,filed,primary_document,filing_url,accession_status
+MSFT,MICROSOFT CORP,SEC companyfacts entityName,0000789019,2026-06-30,10-K,0001193125-26-323660,2026-07-29,,https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/,수집 시 기록
+XOM,Exxon Mobil Corporation,SEC companyfacts entityName,0000034088,2025-12-31,10-K,0000034088-26-000045,2026-02-18,,https://www.sec.gov/Archives/edgar/data/34088/000003408826000045/,수집 시 기록
+ABBV,AbbVie Inc.,SEC companyfacts entityName,0001551152,2025-12-31,10-K,0001551152-26-000008,2026-02-20,abbv-20251231.htm,https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm,수집 시 기록
+KO,COCA COLA CO,SEC companyfacts entityName,0000021344,2025-12-31,10-K,0001628280-26-010047,2026-02-20,,https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/,수집 시 기록
+ORCL,ORACLE CORP,SEC companyfacts entityName,0001341439,2026-05-31,10-K,0001193125-26-277521,2026-06-22,,https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/,수집 시 기록
+INTC,Intel Corporation,SEC companyfacts entityName,0000050863,2025-12-27,10-K,0000050863-26-000011,2026-01-23,,https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/,수집 시 기록
+AMGN,Amgen Inc.,SEC companyfacts entityName,0000318154,2025-12-31,10-K,0000318154-26-000010,2026-02-13,,https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/,수집 시 기록
+DIS,WALT DISNEY CO/,SEC companyfacts entityName,0001744489,2025-09-27,10-K,0001744489-25-000155,2025-11-13,dis-20250927.htm,https://www.sec.gov/Archives/edgar/data/1744489/000174448925000155/dis-20250927.htm,수집 시 기록
+PEP,PEPSICO INC,SEC companyfacts entityName,0000077476,2025-12-27,10-K,0000077476-26-000007,2026-02-03,,https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/,수집 시 기록
+VZ,Verizon Communications Inc.,SEC companyfacts entityName,0000732712,2025-12-31,10-K,0000732712-26-000007,2026-02-17,vz-20251231.htm,https://www.sec.gov/Archives/edgar/data/732712/000073271226000007/vz-20251231.htm,수집 시 기록
+MCD,McDONALD'S CORPORATION,SEC companyfacts entityName,0000063908,2025-12-31,10-K,0000063908-26-000035,2026-02-24,mcd-20251231.htm,https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm,수집 시 기록
+UNP,UNION PACIFIC CORP,SEC companyfacts entityName,0000100885,2025-12-31,10-K,0000100885-26-000037,2026-02-06,unp-20251231.htm,https://www.sec.gov/Archives/edgar/data/100885/000010088526000037/unp-20251231.htm,수집 시 기록
+NEE,NEXTERA ENERGY INC,SEC companyfacts entityName,0000753308,2025-12-31,10-K,0000753308-26-000015,2026-02-13,nee-20251231.htm,https://www.sec.gov/Archives/edgar/data/753308/000075330826000015/nee-20251231.htm,수집 시 기록
+PFE,PFIZER INC,SEC companyfacts entityName,0000078003,2025-12-31,10-K,0000078003-26-000026,2026-02-26,pfe-20251231.htm,https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/pfe-20251231.htm,수집 시 기록
+T,AT&T INC.,SEC companyfacts entityName,0000732717,2025-12-31,10-K,0000732717-26-000120,2026-02-09,,https://www.sec.gov/Archives/edgar/data/732717/000073271726000120/,수집 시 기록
+BA,THE BOEING COMPANY,SEC companyfacts entityName,0000012927,2025-12-31,10-K,0001628280-26-004357,2026-01-30,,https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/,수집 시 기록
+MO,"Altria Group, Inc.",SEC companyfacts entityName,0000764180,2025-12-31,10-K,0000764180-26-000017,2026-02-25,,https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/,수집 시 기록
+BMY,BRISTOL-MYERS SQUIBB COMPANY,SEC companyfacts entityName,0000014272,2025-12-31,10-K,0000014272-26-000004,2026-02-11,,https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/,수집 시 기록
+LOW,LOWES COMPANIES INC,SEC companyfacts entityName,0000060667,2026-01-30,10-K,0000060667-26-000029,2026-03-23,low-20260130.htm,https://www.sec.gov/Archives/edgar/data/60667/000006066726000029/low-20260130.htm,수집 시 기록
+SBUX,Starbucks Corporation,SEC companyfacts entityName,0000829224,2025-09-28,10-K,0000829224-25-000114,2025-11-14,,https://www.sec.gov/Archives/edgar/data/829224/000082922425000114/,수집 시 기록
+CVS,CVS HEALTH Corp,SEC companyfacts entityName,0000064803,2025-12-31,10-K,0000064803-26-000010,2026-02-10,,https://www.sec.gov/Archives/edgar/data/64803/000006480326000010/,수집 시 기록
+MAR,MARRIOTT INTERNATIONAL INC /MD/,SEC companyfacts entityName,0001048286,2025-12-31,10-K,0001048286-26-000007,2026-02-10,mar-20251231.htm,https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/mar-20251231.htm,수집 시 기록
+DUK,Duke Energy CORP,SEC companyfacts entityName,0001326160,2025-12-31,10-K,0001326160-26-000014,2026-02-26,duk-20251231.htm,https://www.sec.gov/Archives/edgar/data/1326160/000132616026000014/duk-20251231.htm,수집 시 기록
+HCA,"HCA Healthcare, Inc.",SEC companyfacts entityName,0000860730,2025-12-31,10-K,0001193125-26-044769,2026-02-10,hca-20251231.htm,https://www.sec.gov/Archives/edgar/data/860730/000119312526044769/hca-20251231.htm,수집 시 기록
+WMB,"WILLIAMS COMPANIES, INC.",SEC companyfacts entityName,0000107263,2025-12-31,10-K,0000107263-26-000006,2026-02-24,wmb-20251231.htm,https://www.sec.gov/Archives/edgar/data/107263/000010726326000006/wmb-20251231.htm,수집 시 기록
+FCX,Freeport-McMoRan Inc.,SEC companyfacts entityName,0000831259,2025-12-31,10-K,0000831259-26-000012,2026-02-13,,https://www.sec.gov/Archives/edgar/data/831259/000083125926000012/,수집 시 기록
+CMCSA,Comcast Corporation,통칭(수집 시 entityName 미보관),0001166691,2025-12-31,10-K,,,,,미보관 → code/01_fetch_xbrl.py 실행 시 채움
+CHTR,"Charter Communications, Inc.",통칭(수집 시 entityName 미보관),0001091667,2025-12-31,10-K,0001091667-26-000017,,chtr-20251231.htm,https://www.sec.gov/Archives/edgar/data/1091667/000109166726000017/chtr-20251231.htm,수집 시 기록
+LUMN,"Lumen Technologies, Inc.",통칭(수집 시 entityName 미보관),0000018926,2025-12-31,10-K,,,,,미보관 → code/01_fetch_xbrl.py 실행 시 채움
+KHC,The Kraft Heinz Company,통칭(수집 시 entityName 미보관),0001637459,2025-12-27,10-K,,,,,미보관 → code/01_fetch_xbrl.py 실행 시 채움
+DLTR,"Dollar Tree, Inc.",통칭(수집 시 entityName 미보관),0000935703,2026-01-31,10-K,,,,,미보관 → code/01_fetch_xbrl.py 실행 시 채움
+M,"Macy's, Inc.",통칭(수집 시 entityName 미보관),0000794367,2026-01-31,10-K,,,,,미보관 → code/01_fetch_xbrl.py 실행 시 채움
+KSS,Kohl's Corporation,통칭(수집 시 entityName 미보관),0000885639,2026-01-31,10-K,,,,,미보관 → code/01_fetch_xbrl.py 실행 시 채움
+CCL,Carnival Corporation,통칭(수집 시 entityName 미보관),0000815097,2025-11-30,10-K,0000815097-26-000007,,ccl-20251130.htm,https://www.sec.gov/Archives/edgar/data/815097/000081509726000007/ccl-20251130.htm,수집 시 기록
+RCL,Royal Caribbean Cruises Ltd.,통칭(수집 시 entityName 미보관),0000884887,2025-12-31,10-K,0000884887-26-000007,,rcl-20251231.htm,https://www.sec.gov/Archives/edgar/data/884887/000088488726000007/rcl-20251231.htm,수집 시 기록
+NCLH,Norwegian Cruise Line Holdings Ltd.,통칭(수집 시 entityName 미보관),0001513761,2025-12-31,10-K,0001104659-26-022067,,nclh-20251231x10k.htm,https://www.sec.gov/Archives/edgar/data/1513761/000110465926022067/nclh-20251231x10k.htm,수집 시 기록
+AAL,American Airlines Group Inc.,통칭(수집 시 entityName 미보관),0000006201,2025-12-31,10-K,0000006201-26-000014,,aal-20251231.htm,https://www.sec.gov/Archives/edgar/data/6201/000000620126000014/aal-20251231.htm,수집 시 기록
+UAL,"United Airlines Holdings, Inc.",통칭(수집 시 entityName 미보관),0000100517,2025-12-31,10-K,,,,,미보관 → code/01_fetch_xbrl.py 실행 시 채움
+DAL,"Delta Air Lines, Inc.",통칭(수집 시 entityName 미보관),0000027904,2025-12-31,10-K,,,,,미보관 → code/01_fetch_xbrl.py 실행 시 채움
+HLT,Hilton Worldwide Holdings Inc.,통칭(수집 시 entityName 미보관),0001585689,2025-12-31,10-K,,,,,미보관 → code/01_fetch_xbrl.py 실행 시 채움
+OXY,Occidental Petroleum Corporation,통칭(수집 시 entityName 미보관),0000797468,2025-12-31,10-K,,,,,미보관 → code/01_fetch_xbrl.py 실행 시 채움
+DVN,Devon Energy Corporation,통칭(수집 시 entityName 미보관),0001090012,2025-12-31,10-K,0001193125-26-056485,,dvn-20251231.htm,https://www.sec.gov/Archives/edgar/data/1090012/000119312526056485/dvn-20251231.htm,수집 시 기록
+KMI,"Kinder Morgan, Inc.",통칭(수집 시 entityName 미보관),0001506307,2025-12-31,10-K,0001506307-26-000011,,kmi-20251231.htm,https://www.sec.gov/Archives/edgar/data/1506307/000150630726000011/kmi-20251231.htm,수집 시 기록
+VTRS,Viatris Inc.,통칭(수집 시 entityName 미보관),0001792044,2025-12-31,10-K,0001792044-26-000013,,vtrs-20251231.htm,https://www.sec.gov/Archives/edgar/data/1792044/000179204426000013/vtrs-20251231.htm,수집 시 기록
+BAX,Baxter International Inc.,통칭(수집 시 entityName 미보관),0000010456,2025-12-31,10-K,,,,,미보관 → code/01_fetch_xbrl.py 실행 시 채움
+RRX,Regal Rexnord Corporation,통칭(수집 시 entityName 미보관),0000082811,2025-12-31,10-K,0000082811-26-000054,,rbc-20251231.htm,https://www.sec.gov/Archives/edgar/data/82811/000008281126000054/rbc-20251231.htm,수집 시 기록
+STZ,"Constellation Brands, Inc.",통칭(수집 시 entityName 미보관),0000016918,2026-02-28,10-K,0000016918-26-000011,,stz-20260228.htm,https://www.sec.gov/Archives/edgar/data/16918/000001691826000011/stz-20260228.htm,수집 시 기록
+NWL,Newell Brands Inc.,통칭(수집 시 entityName 미보관),0000814453,2025-12-31,10-K,,,,,미보관 → code/01_fetch_xbrl.py 실행 시 채움
+WHR,Whirlpool Corporation,통칭(수집 시 entityName 미보관),0000106640,2025-12-31,10-K,0000106640-26-000009,,whr-20251231.htm,https://www.sec.gov/Archives/edgar/data/106640/000010664026000009/whr-20251231.htm,수집 시 기록
+GT,The Goodyear Tire & Rubber Company,통칭(수집 시 entityName 미보관),0000042582,2025-12-31,10-K,0001628280-26-006708,,gt-20251231.htm,https://www.sec.gov/Archives/edgar/data/42582/000162828026006708/gt-20251231.htm,수집 시 기록
+AA,Alcoa Corporation,통칭(수집 시 entityName 미보관),0001675149,2025-12-31,10-K,,,,,미보관 → code/01_fetch_xbrl.py 실행 시 채움
+CLF,Cleveland-Cliffs Inc.,통칭(수집 시 entityName 미보관),0000764065,2025-12-31,10-K,,,,,미보관 → code/01_fetch_xbrl.py 실행 시 채움

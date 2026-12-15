@@ -1,0 +1,356 @@
+{
+  "state": {
+    "ticker": "SLG",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "a8bf51ec-6f57-4272-b417-5cda3dd0f0ec",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0001040971",
+    "filing_accession": "0001628280-26-008669",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-17",
+    "filing_primary_document": "slg-20251231.htm",
+    "issuer_id": "0001040971",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0001628280-26-008669",
+      "form_label": "10-K",
+      "filed_at": "2026-02-17",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "slg-20251231.htm",
+        "cik": "0001040971"
+      }
+    },
+    "d_value": 655.148,
+    "cash_value": 155.747,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": 655148000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "2021_credit_facility_revolving_credit_facility_0",
+        "label": "2021 credit facility - Revolving Credit Facility",
+        "resource_type": "revolving",
+        "description": "2021 credit facility - Revolving Credit Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "2021 credit facility - Revolving Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K '2021 credit facility - Revolving Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "revolving",
+          "2021 credit",
+          "facility"
+        ]
+      },
+      {
+        "name": "2021_credit_facility_term_loans_1",
+        "label": "2021 credit facility - Term Loans",
+        "resource_type": "term_loan",
+        "description": "2021 credit facility - Term Loans(term_loan) 가용(미인출) 금액 미확인",
+        "query": "2021 credit facility - Term Loans available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K '2021 credit facility - Term Loans' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "term loans",
+          "2021 credit",
+          "facility"
+        ]
+      },
+      {
+        "name": "2021_credit_facility_letter_of_credit_facility_2",
+        "label": "2021 credit facility - Letter of Credit Facility",
+        "resource_type": "letter_of_credit",
+        "description": "2021 credit facility - Letter of Credit Facility(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "2021 credit facility - Letter of Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K '2021 credit facility - Letter of Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "letters of credit",
+          "2021 credit",
+          "facility"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "확인 안 됨",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 기말 총부채(= LongTermDebtNoncurrent + LongTermDebtCurrent) 태그 둘 다 없음",
+        "[XBRL] 기말 기준일을 확정할 수 없어 기초 잔액 조회 불가",
+        "[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 발행: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 상환: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)",
+        "[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "발행",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기타 조정",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.007894
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "cd131d84-b7ee-4007-a931-d55045fc71d3",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0001628280-26-008669",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "d1de69f1-411e-4884-bc0b-3b1ff739cb4f",
+        "description": "현금성 자산",
+        "accession": "0001628280-26-008669",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "a7290a18-3aeb-4e85-aa48-2be2b560176c",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001628280-26-008669",
+        "source": "full_text"
+      },
+      {
+        "span_id": "fa208c1c-bb32-4b1c-9d45-efc13f8f803c",
+        "description": "2021 credit facility - Revolving Credit Facility 가용액 (원문)",
+        "accession": "0001628280-26-008669",
+        "source": "full_text"
+      },
+      {
+        "span_id": "5a7875a3-fac6-422e-b30b-d8ff82928409",
+        "description": "2021 credit facility - Revolving Credit Facility 가용액 (원문)",
+        "accession": "0001628280-26-008669",
+        "source": "full_text"
+      },
+      {
+        "span_id": "187d6bac-8560-45bc-af03-0aed426257c7",
+        "description": "2021 credit facility - Revolving Credit Facility 가용액 (원문)",
+        "accession": "0001628280-26-008669",
+        "source": "full_text"
+      },
+      {
+        "span_id": "f3a5db03-43d2-4f78-8ccd-af5fb42a9f56",
+        "description": "반증 탐색: 10-Q 2026-11-05 신용시설 가용액 재확인",
+        "accession": "0001628280-26-071014",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=655.1, 현금=155.7 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 3건 발견: '2021 credit facility - Revolving Credit Facility', '2021 credit facility - Term Loans', '2021 credit facility - Letter of Credit Facility'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "a7290a18-3aeb-4e85-aa48-2be2b560176c"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 확인 안 됨",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 3건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 499.401,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] '2021 credit facility - Revolving Credit Facility' 선택 — 세 후보 모두 동일한 부족액 상한(499.401)에 영향을 줄 수 있지만, 과거 이력 비교 시 revolving 유형이 판정을 뒤집은 비율(83%)이 term_loan(0%) 및 letter_of_credit(0%)보다 압도적으로 높고, 평균 조사 비용도 $0.0103로 세 후보 중 가장 낮습니다. 참고 지표 π(뒤집은 비율/평균비용)=81.0으로 다른 두 후보(0.0)에 비해 월등히 높아, 기대 정보가치 대비 비용 효율이 가장 우수합니다. 또한 발행사 아키타입('다중시설혼재형') 자체가 145건 중 121건(83%)에서 판정을 뒤집은 이력과 정확히 일치하여, revolving facility의 가용(미인출) 금액이 D(655.1M)와 현금(155.7M) 합산 대비 부족액 상한을 실제로 좁히거나 반전시킬 가능성이 가장 큽니다. 따라서 조사 비용 대비 판정 반전 가능성이 가장 높은 revolving_credit_facility를 우선 조사합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[근거검증 통과] '2021 credit facility - Revolving Credit Facility' 원문 근거로 가용액 602.5 확인 (신뢰도 0.95)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "fa208c1c-bb32-4b1c-9d45-efc13f8f803c",
+          "5a7875a3-fac6-422e-b30b-d8ff82928409",
+          "187d6bac-8560-45bc-af03-0aed426257c7"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "recompute",
+        "description": "1/3개 자원 반영 후 재계산 — 남은 미확인(2021 credit facility - Term Loans, 2021 credit facility - Letter of Credit Facility)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -103.09900000000005,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "falsify_conclusion",
+        "description": "'10-Q 2026-11-05' 확인 — 가용액 미확인 (원래 602.5), 감소 근거 없음 — 판정 유지",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "f3a5db03-43d2-4f78-8ccd-af5fb42a9f56"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": null,
+        "g_max": -103.09900000000005,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 12,
+    "llm_calls_used": 5,
+    "cost_usd_used": 0.053907,
+    "pre_g_min": null,
+    "pre_g_max": 499.401,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [
+      "2021_credit_facility_term_loans_1",
+      "2021_credit_facility_letter_of_credit_facility_2"
+    ],
+    "investigated_names": [
+      "2021_credit_facility_revolving_credit_facility_0"
+    ],
+    "resolved_resources": {
+      "2021_credit_facility_revolving_credit_facility_0": 602.5
+    },
+    "resolved_spans": {
+      "2021_credit_facility_revolving_credit_facility_0": "fa208c1c-bb32-4b1c-9d45-efc13f8f803c"
+    },
+    "resolved_resource_sources": {
+      "2021_credit_facility_revolving_credit_facility_0": {
+        "accession": "0001628280-26-008669",
+        "as_of": "2026-02-17",
+        "period_end": "2025-12-31",
+        "primary_document": "slg-20251231.htm"
+      }
+    },
+    "rank_round": 1,
+    "current_unknown_name": "2021_credit_facility_revolving_credit_facility_0",
+    "current_unknown_reason": "세 후보 모두 동일한 부족액 상한(499.401)에 영향을 줄 수 있지만, 과거 이력 비교 시 revolving 유형이 판정을 뒤집은 비율(83%)이 term_loan(0%) 및 letter_of_credit(0%)보다 압도적으로 높고, 평균 조사 비용도 $0.0103로 세 후보 중 가장 낮습니다. 참고 지표 π(뒤집은 비율/평균비용)=81.0으로 다른 두 후보(0.0)에 비해 월등히 높아, 기대 정보가치 대비 비용 효율이 가장 우수합니다. 또한 발행사 아키타입('다중시설혼재형') 자체가 145건 중 121건(83%)에서 판정을 뒤집은 이력과 정확히 일치하여, revolving facility의 가용(미인출) 금액이 D(655.1M)와 현금(155.7M) 합산 대비 부족액 상한을 실제로 좁히거나 반전시킬 가능성이 가장 큽니다. 따라서 조사 비용 대비 판정 반전 가능성이 가장 높은 revolving_credit_facility를 우선 조사합니다.",
+    "round_start_tool_calls_used": 7,
+    "round_start_llm_calls_used": 1,
+    "round_start_cost_usd_used": 0.003002,
+    "ready_for_recompute": true,
+    "final_g_min": null,
+    "final_g_max": -103.09900000000005,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 12100,
+    "output_tokens": 1113,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T16:15:49.842952+00:00",
+    "commit": "2db7c7b",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0539)"
+  },
+  "company": "SL GREEN REALTY CORP"
+}

@@ -1,0 +1,354 @@
+{
+  "state": {
+    "ticker": "KMI",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "4f93b5d6-33d7-4511-9a2a-6e5ec6b5c26a",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0001506307",
+    "filing_accession": "0001506307-26-000011",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-13",
+    "filing_primary_document": "kmi-20251231.htm",
+    "issuer_id": "0001506307",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0001506307-26-000011",
+      "form_label": "10-K",
+      "filed_at": "2026-02-13",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "kmi-20251231.htm",
+        "cik": "0001506307"
+      }
+    },
+    "d_value": 1226.0,
+    "cash_value": 63.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": 1226000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "revolving_credit_facility_0",
+        "label": "Revolving Credit Facility",
+        "resource_type": "revolving",
+        "description": "Revolving Credit Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "Revolving Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Revolving Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Revolving",
+          "Credit Facility",
+          "3.5 billion"
+        ]
+      },
+      {
+        "name": "commercial_paper_program_1",
+        "label": "Commercial Paper Program",
+        "resource_type": "commercial_paper_backup",
+        "description": "Commercial Paper Program(commercial_paper_backup) 가용(미인출) 금액 미확인",
+        "query": "Commercial Paper Program available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Commercial Paper Program' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Commercial Paper",
+          "Program",
+          "3.5 billion"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "Total long-term debt (Outstanding debt plus Debt fair value adjustments)",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 참고: ['LongTermDebtNoncurrent']만으로 비교(두 해 모두 동일) — ['LongTermDebtCurrent'] 미보고, 총부채 중 일부만 포함할 수 있음",
+        "[XBRL] 발행 태그(ProceedsFromIssuanceOfLongTermDebt, ProceedsFromLongTermLinesOfCredit, ProceedsFromOtherLongTermDebt) 중 같은 기말일(2025-12-31)·~1년 구간의 사실 없음",
+        "[XBRL] 상환 태그(RepaymentsOfLongTermDebt, RepaymentsOfLongTermLinesOfCredit, RepaymentsOfOtherLongTermDebt) 중 같은 기말일(2025-12-31)·~1년 구간의 사실 없음",
+        "[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 상환: LLM이 인용한 구절이 원문에서 확인되지 않아 거부(환각 의심)",
+        "[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "발행",
+          "value": 10017.0,
+          "period_end": null
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기타 조정",
+          "value": 0.0,
+          "period_end": null
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.007594
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "90880382-cb01-4cae-b089-bbc47741a868",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0001506307-26-000011",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "41c0861b-8013-4214-99ca-832139ca68d3",
+        "description": "현금성 자산",
+        "accession": "0001506307-26-000011",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "6fe292aa-c1d0-4201-be68-3bff9423f85a",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001506307-26-000011",
+        "source": "full_text"
+      },
+      {
+        "span_id": "f0acb40c-916e-4926-94fd-95a2338690c1",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001506307-26-000011",
+        "source": "full_text"
+      },
+      {
+        "span_id": "11e895b5-a404-42ea-a3e5-c1da0f79cf4e",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001506307-26-000011",
+        "source": "full_text"
+      },
+      {
+        "span_id": "fab031c7-0f95-4197-8d40-4bc070ff4195",
+        "description": "Revolving Credit Facility 가용액 (원문)",
+        "accession": "0001506307-26-000011",
+        "source": "full_text"
+      },
+      {
+        "span_id": "c456be86-e430-4fb2-ae59-4f39986200b8",
+        "description": "Revolving Credit Facility 가용액 (원문)",
+        "accession": "0001506307-26-000011",
+        "source": "full_text"
+      },
+      {
+        "span_id": "ef3f6d7a-582e-4d2d-837e-a8a6d8609725",
+        "description": "Revolving Credit Facility 가용액 (원문)",
+        "accession": "0001506307-26-000011",
+        "source": "full_text"
+      },
+      {
+        "span_id": "e4894254-9724-4444-9995-ffe3eca06d39",
+        "description": "반증 탐색: 10-Q 2026-10-23 신용시설 가용액 재확인",
+        "accession": "0001506307-26-000132",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=1,226.0, 현금=63.0 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 2건 발견: 'Revolving Credit Facility', 'Commercial Paper Program'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "6fe292aa-c1d0-4201-be68-3bff9423f85a",
+          "f0acb40c-916e-4926-94fd-95a2338690c1",
+          "11e895b5-a404-42ea-a3e5-c1da0f79cf4e"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: Total long-term debt (Outstanding debt plus Debt fair value adjustments)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 2건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 1163.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] 'Revolving Credit Facility' 선택 — revolving_credit_facility_0은 과거 이력이 명시되어 있어 판단 근거가 명확합니다: 동일 유형('revolving') 조사 132건 중 116건(88%)에서 판정을 뒤집었고, 평균 비용은 $0.0067로 매우 낮으며, π(뒤집음 비율/비용) 지표가 131.4로 매우 높습니다. 이는 낮은 조사 비용 대비 판정을 반전시킬 확률이 매우 높다는 것을 의미합니다. 반면 commercial_paper_program_1은 과거 이력이 제공되지 않아 반전 가능성과 비용을 추정하기 어렵습니다. 또한 현재 부족액 상한(1,163.0백만 달러)에 비해 revolving credit facility의 미인출 가용액은 일반적으로 규모가 크고 즉시 가용한 유동성 완충 역할을 하므로, 이를 확인하면 부족액 범위를 반전시킬 가능성이 높습니다. 따라서 비용 대비 반전 가능성이 가장 높은 revolving_credit_facility_0을 우선 조사합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[근거검증 통과] 'Revolving Credit Facility' 원문 근거로 가용액 3,477.0 확인 (신뢰도 0.95)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "fab031c7-0f95-4197-8d40-4bc070ff4195",
+          "c456be86-e430-4fb2-ae59-4f39986200b8",
+          "ef3f6d7a-582e-4d2d-837e-a8a6d8609725"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "recompute",
+        "description": "1/2개 자원 반영 후 재계산 — 남은 미확인(Commercial Paper Program)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -2314.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "falsify_conclusion",
+        "description": "'10-Q 2026-10-23' 확인 — 가용액 미확인 (원래 3,477.0), 감소 근거 없음 — 판정 유지",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "e4894254-9724-4444-9995-ffe3eca06d39"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": null,
+        "g_max": -2314.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 12,
+    "llm_calls_used": 5,
+    "cost_usd_used": 0.047423999999999994,
+    "pre_g_min": null,
+    "pre_g_max": 1163.0,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [
+      "commercial_paper_program_1"
+    ],
+    "investigated_names": [
+      "revolving_credit_facility_0"
+    ],
+    "resolved_resources": {
+      "revolving_credit_facility_0": 3477.0
+    },
+    "resolved_spans": {
+      "revolving_credit_facility_0": "fab031c7-0f95-4197-8d40-4bc070ff4195"
+    },
+    "resolved_resource_sources": {
+      "revolving_credit_facility_0": {
+        "accession": "0001506307-26-000011",
+        "as_of": "2026-02-13",
+        "period_end": "2025-12-31",
+        "primary_document": "kmi-20251231.htm"
+      }
+    },
+    "rank_round": 1,
+    "current_unknown_name": "revolving_credit_facility_0",
+    "current_unknown_reason": "revolving_credit_facility_0은 과거 이력이 명시되어 있어 판단 근거가 명확합니다: 동일 유형('revolving') 조사 132건 중 116건(88%)에서 판정을 뒤집었고, 평균 비용은 $0.0067로 매우 낮으며, π(뒤집음 비율/비용) 지표가 131.4로 매우 높습니다. 이는 낮은 조사 비용 대비 판정을 반전시킬 확률이 매우 높다는 것을 의미합니다. 반면 commercial_paper_program_1은 과거 이력이 제공되지 않아 반전 가능성과 비용을 추정하기 어렵습니다. 또한 현재 부족액 상한(1,163.0백만 달러)에 비해 revolving credit facility의 미인출 가용액은 일반적으로 규모가 크고 즉시 가용한 유동성 완충 역할을 하므로, 이를 확인하면 부족액 범위를 반전시킬 가능성이 높습니다. 따라서 비용 대비 반전 가능성이 가장 높은 revolving_credit_facility_0을 우선 조사합니다.",
+    "round_start_tool_calls_used": 7,
+    "round_start_llm_calls_used": 1,
+    "round_start_cost_usd_used": 0.003691,
+    "ready_for_recompute": true,
+    "final_g_min": null,
+    "final_g_max": -2314.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 11456,
+    "output_tokens": 1019,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T16:02:44.636981+00:00",
+    "commit": "c4049ec",
+    "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+  },
+  "company": "KINDER MORGAN, INC."
+}

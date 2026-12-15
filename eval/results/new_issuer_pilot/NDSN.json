@@ -1,0 +1,345 @@
+{
+  "state": {
+    "ticker": "NDSN",
+    "as_of": "2026-12-03",
+    "tau": 0.0,
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "cik": "0000072331",
+    "filing_accession": "0000072331-25-000144",
+    "filing_form": "10-K",
+    "filing_filed_at": "2025-12-17",
+    "filing_primary_document": "ndsn-20251031.htm",
+    "d_value": 315.0,
+    "cash_value": 108.442,
+    "cash_period_end": "2025-10-31",
+    "_balance_sheet_value": 315000000.0,
+    "_maturity_value": 315000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "364_day_term_loan_agreement_delayed_draw_term_loan_facility_0",
+        "label": "364-day term loan agreement delayed draw term loan facility",
+        "description": "364-day term loan agreement delayed draw term loan facility(delayed_draw_term_loan) 가용(미인출) 금액 미확인",
+        "query": "364-day term loan agreement delayed draw term loan facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K '364-day term loan agreement delayed draw term loan facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "364-day",
+          "delayed draw",
+          "term loan"
+        ]
+      },
+      {
+        "name": "term_loan_facility_1",
+        "label": "Term Loan Facility",
+        "description": "Term Loan Facility(term_loan) 가용(미인출) 금액 미확인",
+        "query": "Term Loan Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Term Loan Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Term Loan",
+          "Facility"
+        ]
+      },
+      {
+        "name": "revolving_facility_2",
+        "label": "Revolving Facility",
+        "description": "Revolving Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "Revolving Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Revolving Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Revolving",
+          "Facility"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "match",
+      "epsilon": 15270000.0,
+      "pct_of_beginning": 0.006924777506944051,
+      "debt_scope": "장기부채 합계(유동성 대체분 포함)",
+      "source": "xbrl",
+      "reasons": [],
+      "basis": [
+        {
+          "label": "LongTermDebtNoncurrent",
+          "value": 1681254000.0,
+          "period_end": "2025-10-31"
+        },
+        {
+          "label": "LongTermDebtCurrent",
+          "value": 315000000.0,
+          "period_end": "2025-10-31"
+        },
+        {
+          "label": "LongTermDebtNoncurrent(기초)",
+          "value": 2101197000.0,
+          "period_end": "2024-10-31"
+        },
+        {
+          "label": "LongTermDebtCurrent(기초)",
+          "value": 103928000.0,
+          "period_end": "2024-10-31"
+        },
+        {
+          "label": "ProceedsFromIssuanceOfLongTermDebt",
+          "value": 25615000.0,
+          "period_end": "2025-10-31"
+        },
+        {
+          "label": "RepaymentsOfLongTermDebt",
+          "value": 249756000.0,
+          "period_end": "2025-10-31"
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "3a3f53dd-155c-4e0e-91fe-880267ea9436",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0000072331-25-000144",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "8992bc03-61a7-4faf-a330-4707e036bc78",
+        "description": "현금성 자산",
+        "accession": "0000072331-25-000144",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "3410b68e-aac7-4e5c-8ff3-032426bea081",
+        "description": "대차대조표 유동성 분류 태그 (비교용)",
+        "accession": "0000072331-25-000144",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "6b9436d9-7962-4f2e-a685-c81a24b9d0af",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000072331-25-000144",
+        "source": "full_text"
+      },
+      {
+        "span_id": "58260ede-e7bd-4d20-9de2-697a992821bb",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000072331-25-000144",
+        "source": "full_text"
+      },
+      {
+        "span_id": "f79ae95a-b441-40f7-a153-abcd9cdf71cb",
+        "description": "Revolving Facility 가용액 (원문)",
+        "accession": "0000072331-25-000144",
+        "source": "full_text"
+      },
+      {
+        "span_id": "3656e42c-d8c8-413f-8c3d-9e5dfbcd2684",
+        "description": "Revolving Facility 가용액 (원문)",
+        "accession": "0000072331-25-000144",
+        "source": "full_text"
+      },
+      {
+        "span_id": "3b97f126-8db4-4ad4-be62-60f16325a2c0",
+        "description": "Revolving Facility 가용액 (원문)",
+        "accession": "0000072331-25-000144",
+        "source": "full_text"
+      },
+      {
+        "span_id": "c1a96946-b34a-4882-a3ab-f42a6bb5933a",
+        "description": "반증 탐색: 10-Q 2026-08-20 신용시설 가용액 재확인",
+        "accession": "0000072331-26-000054",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=315.0, 현금=108.4 — 신용시설 가용액 아직 미확인",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 3건 발견: '364-day term loan agreement delayed draw term loan facility', 'Term Loan Facility', 'Revolving Facility'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "6b9436d9-7962-4f2e-a685-c81a24b9d0af",
+          "58260ede-e7bd-4d20-9de2-697a992821bb"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[일치] 비교 범위: 장기부채 합계(유동성 대체분 포함) (잔차 ε=15,270,000.0, 기초 대비 0.7%)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 3건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 206.558,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] 'Revolving Facility' 선택 — 현재 부족액 상한(206.558백만 달러)이 임계값(0)을 초과하여 판정이 미결 상태입니다. Revolving Facility는 통상 기업이 가장 유연하게 사용하는 신용공여 한도로, 공시상 가용(미인출) 잔액이 재무제표 주석이나 유동성 섹션에 명확한 한도 숫자와 함께 직접 기재되는 경우가 많아 확인 비용이 가장 낮습니다. 또한 revolving facility는 통상 즉시 인출 가능한 유동성으로 간주되므로, 그 가용액이 확인되면 부족액 상한을 가장 크게 낮춰 판정을 반전(부족 없음으로 확정)시킬 가능성이 높습니다. 반면 364일 delayed draw term loan이나 일반 Term Loan Facility는 인출 조건(약정서상 draw 조건, covenant 충족 여부 등)이 복잡하여 공시에서 가용 금액을 명확히 특정하기 어렵고, 조사 비용이 상대적으로 높습니다. 따라서 가장 적은 조사 비용으로 가장 큰 판정 반전 가능성을 가진 revolving_facility_2를 우선 조사 대상으로 선택합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[근거검증 통과] 'Revolving Facility' 원문 근거로 가용액 787.5 (원문 단위 선언에 따라 1,000로 나눠 정규화, 원값 787,500.0) 확인 (신뢰도 0.95)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "f79ae95a-b441-40f7-a153-abcd9cdf71cb",
+          "3656e42c-d8c8-413f-8c3d-9e5dfbcd2684",
+          "3b97f126-8db4-4ad4-be62-60f16325a2c0"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "recompute",
+        "description": "1/3개 자원 반영 후 재계산 — 남은 미확인(364-day term loan agreement delayed draw term loan facility, Term Loan Facility)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -580.942,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "falsify_conclusion",
+        "description": "'10-Q 2026-08-20' 확인 — 가용액 미확인 (원문 단위 선언에 따라 1,000로 나눠 정규화, 원값 1,008,000.0) (원래 787.5), 감소 근거 없음 — 판정 유지",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "c1a96946-b34a-4882-a3ab-f42a6bb5933a"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": null,
+        "g_max": -580.942,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 12,
+    "llm_calls_used": 4,
+    "cost_usd_used": 0.024234000000000002,
+    "pre_g_min": null,
+    "pre_g_max": 206.558,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [
+      "364_day_term_loan_agreement_delayed_draw_term_loan_facility_0",
+      "term_loan_facility_1"
+    ],
+    "investigated_names": [
+      "revolving_facility_2"
+    ],
+    "resolved_resources": {
+      "revolving_facility_2": 787.5
+    },
+    "resolved_spans": {
+      "revolving_facility_2": "f79ae95a-b441-40f7-a153-abcd9cdf71cb"
+    },
+    "resolved_resource_sources": {
+      "revolving_facility_2": {
+        "accession": "0000072331-25-000144",
+        "as_of": "2025-12-17",
+        "period_end": "2025-10-31",
+        "primary_document": "ndsn-20251031.htm"
+      }
+    },
+    "rank_round": 1,
+    "current_unknown_name": "revolving_facility_2",
+    "current_unknown_reason": "현재 부족액 상한(206.558백만 달러)이 임계값(0)을 초과하여 판정이 미결 상태입니다. Revolving Facility는 통상 기업이 가장 유연하게 사용하는 신용공여 한도로, 공시상 가용(미인출) 잔액이 재무제표 주석이나 유동성 섹션에 명확한 한도 숫자와 함께 직접 기재되는 경우가 많아 확인 비용이 가장 낮습니다. 또한 revolving facility는 통상 즉시 인출 가능한 유동성으로 간주되므로, 그 가용액이 확인되면 부족액 상한을 가장 크게 낮춰 판정을 반전(부족 없음으로 확정)시킬 가능성이 높습니다. 반면 364일 delayed draw term loan이나 일반 Term Loan Facility는 인출 조건(약정서상 draw 조건, covenant 충족 여부 등)이 복잡하여 공시에서 가용 금액을 명확히 특정하기 어렵고, 조사 비용이 상대적으로 높습니다. 따라서 가장 적은 조사 비용으로 가장 큰 판정 반전 가능성을 가진 revolving_facility_2를 우선 조사 대상으로 선택합니다.",
+    "ready_for_recompute": true,
+    "final_g_min": null,
+    "final_g_max": -580.942,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 11156,
+    "output_tokens": 1108,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-03",
+    "tau": 0.0,
+    "generated_at": "2026-12-06T13:02:31.791661+00:00",
+    "commit": "f392a29",
+    "source": "common_pilot_rerun",
+    "known_issues": [
+      "falsify_conclusion trace(step 8)의 '가용액 미확인 (...)' 문구는 2026-12-06 '[비교 불가]' 표기 개선 이전 실행 기록입니다(이 파일은 그 개선 전에 생성됨). 현재 코드로 같은 시나리오(동일 10-Q, 동일 추출값 1,008.0)를 격리 재현한 결과, falsification_status='incomplete_evidence_error', 트레이스가 '[비교 불가] ... 추출값(1,008.0)이 원문 리터럴 근거 검증을 통과하지 못해 비교 불가'로 표시됨을 확인했습니다 — final_verdict/final_g_max(-580.942)/resolved_resources($787.5M)는 영향받지 않습니다(판정 유지). 이 파일 자체는 재직렬화 손실 위험 때문에 손으로 고치지 않았습니다(2026-12-06 작업 기록)."
+    ]
+  },
+  "company": "NORDSON CORP"
+}

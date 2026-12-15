@@ -1,0 +1,24 @@
+[project]
+name = "brink"
+version = "0.1.0"
+description = "Brink — 공시 근거 기반 차환 위험 검토 AI Agent (KIC AI 에이전트 공모전 본선)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = ["ignore::bs4.XMLParsedAsHTMLWarning"]
+markers = [
+    "real_call: makes a real network call to SEC EDGAR/OpenDART and/or a real paid Claude call (excluded from CI via `-m \"not real_call\"`; run locally with real credentials)",
+    # network: 과금은 없지만 실제 SEC EDGAR/OpenDART를 조회하는 테스트.
+    # real_call과 성격이 다르다 — 돈이 아니라 **외부 서비스 가용성**에
+    # 의존한다. GitHub 러너는 SEC가 클라우드 IP·형식적 User-Agent를
+    # 차단·제한해 이 테스트들이 실패하므로 CI에서는 제외하고 로컬에서 돌린다
+    # (실측으로 47건이 여기 해당하는 것을 확인: 네트워크를 끊고 돌려
+    # 실패하는 테스트를 전수 식별해 표시했다).
+    "network: queries real SEC EDGAR/OpenDART (no LLM cost, but depends on external service availability; excluded from CI via `-m \"not network\"`)",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

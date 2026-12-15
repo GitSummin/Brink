@@ -1,0 +1,17 @@
+{
+  "_comment": "고정 테스트 응답. Regal Rexnord FY2025 10-K 실제 원문 — '2025 Credit Agreement ... an unsecured Delayed Draw Term Loan in an aggregate principal amount of up to $850.0 million ... (2025 Term Facility) ... There was no amount outstanding under the 2025 Term Facility as of December 31, 2025.' 측정일(2025-12-31) 기준 전액 미인출 상태.",
+  "parsed": {
+    "facility_name": "2025 Term Facility (Delayed Draw Term Loan)",
+    "committed_amount": 850.0,
+    "drawn_amount": 0.0,
+    "available_amount": 850.0,
+    "maturity_date": "2029-02-21",
+    "currency": "USD",
+    "value_status": "disclosed",
+    "confidence": 0.9,
+    "ambiguity": {
+      "is_ambiguous": false,
+      "branches": []
+    }
+  }
+}

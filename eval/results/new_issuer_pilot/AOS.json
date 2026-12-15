@@ -1,0 +1,247 @@
+{
+  "state": {
+    "ticker": "AOS",
+    "as_of": "2026-12-03",
+    "tau": 0.0,
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "cik": "0000091142",
+    "filing_accession": "0000091142-26-000008",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-10",
+    "filing_primary_document": "aos-20251231.htm",
+    "d_value": 42.3,
+    "cash_value": 174.5,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": 42300000.0,
+    "_maturity_value": 42300000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "revolving_credit_agreement_0",
+        "label": "Revolving Credit Agreement",
+        "description": "Revolving Credit Agreement(revolving) 가용(미인출) 금액 미확인",
+        "query": "Revolving Credit Agreement available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Revolving Credit Agreement' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Revolving",
+          "Credit",
+          "Agreement"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "match",
+      "epsilon": -600000.0,
+      "pct_of_beginning": 0.003105590062111801,
+      "debt_scope": "장기부채 합계(유동성 대체분 포함)",
+      "source": "xbrl",
+      "reasons": [],
+      "basis": [
+        {
+          "label": "LongTermDebtNoncurrent",
+          "value": 112700000.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "LongTermDebtCurrent",
+          "value": 42300000.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "LongTermDebtNoncurrent(기초)",
+          "value": 183200000.0,
+          "period_end": "2024-12-31"
+        },
+        {
+          "label": "LongTermDebtCurrent(기초)",
+          "value": 10000000.0,
+          "period_end": "2024-12-31"
+        },
+        {
+          "label": "ProceedsFromIssuanceOfLongTermDebt",
+          "value": 1087300000.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "RepaymentsOfLongTermDebt",
+          "value": 1124900000.0,
+          "period_end": "2025-12-31"
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "070781df-dd00-4bb1-925d-1075857c5ff5",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0000091142-26-000008",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "6151fac5-ced4-456b-8e22-dad844be0720",
+        "description": "현금성 자산",
+        "accession": "0000091142-26-000008",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "1a936872-95c1-4271-9d57-7a0f0e6276e7",
+        "description": "대차대조표 유동성 분류 태그 (비교용)",
+        "accession": "0000091142-26-000008",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "e707ad07-1163-44d1-9f0e-3c5537301091",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000091142-26-000008",
+        "source": "full_text"
+      },
+      {
+        "span_id": "68575bb5-6c4d-4a90-b617-42fc7023cd2c",
+        "description": "반증 탐색: 10-Q 2026-10-29 신용시설 가용액 재확인",
+        "accession": "0000091142-26-000104",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=42.3, 현금=174.5 — 신용시설 가용액 아직 미확인",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 1건 발견: 'Revolving Credit Agreement'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "e707ad07-1163-44d1-9f0e-3c5537301091"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[일치] 비교 범위: 장기부채 합계(유동성 대체분 포함) (잔차 ε=-600,000.0, 기초 대비 0.3%)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 1건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -132.2,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "recompute",
+        "description": "0/1개 자원 반영 후 재계산 — 남은 미확인(Revolving Credit Agreement)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -132.2,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "falsify_conclusion",
+        "description": "'10-Q 2026-10-29' 확인 — 가용액 500.0 (원래 미확인), 감소 근거 없음 — 판정 유지",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "68575bb5-6c4d-4a90-b617-42fc7023cd2c"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": null,
+        "g_max": -132.2,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 10,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.005235999999999999,
+    "pre_g_min": null,
+    "pre_g_max": -132.2,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "revolving_credit_agreement_0"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -132.2,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 3806,
+    "output_tokens": 286,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-03",
+    "tau": 0.0,
+    "generated_at": "2026-12-06T13:11:35.887910+00:00",
+    "commit": "49a4228",
+    "source": "common_pilot_rerun"
+  },
+  "company": "SMITH A O CORP"
+}

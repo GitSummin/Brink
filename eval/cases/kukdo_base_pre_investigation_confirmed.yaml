@@ -1,0 +1,33 @@
+case_id: kukdo_base_pre_investigation_confirmed
+issuer: "국도화학 (KukDo Chemical, 007690)"
+market: KR
+as_of: "2024-04-01"
+tau: 0.0
+task: initial_solve  # kukdo_base_credit_line_confirmed와 같은 실행의 "조사 전" 체크포인트 — 그리드의 국도화학 T2×initial_solve 칸
+variant_of: kukdo_base_credit_line_confirmed
+label_status: confirmed
+verified_via: real_call  # kukdo_base_credit_line_confirmed를 실행한 그 실행 자체의 initial_solve 단계(2026-12-05 블라인드 파일럿에서 이미 확인)
+expected_verdict: sufficiency_confirmed  # 현금만으로 이미 D를 압도 — 신용한도 조사 전에도 확정(FY2023의 특징, FY2022와 다름)
+expected_g_min: -.inf
+expected_g_max: -22304.513  # 22,360.188829 - 44,664.702089 (백만원)
+inputs:
+  d_value: 22360.188829
+  cash_value: 44664.702089
+  resolved: {}
+  unresolved:
+    - credit_line_availability
+currency: KRW
+unit: 백만원
+evidence:
+  - accession: "20240307000864"
+    form: "사업보고서"
+    filed_at: "2024-03-07"
+    period_end: "2023-12-31"
+    claim: "유동성장기부채=22,360,188,829원, 현금및현금성자산=44,664,702,089원 — 신용한도 조사 전에도 현금만으로 확정"
+notes: >
+  kukdo_base_credit_line_confirmed(조사 후, 그래도 더 확정적으로 충족확정)의
+  바로 앞 단계. 국도화학 FY2022(kukdo_fy2022_pre_investigation_undetermined)
+  와 대조적으로, 이 FY2023 시점은 현금만으로 조사 자체가 불필요했던
+  경우임을 보여준다 — 같은 실제 실행(2026-12-05 블라인드 파일럿)의 trace
+  값을 그대로 가져온 것이라 별도 실행이 필요 없었다. 72건 그리드의
+  "국도화학 T2×initial_solve" 칸을 채운다(eval/cases/README.md 참고).

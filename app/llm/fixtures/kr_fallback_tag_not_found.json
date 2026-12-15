@@ -1,0 +1,8 @@
+{
+  "_comment": "합성(2026-12-14) — test_run_case_kr_missing_account_raises가 '현금 계정이 후보 풀에 전혀 없을 때 found=false로 정직하게 답한다'를 결정론적으로 고정하려고 추가. 이 테스트는 이전까지 fixture_key가 없어 ANTHROPIC_API_KEY가 설정된 환경에서만 통과했다(실제 모델이 '없음'을 맞게 답해준 덕분 — API 키 없는 환경(CI 등)에서는 FixtureNotFound로 깨짐, 실측으로 확인).",
+  "parsed": {
+    "found": false,
+    "selected_tag": "",
+    "reason": "제공된 후보 중 현금 및 현금성 자산에 해당하는 태그 없음"
+  }
+}

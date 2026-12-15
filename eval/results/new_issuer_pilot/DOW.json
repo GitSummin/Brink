@@ -1,0 +1,286 @@
+{
+  "state": {
+    "ticker": "DOW",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "966a9395-3d6d-460c-90a3-9bf8e1dfba12",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0001751788",
+    "filing_accession": "0001751788-26-000018",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-03",
+    "filing_primary_document": "dow-20251231.htm",
+    "issuer_id": "0001751788",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0001751788-26-000018",
+      "form_label": "10-K",
+      "filed_at": "2026-02-03",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "dow-20251231.htm",
+        "cik": "0001751788"
+      }
+    },
+    "d_value": 222.0,
+    "cash_value": 3816.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": 222000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "five_year_competitive_advance_and_revolving_credit_facility_0",
+        "label": "Five Year Competitive Advance and Revolving Credit Facility",
+        "resource_type": "revolving",
+        "description": "Five Year Competitive Advance and Revolving Credit Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "Five Year Competitive Advance and Revolving Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Five Year Competitive Advance and Revolving Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Five Year",
+          "Competitive Advance",
+          "Revolving"
+        ]
+      },
+      {
+        "name": "bilateral_revolving_credit_facility_1",
+        "label": "Bilateral Revolving Credit Facility",
+        "resource_type": "revolving",
+        "description": "Bilateral Revolving Credit Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "Bilateral Revolving Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Bilateral Revolving Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Bilateral",
+          "Revolving"
+        ]
+      },
+      {
+        "name": "letters_of_credit_2",
+        "label": "Letters of Credit",
+        "resource_type": "letter_of_credit",
+        "description": "Letters of Credit(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "Letters of Credit available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Letters of Credit' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Letters of Credit"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "확인 안 됨",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 기말 총부채(= LongTermDebtNoncurrent + LongTermDebtCurrent) 태그 둘 다 없음",
+        "[XBRL] 기말 기준일을 확정할 수 없어 기초 잔액 조회 불가",
+        "[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 발행: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 상환: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)",
+        "[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "발행",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기타 조정",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.00814
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "302331d6-2749-4126-853b-32e79aa6e6fc",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0001751788-26-000018",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "1de344c9-2906-4c1e-988c-dcd59fdd1f79",
+        "description": "현금성 자산",
+        "accession": "0001751788-26-000018",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "0664b437-a643-4ef2-9aa7-999c58eecae2",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001751788-26-000018",
+        "source": "full_text"
+      },
+      {
+        "span_id": "5e0f7dd4-de82-408e-961b-d02105ee3c90",
+        "description": "반증 탐색: 10-Q 2026-10-23 신용시설 가용액 재확인",
+        "accession": "0001751788-26-000160",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=222.0, 현금=3,816.0 — 신용시설 가용액 아직 미확인 (아키타입: 현금풍부형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 3건 발견: 'Five Year Competitive Advance and Revolving Credit Facility', 'Bilateral Revolving Credit Facility', 'Letters of Credit'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "0664b437-a643-4ef2-9aa7-999c58eecae2"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 확인 안 됨",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 3건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -3594.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "recompute",
+        "description": "0/3개 자원 반영 후 재계산 — 남은 미확인(Five Year Competitive Advance and Revolving Credit Facility, Bilateral Revolving Credit Facility, Letters of Credit)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -3594.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "falsify_conclusion",
+        "description": "[비교 불가] '10-Q 2026-10-23' 확인 — 추출값(575.0)이 원문 리터럴 근거 검증(프롬프트 주입 방어)을 통과하지 못해 비교 불가 (기존 잠정 판정 유지, 미검증 표시)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "5e0f7dd4-de82-408e-961b-d02105ee3c90"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: incomplete_evidence_error)",
+        "g_min": null,
+        "g_max": -3594.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 10,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.006231,
+    "pre_g_min": null,
+    "pre_g_max": -3594.0,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "five_year_competitive_advance_and_revolving_credit_facility_0",
+      "bilateral_revolving_credit_facility_1",
+      "letters_of_credit_2"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -3594.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 3721,
+    "output_tokens": 502,
+    "falsification_status": "incomplete_evidence_error",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T16:20:51.050844+00:00",
+    "commit": "2db7c7b",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0062)"
+  },
+  "company": "DOW INC."
+}

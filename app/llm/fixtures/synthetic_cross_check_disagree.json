@@ -1,0 +1,8 @@
+{
+  "_comment": "합성(가상) 테스트 응답 — 고도화 3단계 verify_extraction의 '불일치' 경로 검증용. 실제 Claude 호출 결과가 아님.",
+  "parsed": {
+    "agrees_with_candidate": false,
+    "corrected_value": 850.0,
+    "reason": "후보 수치는 같은 발췌문에 등장하는 다른 시설(Term Facility)의 금액과 혼동된 것으로 보이며, 실제 해당 항목의 금액은 850.0으로 판단됨"
+  }
+}

@@ -1,0 +1,29 @@
+# 정답셋 스키마(필드 설명은 eval/cases/README.md 참고).
+case_id: rrx_base_revolver_confirmed
+issuer: RRX
+market: US
+as_of: "2026-12-03"
+tau: 0.0
+task: investigate  # 미확인 자원 조사 → 재계산
+variant_of: null
+label_status: confirmed
+verified_via: real_call  # 실제 Claude 호출로 리볼버 $1,500.0M 추출 검증 완료(이번 세션)
+expected_verdict: sufficiency_confirmed
+expected_g_min: -.inf
+expected_g_max: -897.6
+inputs:
+  d_value: 1124.1
+  cash_value: 521.7
+  resolved:
+    revolving_facility_availability: 1500.0
+  unresolved:
+    - term_facility_availability  # 이미 확정되어 조사하지 않음(early stop)
+evidence:
+  - accession: "0000082811-26-000054"
+    form: 10-K
+    filed_at: "2026-02-20"
+    period_end: "2025-12-31"
+    claim: "D=1,124.1 / 현금=521.7 (XBRL 태그, 구조화) + 리볼버 가용액 $1,500.0 million(원문 직접 공시)"
+notes: >
+  "2025 Revolving Facility"는 원문에 가용액이 직접 공시돼 있어 조사 1회로
+  즉시 확정 — Term Facility는 확정 이후라 조사되지 않음(예산 절약 확인용).

@@ -1,0 +1,34 @@
+case_id: tupperware_fy2022_pre_investigation_undetermined
+issuer: "Tupperware Brands Corp (TUP)"
+market: US
+as_of: "2023-10-16"
+tau: 0.0
+task: initial_solve  # tupperware_fy2022_shortfall_confirmed와 같은 실행의 "조사 전" 체크포인트 — 그리드의 Tupperware T1×initial_solve 칸(최저비용, 신규 실행 불필요)
+variant_of: tupperware_fy2022_shortfall_confirmed
+label_status: confirmed
+verified_via: real_call  # tupperware_fy2022_shortfall_confirmed를 실행한 그 실행 자체의 ingest 단계(신규 호출 없음)
+expected_verdict: undetermined  # D>현금, 신용한도 조사 전이라 미결
+expected_g_min: -.inf
+expected_g_max: 599.7  # 709.8 - 110.1
+inputs:
+  d_value: 709.8
+  cash_value: 110.1
+  resolved: {}
+  unresolved:
+    - credit_line_availability
+currency: USD
+unit: 백만 달러
+evidence:
+  - accession: "0001008654-23-000079"
+    form: 10-K
+    filed_at: "2023-10-13"
+    period_end: "2022-12-31"
+    claim: "DebtCurrent=$709,800,000, CashAndCashEquivalentsAtCarryingValue=$110,100,000 — 신용한도 조사 전에도 미결(현금만으로는 D를 못 덮음)"
+notes: >
+  tupperware_fy2022_shortfall_confirmed(조사 후, 그래도 부족확정)의 바로
+  앞 단계 — 같은 실제 실행의 ingest 단계 값을 그대로 가져온 것이라 별도
+  실행이 필요 없었다(국도화학의 kukdo_base_pre_investigation_confirmed·
+  Tupperware T2의 tupperware_q1_2023_pre_investigation_undetermined와
+  같은 "최저비용" 패턴). 72건 그리드의 "Tupperware T1 × initial_solve"
+  칸을 채운다 — 이전까지 "🟡 라벨만 필요"로 남아있던, 72건 평가 보고서
+  작성 중 다시 확인해 빈 채로 뒀던 것을 뒤늦게 채운 것.

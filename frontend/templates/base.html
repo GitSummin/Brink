@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{% block title %}Brink — 공시 근거 기반 차환 위험 검토{% endblock %}</title>
+<!-- ?v=커밋 — StaticFiles가 Cache-Control을 보내지 않아 브라우저가
+     구 CSS를 재사용하는 일이 실제로 있었다. 커밋이 바뀌면 URL도
+     바뀌므로 강제 새로고침 없이도 새 스타일이 적용된다. -->
+<link rel="stylesheet" href="/assets/css/brink-theme.css?v={{ commit or 'dev' }}" />
+<!-- 저장된 테마를 첫 페인트 "전에" 적용한다. 이 스크립트를 body 끝으로
+     내리면 라이트로 한 번 그려진 뒤 다크로 바뀌어 화면이 번쩍인다. -->
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem("brink-theme");
+    if (t === "dark" || t === "light") document.documentElement.dataset.theme = t;
+  } catch (e) { /* 프라이빗 모드 등 localStorage 차단 — 시스템 설정을 따른다 */ }
+})();
+</script>
+{% block extra_head %}{% endblock %}
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="/">Brink<span class="dot">.</span></a>
+    {# 2026-12-15 — 성격이 다른 두 묶음을 구분선으로 가른다.
+       앞: 방법·검증(어떻게 판단하는가) / 뒤: 실행과 결과 열람.
+       구분선은 장식이 아니라 "여기서 성격이 바뀐다"는 정보라서,
+       화면에만 보이고 스크린 리더에는 읽히지 않게 aria-hidden을 준다. #}
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="/methodology" {% if active_nav == 'methodology' %}class="active" aria-current="page"{% endif %}>분석 방법</a>
+      <a href="/validation" {% if active_nav == 'validation' %}class="active" aria-current="page"{% endif %}>검증 결과</a>
+      <span class="nav-sep" aria-hidden="true"></span>
+      <a href="/analysis" {% if active_nav == 'analysis' %}class="active" aria-current="page"{% endif %}>발행사 분석</a>
+      <a href="/cases" {% if active_nav == 'cases' %}class="active" aria-current="page"{% endif %}>분석 사례</a>
+      <a href="/questions" {% if active_nav == 'questions' %}class="active" aria-current="page"{% endif %}>실사 질의</a>
+      <a href="/coverage" {% if active_nav == 'coverage' %}class="active" aria-current="page"{% endif %}>공시 반영</a>
+    </nav>
+    <div class="header-actions">
+      {# 해/달 토글 — 아이콘 둘 다 넣어 두고 CSS가 현재 테마에 맞는 쪽만
+         보여준다(JS로 아이콘을 갈아끼우면 첫 페인트에 잘못된 쪽이 보인다). #}
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="어두운 화면으로 전환">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/>
+        </svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="4.2"/>
+          <path d="M12 2.6v2.6M12 18.8v2.6M2.6 12h2.6M18.8 12h2.6M5.3 5.3l1.9 1.9M16.8 16.8l1.9 1.9M18.7 5.3l-1.9 1.9M7.2 16.8l-1.9 1.9"/>
+        </svg>
+      </button>
+      {% if current_user %}
+      <div class="header-user">
+        <span class="header-user-email">{{ current_user.email }}</span>
+        <a class="header-link" href="/account" {% if active_nav == 'account' %}aria-current="page"{% endif %}>내 분석</a>
+        {% if current_user.is_admin %}<a class="header-link" href="/admin" {% if active_nav == 'admin' %}aria-current="page"{% endif %}>관리자</a>{% endif %}
+        <button type="button" class="secondary btn-small" id="logout-btn">로그아웃</button>
+      </div>
+      {% else %}
+      <a class="btn btn-secondary btn-small" href="/login{% if request.url.path != '/' %}?next={{ request.url.path }}{% endif %}">로그인</a>
+      {% endif %}
+      <button type="button" class="mobile-menu-toggle secondary" id="mobile-menu-toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobile-nav">☰</button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="모바일 메뉴">
+    <a href="/methodology">분석 방법</a>
+    <a href="/validation">검증 결과</a>
+    <span class="mobile-nav-sep" aria-hidden="true"></span>
+    <a href="/analysis">발행사 분석</a>
+    <a href="/cases">분석 사례</a>
+    <a href="/questions">실사 질의</a>
+    <a href="/coverage">공시 반영</a>
+    {% if current_user %}
+    <a href="/account">내 분석</a>
+    {% if current_user.is_admin %}<a href="/admin">관리자</a>{% endif %}
+    <button type="button" id="mobile-logout-btn">로그아웃</button>
+    {% else %}
+    <a href="/login">로그인</a>
+    {% endif %}
+  </nav>
+</header>
+
+<main>
+{% block content %}{% endblock %}
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Brink — 공시 근거 기반 차환 위험 검토 AI Agent. 공개 공시를 바탕으로 검토 근거를 제공합니다. 신용등급·부도확률·투자 권고는 제공하지 않습니다.</span>
+    <span class="footer-meta"><a href="/privacy">개인정보 처리방침</a> · 버전 {{ commit or "—" }}</span>
+  </div>
+</footer>
+
+<script src="/assets/js/site-chrome.js?v={{ commit or 'dev' }}"></script>
+<script>window.brinkSignedIn = {{ "true" if current_user else "false" }};</script>
+{% block extra_scripts %}{% endblock %}
+</body>
+</html>

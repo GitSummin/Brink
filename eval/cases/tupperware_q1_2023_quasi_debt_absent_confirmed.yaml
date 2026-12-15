@@ -1,0 +1,50 @@
+case_id: tupperware_q1_2023_quasi_debt_absent_confirmed
+issuer: "Tupperware Brands Corp (TUP)"
+market: US
+as_of: "2024-04-01"
+tau: 0.0
+task: sweep_debt_like  # graph.py의 sweep_debt_like(발행사 비특정 공통 함수)를 Tupperware T2(2023 Q1 10-Q)에 재사용 — 그리드의 Tupperware T2×sweep_debt_like 칸
+variant_of: tupperware_q1_2023_shortfall_confirmed
+has_quasi_debt: false  # 실제로 준부채가 존재하지 않음 — T1과 동일(아래 참고)
+label_status: confirmed
+verified_via: real_call  # 실제 EDGAR 원문 + 실제 Claude(haiku-4.5) 호출로 검증(2026-12-06)
+expected_verdict: shortfall_confirmed  # D 변경 없음 — 기본 사례(592.8) 그대로 유지
+expected_g_min: 592.8
+expected_g_max: 592.8
+inputs:
+  d_value_pre_quasi_debt: 747.1
+  d_value: 747.1  # 준부채 반영 없음
+  cash_value: 116.7
+  resolved:
+    credit_line_availability: 37.6
+  unresolved: []
+currency: USD
+unit: 백만 달러
+evidence:
+  - accession: "0001008654-24-000033"
+    form: 10-Q
+    filed_at: "2024-03-29"
+    period_end: "2023-04-01"
+    claim: >
+      같은 10-Q(2024-03-29 접수)의 새 회계기준 문단에도 FY2022 10-K와
+      동일한 ASU 2022-04 "The Company does not expect the adoption to have
+      a material impact" 문구만 있고, 실제 운영 중인 공급망금융 프로그램·
+      금액은 전혀 공시되지 않음.
+notes: >
+  **tupperware_quasi_debt_absent_confirmed(T1, FY2022)와 같은 결론 —
+  시점을 바꿔 재확인**: T1에서 확인한 "ASU 2022-04 소개 문단만 있고 실제
+  프로그램이 없다"는 결론이 1분기 뒤(2023 Q1)에도 그대로 유지되는지
+  확인했다. 같은 10-Q 문서 내 동일한 문단이 반복 공시돼 있고, 실제
+  `sweep_debt_like` 실행 결과도 동일하게 `excluded_unknown_value`
+  (program_name="Supplier Finance Programs (ASU 2022-04)",
+  outstanding_balance 특정 불가) — D 변경 없이 기본 사례(G=592.8,
+  부족확정) 그대로 유지된다.
+
+  **T1과 완전히 중복이 아닌 이유**: 같은 결론이지만 **다른 실제 시점**의
+  독립적인 real 호출로 확인한 것이다 — "준부채가 없다"는 결론이
+  한 시점의 우연이 아니라 시간이 지나도 일관됨을 보여준다(국도화학
+  T1-anchored falsify를 만들며 "완전히 같은 as_of로 재실행하면 진짜
+  중복"이라는 걸 배운 것과 대조 — 여긴 as_of 자체가 다른 real 시점이라
+  중복이 아니다). 실제 호출: claude-haiku-4-5, cost_usd=0.003927,
+  elapsed≈5.7s, evidence_span_ids 2개(top_k=3 멀티윈도우 재사용 — 기존
+  버그 수정 로직 그대로 적용됨).

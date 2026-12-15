@@ -1,0 +1,684 @@
+/* ===== Brink 공통 디자인 토큰 — 모든 페이지(홈·분석·분석사례·방법론·
+   검증결과·가입·로그인·내분석·관리자)가 이 파일 하나를 공유한다 — 색상·
+   폰트·버튼 모양을 바꿀 때 이 파일만 고치면 전체에 반영된다.
+
+   2026-12-09 2차 수정 — 명조(바탕체) 시안을 폐기하고 전체 고딕으로
+   통일했고, 1순위 폰트를 SUIT Variable로 교체했다(frontend/fonts/
+   SUIT-Variable.woff2, SIL OFL 라이선스, 로컬 번들 1개 파일 — Windows
+   내장 폰트에 의존했던 이전 바탕체 시안과 달리 모든 OS에서 동일하게
+   렌더링된다). Noto Sans KR은 SUIT 로드 실패 시 폴백으로만 남긴다.
+   실 파일을 끝내 확보하지 못한 "KoPub 돋움체"는 1순위 선언 자체를
+   제거했다(존재하지 않는 폰트를 1순위로 걸어 두면 혼란만 준다).
+   색상도 더 밝은 아이보리(#f8f8f4)와 더 차분한 브릭레드(#96382f)로
+   다시 조정했다 — 브랜드 레드는 주요 CTA·선택 상태·필수 링크에만 쓰고
+   반복되는 보조 동작에는 쓰지 않는다(아래 버튼 규칙 참고). 부족액
+   확정(shortfall) 배지는 브랜드 레드와 혼동되지 않도록 앰버 계열로
+   분리했다.
+
+   2026-12-10 3차 수정(전체 개편) — 브랜드 레드를 더 또렷한 테라코타
+   톤(#96382f -> #a8362a)으로 올려 주요 CTA가 아이보리 배경에서 한눈에
+   띄게 했다(사용자 지침: "핵심 색상은 주요 행동이 더 잘 보이도록
+   조정해도 됩니다" — 색 자체를 바꾸는 게 아니라 같은 브릭레드 계열의
+   채도만 높였다). 공통 페이지 헤더/목록/보조 섹션 토큰(--page-*,
+   --list-* 등)을 이 파일 하단에 추가해 템플릿마다 제목·목록 스타일을
+   따로 선언하던 중복을 흡수했다. */
+:root {
+  --bg: #f8f8f4;
+  --bg-card: #fcfcf9;
+  --bg-alt: #eeeee3;
+  --text: #242520;
+  --text-muted: #53554b;
+  --border: #e1e1d8;
+  --border-strong: #cccbbc;
+  /* 2026-12-11 — 선의 역할을 둘로 나눈다.
+     --chrome-*: 헤더/푸터와 본문을 가르는 바깥 경계(또렷하게)
+     --rule-soft: 본문 안 섹션 사이 구분(얇고 밝게, 양끝까지 가지 않음) */
+  /* 본문(#f8f8f4)보다 확실히 밝은 흰색 + 경계만 따뜻한 톤으로.
+     처음엔 #fdfaf9로 뒀는데 본문과 차이가 (5,2,5)라 사실상 안 보였다. */
+  --header-bg: #ffffff;
+  --header-border: #e7d9d5;
+  --header-shadow: 0 1px 0 rgba(168,54,42,.05), 0 2px 10px rgba(36,37,32,.045);
+  --footer-bg: #2b211c;      /* 짙은 갈색 — 페이지 바닥을 확실히 눌러 준다 */
+  --footer-text: #c6baaf;
+  --footer-text-strong: #f2e9e2;
+  --footer-border: #3b2f28;
+  --rule-soft: #ebebe2;
+
+  --brand: #a8362a;
+  --brand-hover: #8c2b21;
+  --brand-contrast: #ffffff;
+  --brand-tint: #f4e2dc;
+
+  --verdict-ok-bg: #e4ebe1;
+  --verdict-ok-text: #3b5c37;
+  --verdict-ok-fill: #71936a;
+  --verdict-shortfall-bg: #f1e6d4;
+  --verdict-shortfall-text: #8a5a23;
+  --verdict-shortfall-fill: #bb8c4c;
+  --verdict-pending-bg: #ebe9e0;
+  --verdict-pending-text: #68665c;
+  --verdict-pending-fill: #c7c4b5;
+  --verdict-missing-fill: #e1e1d8;
+
+  --measured-bg: #e2ebe8;
+  --measured-text: #2f5750;
+  --target-bg: #f1f1ea;
+  --target-text: #63625a;
+
+  /* 폴백은 전부 **설치된 폰트 이름**이다 — 내려받지 않는다.
+     2026-12-16 실측: "Noto Sans KR"을 @font-face로 10MB TTF에 연결해
+     뒀더니 SUIT가 정상 로드되는데도 모든 페이지에서 그 파일이 실제로
+     내려받아졌다(페이지당 폰트 10.53MB, 그중 9.93MB가 이 한 파일).
+     배포 데모에서 첫 로딩을 수 초 잡아먹는다. SUIT 자체가 한글
+     전용 가변 폰트라 폴백이 글리프를 메울 일이 거의 없고, 남는
+     경우도 OS 기본 한글 폰트로 충분하다 — 맥 Apple SD Gothic Neo,
+     윈도우 맑은 고딕, 리눅스 Noto Sans CJK. */
+  --font-kr: "SUIT Variable", "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕",
+             "Noto Sans KR", "Noto Sans CJK KR", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+@font-face {
+  font-family: "SUIT Variable";
+  src: url("/assets/fonts/SUIT-Variable.woff2") format("woff2-variations");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1c1c18; --bg-card: #242420; --bg-alt: #272722;
+    --text: #eceae2; --text-muted: #aba89c;
+    --border: #3a3a32; --border-strong: #4d4c42;
+    --header-bg: #2a2522; --header-border: #3b2f2b; --header-shadow: 0 2px 10px rgba(0,0,0,.35);
+    --footer-bg: #171210; --footer-text: #a99c93; --footer-text-strong: #ded2ca; --footer-border: #2c2420;
+    --rule-soft: #2e2e27;
+    --brand: #d2685c; --brand-hover: #dd7d72; --brand-contrast: #ffffff; --brand-tint: #3a2420;
+    --verdict-ok-bg: #28331f; --verdict-ok-text: #a8c89f; --verdict-ok-fill: #5f7a57;
+    --verdict-shortfall-bg: #3a2f1c; --verdict-shortfall-text: #dcb074; --verdict-shortfall-fill: #a9803f;
+    --verdict-pending-bg: #302f27; --verdict-pending-text: #c7c4b5; --verdict-pending-fill: #57554a;
+    --verdict-missing-fill: #423f36;
+    --measured-bg: #1f332e; --measured-text: #9fcbc0;
+    --target-bg: #302f27; --target-text: #c7c4b5;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1c1c18; --bg-card: #242420; --bg-alt: #272722;
+  --text: #eceae2; --text-muted: #aba89c;
+  --border: #3a3a32; --border-strong: #4d4c42;
+    --header-bg: #2a2522; --header-border: #3b2f2b; --header-shadow: 0 2px 10px rgba(0,0,0,.35);
+    --footer-bg: #171210; --footer-text: #a99c93; --footer-text-strong: #ded2ca; --footer-border: #2c2420;
+    --rule-soft: #2e2e27;
+  --brand: #d2685c; --brand-hover: #dd7d72; --brand-contrast: #ffffff; --brand-tint: #3a2420;
+  --verdict-ok-bg: #28331f; --verdict-ok-text: #a8c89f; --verdict-ok-fill: #5f7a57;
+  --verdict-shortfall-bg: #3a2f1c; --verdict-shortfall-text: #dcb074; --verdict-shortfall-fill: #a9803f;
+  --verdict-pending-bg: #302f27; --verdict-pending-text: #c7c4b5; --verdict-pending-fill: #57554a;
+  --verdict-missing-fill: #423f36;
+  --measured-bg: #1f332e; --measured-text: #9fcbc0;
+  --target-bg: #302f27; --target-text: #c7c4b5;
+}
+
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  background: var(--bg); color: var(--text);
+  font-family: var(--font-kr); -webkit-font-smoothing: antialiased;
+  line-height: 1.6; font-size: 16px;
+}
+/* 내용이 짧은 페이지에서 푸터 아래 흰 여백이 남던 문제 — 본문을 flex로
+   늘려 푸터가 항상 뷰포트 바닥(또는 그 아래)에 붙게 한다. */
+body { overflow-x: hidden; min-height: 100vh; display: flex; flex-direction: column; }
+body > main, body > .page-main { flex: 1 0 auto; }
+body > .site-footer { flex-shrink: 0; }
+a { color: inherit; }
+h1, h2, h3, p { word-break: keep-all; overflow-wrap: break-word; }
+:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* ---- 페이지 공통 컨테이너 ---- */
+.wrap { max-width: 1160px; margin: 0 auto; padding: 0 28px; }
+.wrap-narrow { max-width: 880px; margin: 0 auto; padding: 0 28px; }
+
+/* ---- 버튼(브랜드 레드는 주요 동작 전용) — 모서리 6~8px의 각진 사각형.
+   판정 배지(.badge)는 999px 알약형을 그대로 유지해 버튼과 구별된다. ---- */
+.btn, .btn-primary, button:not(.ghost):not(.secondary):not(.btn-row-action):not(.stage-tab):not(.theme-toggle) {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 11px 20px; border-radius: 7px; font-size: 14.5px; font-weight: 600;
+  text-decoration: none; border: 1px solid transparent; cursor: pointer;
+  transition: background-color .15s ease, border-color .15s ease, transform .1s ease, box-shadow .15s ease;
+  white-space: nowrap; font-family: inherit; background: var(--brand); color: var(--brand-contrast);
+}
+.btn:active, button:active { transform: translateY(1px); }
+.btn:hover, .btn-primary:hover, button:not(.ghost):not(.secondary):not(.btn-row-action):not(.stage-tab):not(.theme-toggle):hover { background: var(--brand-hover); }
+.btn:focus-visible, button:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--brand); }
+/* 2026-12-15 — 여기에 padding·font가 빠져 있어 button.secondary가 전부
+   브라우저 기본값으로 렌더됐다(높이 22px, Arial, padding 1px 6px). 위
+   기본 버튼 규칙이 :not(.secondary)로 제외하는데 그 몫을 아무도 채우지
+   않았다 — /cases·/coverage의 "더 보기", 결과 화면의 "다른 발행사
+   분석하기"가 전부 영향을 받았다. a.btn-secondary는 .btn을 함께 달고
+   있어 멀쩡해 보였던 탓에 오래 눈에 띄지 않았다.
+   .btn-small은 이 규칙 뒤에 와서 로그인 버튼 등은 그대로 작게 유지된다. */
+button.secondary, .btn-secondary {
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+  padding: 11px 20px; font-size: 14.5px; font-weight: 600;
+  font-family: inherit; cursor: pointer; white-space: nowrap;
+  background: transparent; color: var(--text); border: 1px solid var(--border-strong); border-radius: 7px;
+  transition: background-color .15s ease, border-color .15s ease, color .15s ease;
+}
+button.secondary:hover, .btn-secondary:hover { border-color: var(--brand); color: var(--brand); }
+button.ghost {
+  background: transparent; color: var(--brand); border: 1px solid var(--brand); border-radius: 7px;
+  padding: 9px 16px; font-size: 13.5px; font-weight: 600; cursor: pointer; font-family: inherit;
+}
+button.ghost:hover { background: var(--brand-tint); }
+button:disabled { opacity: .5; cursor: wait; }
+.btn-small { padding: 8px 16px; font-size: 13.5px; }
+.btn-large { padding: 15px 30px; font-size: 16px; }
+.btn-row { display: flex; gap: 8px; margin-top: 16px; flex-wrap: wrap; }
+/* 본문 속 보조 링크(버튼처럼 보이지 않아야 하는 텍스트 CTA) */
+.text-link { font-size: 14.5px; color: var(--text-muted); text-decoration: none; border-bottom: 1px solid var(--border-strong); padding-bottom: 2px; }
+.text-link:hover { color: var(--brand); border-color: var(--brand); }
+/* ---- 공시 원문 링크(접수번호 자체를 링크 텍스트로 쓰지 않는 공용 패턴,
+   site-chrome.js의 brinkFilingLinkHtml()가 생성) — home.html에만 있던
+   정의를 공유 토큰으로 승격(2026-12-13, 근거 링크 일관화). ---- */
+.memo-evidence-link { display: inline-flex; align-items: center; gap: 6px; font-size: 13.5px; color: var(--brand); text-decoration: none; border-bottom: 1px solid transparent; }
+.memo-evidence-link:hover { border-color: var(--brand); }
+.memo-evidence-link svg { flex-shrink: 0; }
+/* ---- /cases 등 "같은 동작이 여러 행에 반복"되는 목록용 버튼 — 반복되는
+   행에서는 브랜드 레드 단색을 쓰지 않고 외곽선/고스트로 눌러서, 레드는
+   화면 전체에서 "지금 눌러야 하는 하나의 동작"에만 남게 한다. 높이 44px/
+   너비 약 140px/모서리 6px를 시작 규격으로 둔다(2026-12-09). ---- */
+.btn-row-action {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  height: 44px; min-width: 140px; padding: 0 16px; border-radius: 6px;
+  font-size: 13.5px; font-weight: 600; font-family: inherit; text-decoration: none;
+  cursor: pointer; white-space: nowrap; box-sizing: border-box;
+  background: transparent; color: var(--text); border: 1px solid var(--border-strong);
+  transition: border-color .15s ease, color .15s ease, background-color .15s ease;
+}
+.btn-row-action:hover { border-color: var(--brand); color: var(--brand); }
+.btn-row-action.primary { color: var(--brand); border-color: var(--brand); }
+.btn-row-action.primary:hover { background: var(--brand-tint); }
+
+/* ---- 판정 배지 — 색 + 문구를 항상 함께(색만으로 구분하지 않음), 999px 알약형 ---- */
+.badge, .verdict-badge { display: inline-flex; align-items: center; padding: 5px 13px; border-radius: 999px; font-size: 13px; font-weight: 700; white-space: nowrap; }
+.badge.ok, .verdict-badge.ok { background: var(--verdict-ok-bg); color: var(--verdict-ok-text); }
+.badge.bad, .verdict-badge.shortfall { background: var(--verdict-shortfall-bg); color: var(--verdict-shortfall-text); }
+.badge.warn, .verdict-badge.pending { background: var(--verdict-pending-bg); color: var(--verdict-pending-text); }
+.badge.running { background: var(--measured-bg); color: var(--measured-text); }
+/* 목록에 반복 등장하는 보조 상태(예: "저장 결과 있음")는 알약 배지보다
+   더 작은 점+텍스트 표시로 — 4종을 전부 같은 필 배지로 찍으면 전부
+   "경고"처럼 보인다(2026-12-09). */
+.status-dot-label { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--text-muted); font-weight: 600; }
+.status-dot-label .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--verdict-ok-fill); flex: none; }
+/* 보조 사실(자료확보/부채증감검증 등)은 배지가 아니라 중립 텍스트로 — 알약형을
+   쓰지 않아 "판정"처럼 보이지 않게 한다. */
+.aux-fact { font-size: 12.5px; color: var(--text-muted); }
+.aux-fact + .aux-fact::before { content: "·"; margin: 0 6px; color: var(--border-strong); }
+
+/* ---- 패널·입력폼·테이블 공통 ---- */
+.panel { background: var(--bg-card); border: 1px solid var(--border); border-radius: 16px; padding: 24px 26px; margin-bottom: 20px; }
+.panel h2 { margin: 0 0 2px; font-size: 17px; }
+.panel .sub { color: var(--text-muted); font-size: 13px; margin-bottom: 14px; }
+.section-heading { font-size: 13px; color: var(--text-muted); font-weight: 700; text-transform: uppercase; letter-spacing: .03em; margin: 0 0 10px; }
+
+.field-row { display: flex; gap: 14px; flex-wrap: wrap; align-items: end; margin-bottom: 4px; }
+.field { display: flex; flex-direction: column; gap: 4px; }
+.field label { font-size: 12px; color: var(--text-muted); }
+.field input, .field select, select {
+  background: var(--bg-alt); border: 1px solid var(--border); color: var(--text);
+  padding: 8px 10px; border-radius: 7px; font-size: 13.5px; min-width: 120px; font-family: inherit;
+}
+
+table.basis { width: 100%; border-collapse: collapse; font-size: 13.5px; margin-top: 8px; }
+table.basis th, table.basis td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); }
+table.basis th { color: var(--text-muted); font-weight: 600; font-size: 12.5px; }
+table.basis td.num { font-variant-numeric: tabular-nums; text-align: right; font-family: ui-monospace, "SFMono-Regular", Menlo, monospace; }
+table.basis a { color: var(--brand); text-decoration: none; }
+table.basis a:hover { text-decoration: underline; }
+table.basis tr.decisive { background: var(--brand-tint); }
+.table-wrap { overflow-x: auto; }
+/* 좁은 화면에서 셀이 전부 줄바꿈되면 .table-wrap의 가로 스크롤이 실제로
+   걸리지 않고 글자만 여러 줄로 눌린다(2026-12-10, 실제 캡처로 발견) —
+   첫 칸(항목명)만 자유롭게 줄바꿈하고 나머지 칸은 한 줄로 고정해, 표
+   전체 폭이 뷰포트보다 넓어지면 자연스럽게 가로 스크롤이 걸리게 한다. */
+@media (max-width: 640px) {
+  table.basis th:not(:first-child), table.basis td:not(:first-child) { white-space: nowrap; }
+}
+
+code { background: var(--bg-alt); padding: 1px 5px; border-radius: 4px; font-size: 12px; border: 1px solid var(--border); }
+
+/* ---- 시나리오 카드 — kind: assumption(가정, 사실 아님) | altscope(실제
+   공시, 다른 범위) | followup(실제 후속 공시로 재확인) ---- */
+.scenario-card { margin-top: 14px; border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; background: var(--bg-alt); }
+.scenario-card.kind-assumption { border-color: #d8c08a; background: #fdf8ee; }
+.scenario-card.kind-followup { border-color: #b9d6c6; background: #f3faf6; }
+.scenario-flag { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 13px; margin-bottom: 8px; }
+.scenario-flag.assumption { color: #8a6416; }
+.scenario-flag.altscope { color: var(--text-muted); }
+.scenario-flag.followup { color: #2a6b47; }
+/* 다크모드 변형 — 이전에는 @media 가드 없이 :root:not([data-theme="light"])만
+   써서 라이트 모드에서도 항상 적용되던 버그가 있었다(2026-12-08, 실제
+   화면 캡처로 발견 — 시스템 설정과 무관하게 이 네 요소가 항상 어둡게
+   보였다). 메인 토큰 블록(위 :root/@media 패턴)과 동일한 3단 구조로
+   고쳤다: 기본(라이트) → @media 시스템 다크 → data-theme="dark" 명시 토글. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .scenario-card.kind-assumption { background: #3a3220; border-color: #6b5a30; }
+  :root:not([data-theme="light"]) .scenario-card.kind-followup { background: #203a2c; border-color: #3a6b4e; }
+  :root:not([data-theme="light"]) .scenario-flag.assumption { color: #e0c070; }
+  :root:not([data-theme="light"]) .scenario-flag.followup { color: #8fd6ab; }
+}
+:root[data-theme="dark"] .scenario-card.kind-assumption { background: #3a3220; border-color: #6b5a30; }
+:root[data-theme="dark"] .scenario-card.kind-followup { background: #203a2c; border-color: #3a6b4e; }
+:root[data-theme="dark"] .scenario-flag.assumption { color: #e0c070; }
+:root[data-theme="dark"] .scenario-flag.followup { color: #8fd6ab; }
+.scenario-condition { font-size: 13.5px; color: var(--text); }
+.before-after { display: flex; align-items: center; gap: 10px; font-size: 13.5px; flex-wrap: wrap; margin-top: 8px; }
+.before-after .ba-arrow { color: var(--text-muted); font-size: 16px; }
+.ba-box { background: var(--bg-card); border: 1px solid var(--border); border-radius: 7px; padding: 8px 12px; }
+.ba-box .ba-label { font-size: 11px; color: var(--text-muted); }
+.ba-box .ba-value { font-weight: 700; }
+
+/* ---- 분석 화면 전용 컴포넌트(이슈어탭·헤드라인·실행단계·로그 등) ---- */
+.issuer-tabs { display: flex; gap: 8px; margin-bottom: 18px; flex-wrap: wrap; }
+.issuer-tab {
+  flex: 1 1 220px; text-align: left; background: var(--bg-card); border: 1.5px solid var(--border);
+  border-radius: 10px; padding: 12px 16px; cursor: pointer; transition: border-color .12s, background-color .12s;
+}
+.issuer-tab:hover { border-color: var(--brand); }
+.issuer-tab.active { border-color: var(--brand); background: var(--brand-tint); }
+.issuer-tab .name { font-weight: 700; font-size: 14.5px; }
+.issuer-tab .desc { color: var(--text-muted); font-size: 12px; margin-top: 2px; }
+
+.headline { border-top: 1px solid var(--border); margin-top: 14px; padding-top: 16px; }
+.headline-grid { display: grid; grid-template-columns: auto 1fr; gap: 14px 24px; align-items: start; }
+@media (max-width: 640px) { .headline-grid { grid-template-columns: 1fr; } }
+.hl-item .label { font-size: 12px; color: var(--text-muted); margin-bottom: 3px; }
+.hl-item .value { font-size: 15px; font-weight: 700; }
+.hl-item .value.big { font-size: 22px; }
+.hl-item .unit { font-size: 12px; color: var(--text-muted); font-weight: 400; margin-left: 4px; }
+.hl-item .sub-note { font-size: 11.5px; color: var(--text-muted); margin-top: 3px; }
+/* "계산식 보기" — 결과 개요는 쉬운 말로, 정확한 기호(G=D-R 등)는 이
+   펼침 안에서만. 분석 결과 화면·방법론 페이지가 공유한다. */
+.formula-detail { margin-top: 10px; }
+.formula-detail summary { cursor: pointer; font-size: 12.5px; color: var(--brand); font-weight: 600; }
+.formula-body { font-size: 12.5px; color: var(--text-muted); margin-top: 6px; line-height: 1.7; }
+.formula-box { background: var(--bg-alt); border-radius: 10px; padding: 12px 16px; font-size: 13.5px; margin: 12px 0; }
+.reason-line {
+  margin-top: 12px; padding: 10px 14px; background: var(--bg-alt); border-left: 3px solid var(--brand);
+  border-radius: 0 6px 6px 0; font-size: 13.5px;
+}
+/* ── 판정 요약 카드(2026-12-15) ─────────────────────────────────
+   발행사·판정·결론·금액·기준일이 각각 따로 떠 있어 가장 중요한 금액이
+   본문 글씨 크기로 묻혔다. 한 덩어리로 묶고 금액을 초점으로 올린다. */
+.verdict-card {
+  border: 1px solid var(--border); border-radius: 14px; background: var(--bg-card);
+  padding: 22px 24px; margin-bottom: 18px;
+}
+.vc-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+.vc-name { font-size: 21px; font-weight: 800; color: var(--text); letter-spacing: -.01em; word-break: keep-all; }
+.vc-ticker { font-size: 12.5px; color: var(--text-muted); margin-top: 2px; font-variant-numeric: tabular-nums; }
+.vc-reason {
+  font-size: 15px; color: var(--text); line-height: 1.6; margin-top: 10px;
+  max-width: 64ch; word-break: keep-all; text-wrap: balance;
+}
+.vc-amount { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--rule-soft); }
+.vc-amount-label { font-size: 12px; color: var(--text-muted); font-weight: 600; }
+.vc-amount-value {
+  font-size: 30px; font-weight: 800; color: var(--text); letter-spacing: -.02em;
+  font-variant-numeric: tabular-nums; margin-top: 3px; line-height: 1.2;
+}
+.vc-unit { font-size: 13px; font-weight: 600; color: var(--text-muted); margin-left: 8px; letter-spacing: 0; }
+.vc-meta {
+  display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 16px;
+  font-size: 12.5px; color: var(--text-muted);
+}
+.vc-meta b { font-weight: 600; color: var(--text-muted); margin-right: 5px; }
+.range-note { font-size: 12.5px; color: var(--text-muted); margin-top: -6px; margin-bottom: 4px; max-width: 72ch; word-break: keep-all; }
+
+/* 결과 화면의 "다른 발행사 분석하기" — 결과를 보다가 입력 폼으로
+   되돌아가는 전환 버튼. 결론보다 앞에 놓이므로 눈에 띄되 주요 동작처럼
+   보이지는 않아야 한다. 아래 여백이 0이라 결과 패널에 붙어 있었다. */
+#run-panel-toggle {
+  margin: 2px 0 22px; color: var(--text-muted);
+  border-color: var(--border); border-radius: 999px; padding: 9px 18px; font-size: 13.5px;
+}
+#run-panel-toggle:hover { color: var(--brand); border-color: var(--brand); background: var(--brand-tint); }
+#run-panel-toggle svg { width: 14px; height: 14px; flex-shrink: 0; }
+
+/* ── 보조 검증 — 판정을 바꾸지 않는 확인 항목. 접는 장치는 두지 않는다
+   (2026-12-15): 검증 범위를 분모까지 공개하는 것이 이 제품의 신뢰성
+   근거인데, 숨길 수단이 있으면 그 주장이 약해진다. ── */
+.supporting-checks { margin-top: 22px; border-top: 1px solid var(--rule-soft); padding-top: 18px; }
+.supporting-checks .sc-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.supporting-checks .sc-title { font-size: 17px; font-weight: 700; color: var(--text); letter-spacing: -.01em; }
+.supporting-checks .sc-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.supporting-checks .sc-chip {
+  font-size: 12.5px; color: var(--text-muted); background: var(--bg-alt);
+  border-radius: 6px; padding: 3px 9px; white-space: nowrap;
+}
+.supporting-checks .sc-body { margin-top: 4px; }
+
+/* ── 분석 결과 화면 읽기 크기(2026-12-15) ───────────────────────────
+   소제목이 13px 라벨 크기(.section-heading의 테마 기본값)라 본문과
+   구분되지 않았고, 본문도 12.5~13.5px로 작았다. /methodology에서 고친
+   D-151과 같은 원인 — 공용 클래스 하나가 "라벨"과 "소제목" 두 역할을
+   겸하고 있다. 결과 영역(#result-panel)으로만 범위를 한정해 다른
+   페이지는 건드리지 않는다. /account도 같은 id를 쓰므로 함께 적용된다. */
+#result-panel .section-heading {
+  font-size: 17px; font-weight: 700; color: var(--text);
+  text-transform: none; letter-spacing: -.01em;
+  margin: 26px 0 10px; line-height: 1.4;
+}
+#result-panel .scenario-condition,
+#result-panel .scenario-desc { font-size: 14.5px; line-height: 1.75; }
+/* 보조 검증 안의 하위 제목은 한 단 낮춘다 — 묶음 제목(17px)과 그 안의
+   항목이 같은 크기면 "묶였다"는 사실이 안 보인다(2026-12-15 실측). */
+#result-panel .supporting-checks .section-heading {
+  font-size: 15px; margin: 18px 0 8px;
+}
+#result-panel table.basis td,
+#result-panel .memo-evidence-link { font-size: 14.5px; }
+#result-panel table.basis th { font-size: 13.5px; }
+#result-panel .hl-item .label { font-size: 13px; }
+#result-panel .hl-item .value { font-size: 16px; }
+#result-panel .hl-item .sub-note { font-size: 12.5px; }
+#result-panel .muted { font-size: 13px; }
+#result-panel .range-note { font-size: 13.5px; }
+#result-panel .vc-meta { font-size: 13.5px; }
+#result-panel .scenario-flag { font-size: 14px; }
+#result-panel .result-secondary { font-size: 14.5px; }
+/* 항목이 여럿인 설명은 "·"로 이어 붙이지 않고 줄로 나눈다 — 한 줄에
+   네 값이 들어가면 어디가 끊기는지 눈으로 찾아야 한다(2026-12-15). */
+#result-panel .meta-lines > div { margin-bottom: 3px; }
+#result-panel .meta-lines > div:last-child { margin-bottom: 0; }
+#result-panel .meta-lines b { color: var(--text-muted); font-weight: 600; margin-right: 7px; }
+#result-panel .basis-footnote { margin-top: 10px; line-height: 1.7; }
+#result-panel .basis-footnote b { color: var(--text); font-weight: 600; }
+/* 본문 문장은 한국어 단어 단위로 끊고, 짧은 문단은 줄 길이를 고르게 */
+#result-panel .scenario-condition,
+#result-panel .scenario-desc,
+#result-panel .range-note,
+#result-panel .vc-reason { word-break: keep-all; text-wrap: pretty; }
+/* 핵심 수치·판정어는 굵게 — 문장 안에서 눈이 먼저 닿아야 하는 것들 */
+#result-panel .scenario-condition b,
+#result-panel .scenario-condition strong { color: var(--text); font-weight: 700; }
+
+.result-issuer-row { font-size: 13px; color: var(--text-muted); margin-bottom: 2px; }
+.result-issuer-name { font-size: 20px; font-weight: 800; color: var(--text); }
+.result-verdict-row { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 6px; }
+.reason-inline { font-size: 15px; color: var(--text); }
+
+.steps { margin-top: 18px; }
+.step-list { display: flex; flex-direction: column; gap: 2px; }
+.step {
+  display: grid; grid-template-columns: 22px 150px 1fr; gap: 10px; align-items: start;
+  padding: 9px 4px; border-bottom: 1px solid var(--border);
+}
+.step:last-child { border-bottom: none; }
+.step .dot { width: 9px; height: 9px; border-radius: 50%; margin-top: 5px; background: var(--verdict-ok-fill); }
+.step .dot.pending { background: var(--verdict-missing-fill); }
+.step .dot.warn { background: var(--verdict-pending-fill); }
+.step-name { font-weight: 600; font-size: 13.5px; }
+.step-desc { font-size: 13px; color: var(--text); }
+.step-desc.muted { color: var(--text-muted); }
+/* 좁은 화면에서 150px 고정 칸 때문에 설명 칸이 90px 안쪽으로 눌려
+   단어가 한 줄에 한두 개씩만 들어가던 문제(2026-12-10, 실제 캡처로
+   발견) — 이 폭에서는 점+이름을 한 줄로, 설명은 그 아래 전체 폭으로. */
+@media (max-width: 600px) {
+  .step { grid-template-columns: 16px 1fr; grid-template-areas: "dot name" ". desc"; }
+  .step .dot { grid-area: dot; }
+  .step-name { grid-area: name; }
+  .step-desc { grid-area: desc; margin-top: 2px; }
+}
+
+details.log { margin-top: 14px; border-top: 1px solid var(--border); padding-top: 10px; }
+details.log summary { cursor: pointer; font-size: 13px; color: var(--brand); font-weight: 600; }
+.trace-step { font-size: 12.5px; padding: 7px 0; border-bottom: 1px dashed var(--border); }
+.trace-step:last-child { border-bottom: none; }
+.trace-step .stage { color: var(--brand); font-weight: 700; margin-right: 6px; }
+
+.error-box {
+  margin-top: 12px; border: 1px solid var(--verdict-shortfall-text); background: var(--verdict-shortfall-bg);
+  border-radius: 8px; padding: 10px 14px; font-size: 13px; color: var(--verdict-shortfall-text); white-space: pre-wrap;
+}
+.loading-box {
+  margin-top: 12px; border: 1px dashed var(--brand); border-radius: 8px; padding: 10px 14px;
+  font-size: 13px; color: var(--brand);
+}
+.empty-box {
+  margin-top: 12px; border: 1px dashed var(--border-strong); border-radius: 8px; padding: 14px 16px;
+  font-size: 13.5px; color: var(--text-muted); text-align: center;
+}
+.scope-note { font-size: 12.5px; color: var(--text-muted); margin: 10px 0; padding: 9px 12px; background: var(--bg-alt); border-left: 3px solid var(--border); border-radius: 0 6px 6px 0; }
+.secondary-action { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border); }
+.secondary-action .hint { font-size: 12.5px; color: var(--text-muted); margin-bottom: 8px; }
+.footnote-panel { border-left: 3px solid var(--text-muted); }
+.footnote-panel summary { cursor: pointer; font-weight: 700; font-size: 13.5px; }
+.footnote-panel p { font-size: 13px; margin: 10px 0 0; color: var(--text); }
+.footnote-panel p strong { color: var(--text); }
+
+/* =====================================================================
+   공통 사이트 크롬 — 헤더·네비·모바일 메뉴·푸터 (2026-12-08 신규)
+   ===================================================================== */
+.site-header { border-bottom: 1px solid var(--header-border); background: var(--header-bg); box-shadow: var(--header-shadow); position: sticky; top: 0; z-index: 20; }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; padding-top: 18px; padding-bottom: 18px; gap: 20px; }
+.wordmark { font-size: 21px; font-weight: 800; letter-spacing: -0.01em; color: var(--text); font-family: var(--font-kr); text-decoration: none; }
+.wordmark .dot { color: var(--brand); }
+.site-nav { display: flex; align-items: center; gap: 26px; }
+.site-nav a { text-decoration: none; color: var(--text-muted); font-size: 14px; border-bottom: 1px solid transparent; padding-bottom: 2px; transition: color .15s ease, border-color .15s ease; }
+.site-nav a:hover, .site-nav a:focus-visible { color: var(--brand); border-color: var(--brand); }
+.site-nav a.active { color: var(--text); border-color: var(--brand); font-weight: 600; }
+/* 메뉴 묶음 구분선(2026-12-15) — 앞은 방법·검증, 뒤는 실행·결과 열람.
+   처음엔 --border-strong(#cccbbc)을 썼는데 흰 헤더 대비가 1.64:1이라
+   1px 선에서는 사실상 안 보여 "간격만 벌어진 것"으로 읽혔다. 글자색을
+   반투명으로 깔아 2.3:1(라이트)·2.7:1(다크)로 올린다 — 색을 직접 박지
+   않고 --text-muted를 쓰므로 다크 모드에서도 같은 농도로 따라간다.
+   gap이 26px이라 선 양옆 여백은 충분해 margin을 따로 주지 않는다. */
+.nav-sep {
+  width: 1px; height: 18px; flex-shrink: 0;
+  background: var(--text-muted); opacity: .5;
+}
+/* 모바일은 세로 목록이라 세로선 대신 가로선 한 줄로 같은 구분을 준다. */
+.mobile-nav-sep { display: block; height: 1px; background: var(--border); margin: 6px 28px; }
+.header-actions { display: flex; align-items: center; gap: 14px; }
+
+/* ---- 해/달 테마 토글 ----------------------------------------------
+   아이콘 교체를 JS가 아니라 CSS가 한다. JS로 갈아끼우면 스크립트가 돌기
+   전 첫 페인트에 잘못된 아이콘이 잠깐 보인다. 보여야 할 것은 "지금 누르면
+   가게 될 모드"다 — 라이트일 때 달, 다크일 때 해.
+   세 상태를 전부 덮는다: 라이트 기본 / 시스템 다크(명시 light 제외) /
+   명시 dark. */
+/* 전역 버튼 규칙이 button:not(.ghost):not(.secondary)... 형태라 특이도가
+   (0,4,1)이다 — .theme-toggle(0,1,0)로는 못 이긴다. 2026-12-11에 실제로
+   이 충돌에 걸려 토글이 빨간 덩어리로 렌더됐다(CDP로 승자 규칙을 직접
+   조회해 찾음). 저장소가 이미 쓰는 방식대로 그 규칙에 :not(.theme-toggle)을
+   추가해 제외했다. */
+.theme-toggle {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px; padding: 0; flex-shrink: 0;
+  background: transparent; border: 1px solid var(--border-strong); border-radius: 999px;
+  color: var(--text-muted); cursor: pointer;
+  transition: color .15s ease, border-color .15s ease;
+}
+.theme-toggle:hover { color: var(--brand); border-color: var(--brand); }
+.theme-toggle svg { width: 17px; height: 17px; display: block; }
+.theme-toggle .icon-moon { fill: currentColor; stroke: none; }
+.theme-toggle .icon-sun { fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; }
+.theme-toggle .icon-sun circle { fill: none; }
+
+/* 기본(라이트) — 달만 */
+.theme-toggle .icon-sun { display: none; }
+.theme-toggle .icon-moon { display: block; }
+/* 시스템 다크 — 명시적으로 라이트를 고르지 않았다면 해만 */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme-toggle .icon-moon { display: none; }
+  :root:not([data-theme="light"]) .theme-toggle .icon-sun { display: block; }
+}
+/* 명시 다크 — 시스템이 라이트여도 해만 */
+:root[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+:root[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+/* 명시 라이트 — 시스템이 다크여도 달만 */
+:root[data-theme="light"] .theme-toggle .icon-moon { display: block; }
+:root[data-theme="light"] .theme-toggle .icon-sun { display: none; }
+.header-user { display: flex; align-items: center; gap: 12px; }
+.header-user-email { font-size: 13px; color: var(--text-muted); max-width: 160px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.header-link { font-size: 14px; color: var(--text); text-decoration: none; font-weight: 600; }
+.header-link:hover { color: var(--brand); }
+.mobile-menu-toggle {
+  display: none; background: transparent; border: 1px solid var(--border-strong); color: var(--text);
+  border-radius: 7px; padding: 7px 11px; font-size: 16px; cursor: pointer; line-height: 1;
+}
+.mobile-nav { display: none; flex-direction: column; border-top: 1px solid var(--border); background: var(--bg); }
+.mobile-nav.open { display: flex; }
+.mobile-nav a, .mobile-nav button {
+  display: block; width: 100%; text-align: left; padding: 14px 28px; font-size: 15px; color: var(--text);
+  text-decoration: none; border-bottom: 1px solid var(--border); background: none; border-radius: 0;
+}
+.mobile-nav button { font-family: inherit; cursor: pointer; }
+
+@media (max-width: 860px) {
+  .site-nav { display: none; }
+  .header-actions .header-user-email { display: none; }
+  .mobile-menu-toggle { display: inline-flex; align-items: center; justify-content: center; }
+}
+
+.site-footer { border-top: 1px solid var(--footer-border); background: var(--footer-bg); color: var(--footer-text); margin-top: 96px; padding: 34px 0; }
+.site-footer .wrap { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 13px; color: var(--footer-text); }
+/* 푸터 링크 — 본문 글자색보다 밝게 해서 "누를 수 있는 것"임을 드러낸다
+   (어두운 갈색 바탕이라 밑줄만으로는 약하다). */
+.site-footer .footer-meta { white-space: nowrap; }
+.site-footer .footer-meta a { color: var(--footer-text-strong); text-decoration: none; border-bottom: 1px solid var(--footer-border); padding-bottom: 1px; }
+.site-footer .footer-meta a:hover { border-bottom-color: var(--footer-text-strong); }
+.site-footer a { color: var(--footer-text-strong); }
+.site-footer strong, .site-footer b { color: var(--footer-text-strong); }
+
+/* ---- 폼(가입·로그인) 공통 ---- */
+.auth-card { max-width: 420px; margin: 60px auto; }
+.auth-card h1 { font-size: 24px; margin: 0 0 6px; }
+.auth-card .sub { color: var(--text-muted); font-size: 13.5px; margin-bottom: 22px; }
+.auth-form { display: flex; flex-direction: column; gap: 16px; }
+.auth-form .field { gap: 6px; }
+.auth-form .field label { font-size: 13px; color: var(--text); font-weight: 600; }
+.auth-form .field input { width: 100%; padding: 10px 12px; font-size: 14.5px; }
+.auth-form .field-error { color: var(--verdict-shortfall-text); font-size: 12.5px; }
+.auth-form .form-error { color: var(--verdict-shortfall-text); font-size: 13.5px; background: var(--verdict-shortfall-bg); border-radius: 7px; padding: 10px 12px; }
+.auth-form .form-note { font-size: 13px; color: var(--text-muted); margin-top: 4px; }
+.auth-switch { font-size: 13.5px; color: var(--text-muted); margin-top: 18px; text-align: center; }
+.auth-switch a { color: var(--brand); text-decoration: none; font-weight: 600; }
+/* 가입 버튼 바로 아래 동의 안내 — 작게, 그러나 링크는 분명하게. */
+.auth-consent { font-size: 12px; color: var(--text-muted); margin: 12px 0 0; text-align: center; line-height: 1.6; word-break: keep-all; }
+.auth-consent a { color: var(--brand); text-decoration: none; border-bottom: 1px solid var(--brand-tint); }
+
+/* ---- 공용 유틸 ---- */
+.status-pill-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.muted { color: var(--text-muted); }
+
+/* =====================================================================
+   페이지 공통 헤더 — /cases·/methodology·/validation·/analysis가 각자
+   <style>로 제목·부제 크기를 따로 선언하던 중복을 흡수(2026-12-10 개편).
+   ===================================================================== */
+/* 2026-12-11 — 페이지 제목이 섹션 제목과 거의 같은 크기(30 대 25)라
+   상위 개념으로 읽히지 않는다는 지적. 타입 스케일을 한 줄로 세운다:
+   홈 히어로 40 > 페이지 제목 36 > 섹션 h2 25 > 소제목 17.5 > 본문 16
+   (각 단계 약 1.44배). 아래 여백도 8px은 너무 붙어서 제목과 첫 섹션이
+   한 덩어리로 보였다 — 24px으로 띄운다. */
+.page-head { max-width: 720px; padding: 44px 0 24px; }
+.page-title { font-size: 36px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.22; margin: 0 0 14px; color: var(--text); text-wrap: balance; word-break: keep-all; }
+.page-lede { font-size: 15.5px; color: var(--text-muted); line-height: 1.7; margin: 0; max-width: 70ch; }
+@media (max-width: 860px) { .page-title { font-size: 30px; } }
+@media (max-width: 640px) { .page-title { font-size: 25px; } .page-head { padding: 28px 0 18px; } }
+
+/* ---- 신뢰 지표 띠 — 실제 실측 수치로 구성(홈, 2026-12-10 신규) ---- */
+.stat-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; margin: 36px 0; }
+.stat-strip-item { background: var(--bg-card); padding: 20px 18px; text-align: center; }
+.stat-strip-value { font-size: 26px; font-weight: 800; color: var(--text); font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+/* 한글은 기본값(break-all 유사)으로 단어 중간에서 끊긴다 — "(89개사 실행 전
+   체)"처럼 괄호 안이 갈라지는 문제를 막는다. keep-all은 어절 단위로만
+   끊고, nowrap으로 감싼 조각은 통째로 다음 줄로 넘어간다. */
+.stat-strip-label { font-size: 12.5px; color: var(--text-muted); margin-top: 4px; line-height: 1.5; word-break: keep-all; overflow-wrap: break-word; }
+.nowrap { white-space: nowrap; }
+
+/* ---- 분석 사례 디렉터리 — 반복되는 div 행 대신 실제 표(2026-12-10
+   개편, "내부 대시보드처럼 보인다"는 지적에 대응). 상태는 칸 하나에
+   압축해서 배지·점·보조텍스트가 행마다 따로 흩어지지 않게 한다. ---- */
+.directory-table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 12px; }
+table.directory-table { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 560px; }
+table.directory-table th {
+  text-align: left; padding: 11px 16px; font-size: 12px; color: var(--text-muted); font-weight: 700;
+  text-transform: uppercase; letter-spacing: .03em; border-bottom: 2px solid var(--border-strong);
+  background: var(--bg-alt); white-space: nowrap;
+}
+table.directory-table td { padding: 12px 16px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+table.directory-table tbody tr:last-child td { border-bottom: none; }
+table.directory-table tbody tr:hover { background: var(--bg-alt); }
+.directory-ticker { font-weight: 700; color: var(--text); }
+.directory-company { color: var(--text-muted); margin-left: 6px; }
+.directory-status-cell { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.directory-action-cell { text-align: right; white-space: nowrap; }
+@media (max-width: 640px) {
+  table.directory-table { font-size: 13px; }
+  table.directory-table th:nth-child(1), table.directory-table td:nth-child(1) { position: sticky; left: 0; background: var(--bg-card); }
+}
+
+/* ---- 결과 화면 보충 섹션 — 판정·범위·근거·PDF(핵심 4단)와 후보목록·
+   실행단계 같은 보충 조사 내역을 시각적으로 구분한다(2026-12-10,
+   "결과는 판정→범위→근거→PDF 순으로" 지침 대응). 핵심 4단은 .panel
+   기본 배경 그대로, 보충 섹션만 더 옅은 톤+작은 라벨로 한 단 낮춘다. ---- */
+.result-secondary { margin-top: 20px; padding: 16px 18px; background: var(--bg-alt); border-radius: 10px; }
+.result-secondary .section-heading { margin-bottom: 8px; }
+.result-secondary + .result-secondary { margin-top: 10px; }
+
+/* ---- 실행 중 표시 — 점 깜빡임으로 "진행 중"을 전달(모션 최소화,
+   prefers-reduced-motion 존중). ---- */
+.loading-box { display: flex; align-items: center; gap: 10px; }
+.loading-box::before {
+  content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--brand); flex: none;
+  animation: brink-pulse 1.4s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) { .loading-box::before { animation: none; } }
+@keyframes brink-pulse { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
+
+/* ---- 공시 근거 표 헤더 강조 — 판정을 가른 근거가 다른 보조 표와
+   같은 두께로 보이지 않도록 헤더 하단선을 한 단 굵게(2026-12-10). ---- */
+table.basis th { text-transform: uppercase; letter-spacing: .03em; border-bottom: 2px solid var(--border-strong); }
+
+
+/* 본문 섹션 사이 구분선.
+   섹션 자체에 border-top을 주면 화면 양끝까지 선이 닿아 헤더/푸터 경계와
+   구분이 안 된다. 안쪽 .wrap에 그어 본문 폭 안에서만 보이게 하고, 색도
+   한 단 밝은 --rule-soft를 쓴다. */
+.section-divider { border-top: 0; position: relative; }
+.section-divider::before {
+  content: ""; position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+  width: min(1104px, 100% - 56px);
+  border-top: 1px solid var(--rule-soft);
+}
+
+
+/* 문맥이 바뀌는 자리에서 줄을 넘긴다.
+   한글은 기본값이 단어 중간에서도 끊기고, 자동 줄바꿈은 문장 중간
+   아무 데서나 잘린다("...20초 안팎이라 / "어디부터 볼지"를..."처럼).
+   - keep-all   : 어절 단위로만 분절
+   - text-wrap:pretty : 마지막 줄에 한 어절만 남는 것(고아)을 줄인다
+   - .br-lg     : 문장·절이 바뀌는 자리에 넣어 두고, 좁은 화면에서는
+                  자동 줄바꿈에 맡긴다(강제 줄바꿈이 오히려 어색해지므로) */
+.lede, .section-sub, .impact-note, .scenario-desc, .stat-strip-label,
+.memo-conclusion, .memo-calc-label, .final-cta .flow,
+.page-lede, .page-lede-sub, .sub, .sub-note, .note, .section-heading,
+.scenario-condition, .box-b, td, p {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+/* 리드 아래 보조 한 줄 — 본문보다 한 단 작고 흐리게 */
+.page-lede-sub { font-size: 14.5px; color: var(--text-muted); margin-top: 10px; max-width: 70ch; }
+
+/* 긴 본문은 읽기 폭을 제한한다. .section-sub가 1160px까지 늘어나 한 줄에
+   90자 넘게 들어가고 있었다 — 그 상태에서 강제 줄바꿈을 넣으면 400px짜리
+   짧은 줄이 섞여 오히려 더 어색해진다. 폭을 먼저 잡고 자동 줄바꿈에
+   맡기는 쪽이 맞다(일반적인 가독 범위는 45~75자). */
+/* 짧은 블록(6줄 이하)은 balance로 줄 길이를 고르게 나눈다 — 마지막 줄에
+   한 조각만 남는 것을 브라우저가 알아서 피한다. 긴 블록에는 적용되지
+   않으므로(Chromium 6줄 제한) pretty를 함께 둔다. */
+.section-sub, .box-b, .note, .impact-note, .scenario-desc, .page-lede { max-width: 72ch; text-wrap: balance; }
+.sub { max-width: 78ch; }
+.br-lg { display: none; }
+@media (min-width: 861px) { .br-lg { display: inline; } }

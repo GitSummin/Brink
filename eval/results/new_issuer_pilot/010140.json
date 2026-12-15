@@ -1,0 +1,235 @@
+{
+  "state": {
+    "ticker": "010140",
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "case_id": "89c63e3f-22ad-42db-9f5d-94419edc7815",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "00126478",
+    "filing_accession": "20260312001037",
+    "filing_form": "사업보고서 (2025.12)",
+    "filing_filed_at": "2026-03-12",
+    "issuer_id": "00126478",
+    "market": "kr-dart",
+    "filing_ref": {
+      "id": "20260312001037",
+      "form_label": "사업보고서 (2025.12)",
+      "filed_at": "2026-03-12",
+      "report_date": null,
+      "raw": {
+        "corp_code": "00126478",
+        "corp_name": "삼성중공업",
+        "stock_code": "010140"
+      }
+    },
+    "d_value": 1454489.650793,
+    "cash_value": 772614.64937,
+    "d_tag": "단기차입금",
+    "d_value_anchor": 1454489.650793,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": null,
+    "credit_facility_candidates": [],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "장기차입금 합계(유동성 대체분 포함, 사채 제외)",
+      "source": "account_fact",
+      "reasons": [
+        "기초(전기) 비교 금액을 같은 응답에서 찾지 못함(frmtrm_amount 없음)"
+      ],
+      "basis": [
+        {
+          "label": "장기차입금",
+          "value": 16740.499976,
+          "period_end": "2025-12-31",
+          "tag": "장기차입금",
+          "accession": "20260312001037"
+        },
+        {
+          "label": "유동성장기부채",
+          "value": null,
+          "period_end": null,
+          "tag": "유동성장기부채",
+          "accession": null
+        }
+      ],
+      "materiality_applied": false,
+      "flag": null,
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "70a2a41a-9bd4-461e-bc3d-4ac5607174c3",
+        "description": "12개월 내 상환 원금 (대차대조표 유동성 분류 태그 — 만기 스케줄 태그 없음)",
+        "accession": "20260312001037",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "5bd6c0a3-f481-4603-a15b-642dd6dbc44b",
+        "description": "현금성 자산",
+        "accession": "20260312001037",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "ef5eb1b7-b586-4f7f-a261-e2f638bb58ec",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "20260312001037",
+        "source": "full_text"
+      },
+      {
+        "span_id": "8276f075-8abc-4d40-a0b6-64df22968f12",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "20260312001037",
+        "source": "full_text"
+      },
+      {
+        "span_id": "6f714658-2679-4587-b980-6080feb6b1d0",
+        "description": "반증 탐색: 분기보고서 (2026.09) 2026-11-16 신용시설 가용액 재확인",
+        "accession": "20261116001822",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=1,454,489.7, 현금=772,614.6 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "원문 근거는 찾았으나 명시적 신용시설을 식별하지 못함 — 미확인 자원 0건으로 판정",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "ef5eb1b7-b586-4f7f-a261-e2f638bb58ec",
+          "8276f075-8abc-4d40-a0b6-64df22968f12"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 장기차입금 합계(유동성 대체분 포함, 사채 제외)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "신용시설 후보 없음 — 현금·확정 자원만으로 범위 산출",
+        "g_min": 681875.0014229999,
+        "g_max": 681875.0014229999,
+        "verdict": "shortfall_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "recompute",
+        "description": "0/0개 자원 반영 후 재계산 — 더 이상 미확인 변수 없음",
+        "g_min": 681875.0014229999,
+        "g_max": 681875.0014229999,
+        "verdict": "shortfall_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "falsify_conclusion",
+        "description": "'분기보고서 (2026.09) 2026-11-16'의 동일 태그(단기차입금) 대조 — D 1,454,489.7 → 796,578.5로 증가하지 않음(상환의무 증가 근거 없음)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "terminal",
+        "description": "최종 판정: shortfall_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": 681875.0014229999,
+        "g_max": 681875.0014229999,
+        "verdict": "shortfall_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 11,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.008564,
+    "pre_g_min": 681875.0014229999,
+    "pre_g_max": 681875.0014229999,
+    "pre_verdict": "shortfall_confirmed",
+    "remaining_candidates": [],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": 681875.0014229999,
+    "final_g_max": 681875.0014229999,
+    "final_verdict": "shortfall_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 7384,
+    "output_tokens": 236,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": false,
+    "pre_g_min_label": null,
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": false,
+    "final_g_min_label": null,
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "generated_at": "2026-12-10T16:16:09.353977+00:00",
+    "commit": "e25d14f",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0086)"
+  },
+  "company": "삼성중공업"
+}

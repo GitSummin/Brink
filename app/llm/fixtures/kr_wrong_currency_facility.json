@@ -1,0 +1,17 @@
+{
+  "_comment": "실제로 발견한 버그를 고정 재현하는 fixture — 국도화학 2026년 3분기보고서의 '여신한도' 주석에는 추적 대상(원화대출한도)이 아예 없고, 한국무역보험공사와의 USD 단기수출보험계약(약정 USD 659,758,524 / 실행 USD 154,715,840)만 있다. 실제 Claude 호출이 이 USD 약정을 집어 왔고(가드는 숫자 자체가 원문에 실재해 통과시킴), case_pipeline_kr.py에 통화(KRW) 검증을 추가해 거부하도록 수정했다 — 이 fixture는 그 수정의 회귀 테스트용.",
+  "parsed": {
+    "facility_name": "단기수출보험계약 (Short-term Export Insurance Contract)",
+    "committed_amount": 659758524.0,
+    "drawn_amount": 154715840.0,
+    "available_amount": 505042684.0,
+    "maturity_date": null,
+    "currency": "USD",
+    "value_status": "disclosed",
+    "confidence": 0.85,
+    "ambiguity": {
+      "is_ambiguous": false,
+      "branches": []
+    }
+  }
+}

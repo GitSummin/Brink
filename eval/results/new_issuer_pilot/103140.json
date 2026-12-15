@@ -1,0 +1,259 @@
+{
+  "state": {
+    "ticker": "103140",
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "case_id": "58a4bb8a-a39b-426b-896c-10283e7abc27",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "00684714",
+    "filing_accession": "20260312001327",
+    "filing_form": "사업보고서 (2025.12)",
+    "filing_filed_at": "2026-03-12",
+    "issuer_id": "00684714",
+    "market": "kr-dart",
+    "filing_ref": {
+      "id": "20260312001327",
+      "form_label": "사업보고서 (2025.12)",
+      "filed_at": "2026-03-12",
+      "report_date": null,
+      "raw": {
+        "corp_code": "00684714",
+        "corp_name": "풍산",
+        "stock_code": "103140"
+      }
+    },
+    "d_value": 121075.63453,
+    "cash_value": 239069.53214,
+    "d_tag": "유동성장기부채",
+    "d_value_anchor": 113290.484586,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": 113290484586.0,
+    "credit_facility_candidates": [
+      {
+        "name": "loan_commitment_0",
+        "label": "대출약정 (Loan Commitment)",
+        "resource_type": "other",
+        "description": "대출약정 (Loan Commitment)(other) 가용(미인출) 금액 미확인",
+        "query": "대출약정 (Loan Commitment) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '대출약정 (Loan Commitment)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "대출약정",
+          "무역금융"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "장기차입금 합계(유동성 대체분 포함, 사채 제외)",
+      "source": "account_fact",
+      "reasons": [
+        "발행(증가)·상환(감소) 현금흐름 계정 중 하나 이상을 찾지 못함"
+      ],
+      "basis": [
+        {
+          "label": "장기차입금",
+          "value": 142178.039112,
+          "period_end": "2025-12-31",
+          "tag": "장기차입금",
+          "accession": "20260312001327"
+        },
+        {
+          "label": "유동성장기부채",
+          "value": 113290.484586,
+          "period_end": "2025-12-31",
+          "tag": "유동성장기부채",
+          "accession": "20260312001327"
+        },
+        {
+          "label": "장기차입금(기초)",
+          "value": 90406.488524,
+          "period_end": null,
+          "tag": "장기차입금",
+          "accession": "20260312001327"
+        },
+        {
+          "label": "유동성장기부채(기초)",
+          "value": 194322.113744,
+          "period_end": null,
+          "tag": "유동성장기부채",
+          "accession": "20260312001327"
+        }
+      ],
+      "materiality_applied": false,
+      "flag": null,
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "58dc8682-f9c9-46be-93b2-d35e303091a6",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "20260312001327",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "48fa8743-b517-4ea6-9228-b0bb37d4c5db",
+        "description": "현금성 자산",
+        "accession": "20260312001327",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "a0ce2497-550a-4494-a731-e324844ed444",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "20260312001327",
+        "source": "full_text"
+      },
+      {
+        "span_id": "c4ab94af-e6fe-4c4b-bc97-bffc1129df62",
+        "description": "반증 탐색: 분기보고서 (2026.09) 2026-11-16 신용시설 가용액 재확인",
+        "accession": "20261116002151",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=113,290.5, 현금=239,069.5 — 신용시설 가용액 아직 미확인 (아키타입: 현금풍부형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 1건 발견: '대출약정 (Loan Commitment)'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "a0ce2497-550a-4494-a731-e324844ed444"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 장기차입금 합계(유동성 대체분 포함, 사채 제외)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 1건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -125779.04755399999,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "recompute",
+        "description": "0/1개 자원 반영 후 재계산 — 남은 미확인(대출약정 (Loan Commitment))을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -125779.04755399999,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "falsify_conclusion",
+        "description": "'분기보고서 (2026.09) 2026-11-16'의 동일 태그(유동성장기부채)로 D 재대조 — 113,290.5 → 121,075.6(증가 7,785.1) 반영해 재계산, 판정 유지",
+        "g_min": null,
+        "g_max": -117993.89761,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [
+          "d45e0d4c-ae5b-47e1-97c1-547f44f80862"
+        ],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": null,
+        "g_max": -117993.89761,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 12,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.00711,
+    "pre_g_min": null,
+    "pre_g_max": -125779.04755399999,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "loan_commitment_0"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -117993.89761,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 5640,
+    "output_tokens": 294,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "generated_at": "2026-12-11T01:56:43.246143+00:00",
+    "commit": "51d02df",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0071)"
+  },
+  "company": "풍산"
+}

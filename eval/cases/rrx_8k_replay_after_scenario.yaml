@@ -1,0 +1,30 @@
+case_id: rrx_8k_replay_after_scenario
+issuer: RRX
+market: US
+as_of: "2025-11-26"
+tau: 0.0
+task: replay_8k
+variant_of: rrx_8k_replay_after_honest
+label_status: confirmed
+verified_via: real_call
+expected_verdict: sufficiency_confirmed  # 가정 시나리오 — 검증된 사실 아님(아래 notes)
+expected_g_min: -.inf
+expected_g_max: -897.6
+inputs:
+  d_value: 1124.1
+  cash_value: 521.7
+  resolved:
+    revolving_facility_availability: 1500.0  # 약정액 전액 가용 '가정'
+  unresolved:
+    - term_facility_availability
+evidence:
+  - accession: "0000082811-25-000220"
+    form: 8-K
+    filed_at: "2025-11-25"
+    period_end: null
+    claim: "약정 한도 $1,500,000,000 — 가용액이 아니라 '전액 가용'이라는 가정을 대입한 것"
+notes: >
+  ⚠ 이 케이스의 expected_verdict는 검증된 사실이 아니라 가정 시나리오의
+  결과다 — 채점 시 rrx_8k_replay_after_honest(정직한 값)와 혼동하면 안 됨.
+  후속 FY2025 10-K(rrx_base_revolver_confirmed)가 같은 $1,500.0M을 실제
+  가용액으로 추후 확인하지만, 그건 이 8-K 자체의 근거가 아니다.

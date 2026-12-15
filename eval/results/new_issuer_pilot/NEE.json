@@ -1,0 +1,470 @@
+{
+  "state": {
+    "ticker": "NEE",
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "case_id": "1214b19f-9ab3-4dd7-90e4-3b8ad768cce9",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 16,
+    "max_llm_calls": 10,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "0000753308",
+    "filing_accession": "0000753308-26-000015",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-13",
+    "filing_primary_document": "nee-20251231.htm",
+    "issuer_id": "0000753308",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0000753308-26-000015",
+      "form_label": "10-K",
+      "filed_at": "2026-02-13",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "nee-20251231.htm",
+        "cik": "0000753308"
+      }
+    },
+    "d_value": 3499.0,
+    "cash_value": 2812.0,
+    "d_tag": "LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths",
+    "candidate_upper_bounds": {
+      "fpl_revolving_credit_facilities_2": 4500.0,
+      "neech_revolving_credit_facilities_3": 10500.0,
+      "neech_letter_of_credit_facilities_1": 4928.0
+    },
+    "d_value_anchor": 3499.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": 3500000000.0,
+    "_maturity_value": 3499000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "neech_bilateral_revolving_credit_facilities_0",
+        "label": "NEECH bilateral revolving credit facilities",
+        "resource_type": "revolving",
+        "description": "NEECH bilateral revolving credit facilities(revolving) 가용(미인출) 금액 미확인",
+        "query": "NEECH bilateral revolving credit facilities available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'NEECH bilateral revolving credit facilities' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "NEECH",
+          "bilateral",
+          "revolving"
+        ]
+      },
+      {
+        "name": "neech_letter_of_credit_facilities_1",
+        "label": "NEECH letter of credit facilities",
+        "resource_type": "letter_of_credit",
+        "description": "NEECH letter of credit facilities(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "NEECH letter of credit facilities available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'NEECH letter of credit facilities' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "NEECH",
+          "letter of credit"
+        ]
+      },
+      {
+        "name": "fpl_revolving_credit_facilities_2",
+        "label": "FPL revolving credit facilities",
+        "resource_type": "revolving",
+        "description": "FPL revolving credit facilities(revolving) 가용(미인출) 금액 미확인",
+        "query": "FPL revolving credit facilities available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'FPL revolving credit facilities' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "FPL",
+          "revolving"
+        ]
+      },
+      {
+        "name": "neech_revolving_credit_facilities_3",
+        "label": "NEECH revolving credit facilities",
+        "resource_type": "revolving",
+        "description": "NEECH revolving credit facilities(revolving) 가용(미인출) 금액 미확인",
+        "query": "NEECH revolving credit facilities available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'NEECH revolving credit facilities' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "NEECH",
+          "revolving"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "match",
+      "epsilon": -437000000.0,
+      "pct_of_beginning": 0.00543221539914974,
+      "debt_scope": "장기부채 합계(유동성 대체분 포함)",
+      "source": "xbrl",
+      "reasons": [],
+      "basis": [
+        {
+          "label": "LongTermDebtNoncurrent",
+          "value": 89556000000.0,
+          "period_end": "2025-12-31",
+          "tag": "LongTermDebtNoncurrent",
+          "accession": "0000753308-26-000015"
+        },
+        {
+          "label": "LongTermDebtCurrent",
+          "value": 3500000000.0,
+          "period_end": "2025-12-31",
+          "tag": "LongTermDebtCurrent",
+          "accession": "0000753308-26-000015"
+        },
+        {
+          "label": "LongTermDebtNoncurrent(기초)",
+          "value": 72385000000.0,
+          "period_end": "2024-12-31",
+          "tag": "LongTermDebtNoncurrent",
+          "accession": "0000753308-26-000015"
+        },
+        {
+          "label": "LongTermDebtCurrent(기초)",
+          "value": 8061000000.0,
+          "period_end": "2024-12-31",
+          "tag": "LongTermDebtCurrent",
+          "accession": "0000753308-26-000015"
+        },
+        {
+          "label": "ProceedsFromIssuanceOfLongTermDebt",
+          "value": 23394000000.0,
+          "period_end": "2025-12-31",
+          "tag": "ProceedsFromIssuanceOfLongTermDebt",
+          "accession": "0000753308-26-000015"
+        },
+        {
+          "label": "RepaymentsOfLongTermDebt",
+          "value": 10347000000.0,
+          "period_end": "2025-12-31",
+          "tag": "RepaymentsOfLongTermDebt",
+          "accession": "0000753308-26-000015"
+        }
+      ],
+      "materiality_applied": true,
+      "flag": null,
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "15d5c862-ba86-4af1-8b19-ee7de798dee3",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0000753308-26-000015",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "ca70163a-4968-4b7d-83a7-7c1bb9331655",
+        "description": "현금성 자산",
+        "accession": "0000753308-26-000015",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "cd4fd9d5-e38d-494a-a139-0d7359a9511e",
+        "description": "대차대조표 유동성 분류 태그 (비교용)",
+        "accession": "0000753308-26-000015",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "084986fd-2705-4056-8d87-8903c92e9809",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000753308-26-000015",
+        "source": "full_text"
+      },
+      {
+        "span_id": "b3d75fac-236b-472f-993e-a234d89a6119",
+        "description": "NEECH bilateral revolving credit facilities 가용액 (원문)",
+        "accession": "0000753308-26-000015",
+        "source": "full_text"
+      },
+      {
+        "span_id": "a6462f1e-f8b8-4acf-aa07-28ceedab0fdc",
+        "description": "FPL revolving credit facilities 가용액 (원문)",
+        "accession": "0000753308-26-000015",
+        "source": "full_text"
+      },
+      {
+        "span_id": "2424952e-2239-4966-a82b-740bad093f70",
+        "description": "NEECH revolving credit facilities 가용액 (원문)",
+        "accession": "0000753308-26-000015",
+        "source": "full_text"
+      },
+      {
+        "span_id": "0a3e9f1e-18fe-4dc9-85cf-918fcd2925cc",
+        "description": "NEECH letter of credit facilities 가용액 (원문)",
+        "accession": "0000753308-26-000015",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=3,499.0, 현금=2,812.0 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 4건 발견: 'NEECH bilateral revolving credit facilities', 'NEECH letter of credit facilities', 'FPL revolving credit facilities', 'NEECH revolving credit facilities'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "084986fd-2705-4056-8d87-8903c92e9809"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[일치] 비교 범위: 장기부채 합계(유동성 대체분 포함) (잔차 ε=-437,000,000.0, 기초 대비 0.5%)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 4건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 687.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] 'NEECH bilateral revolving credit facilities' 선택 — 세 개의 revolving 유형 후보(neech_bilateral, fpl, neech_revolving)가 동일한 이력 지표(65% 반전율, 평균비용 $0.0226, π=28.7)를 가지고 있어 기대효용 측면에서 동등하지만, letter_of_credit 유형(0% 반전율, π=0.0)은 과거 조사에서 판정을 전혀 뒤집지 못했으므로 우선순위에서 제외합니다.\n\n동률인 revolving 후보들 중에서는 '다중시설혼재형' 아키타입 특성상 여러 시설이 혼재된 구조에서는 개별 시설 중 가장 먼저 명시적으로 언급되고 구조적으로 독립적인 bilateral(양자간) 회전신용시설을 우선 확인하는 것이 합리적입니다. Bilateral 시설은 신디케이트형 facility에 비해 계약 구조가 단순하고 가용(미인출) 잔액이 공시에서 더 명확하고 직접적으로 기재되는 경우가 많아, 동일한 반전 기대값 대비 실제 확인 비용(호출 횟수·탐색 복잡도)이 더 낮을 가능성이 높습니다. 또한 현재 부족액 상한(687.0백만 달러)이 크지 않은 상황에서, bilateral facility의 미인출 가용액만으로도 임계값 τ=0을 교차시켜 판정을 반전시킬 개연성이 충분히 높다고 판단됩니다.\n\n따라서 동일 유형 중 조사 비용이 가장 낮고 공시 확인이 용이할 것으로 예상되는 neech_bilateral_revolving_credit_facilities_0을 먼저 조사하는 것이 효율적입니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[추출 실패] 'NEECH bilateral revolving credit facilities' 조사했으나 가용액을 특정하지 못함(value_status=unknown) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "b3d75fac-236b-472f-993e-a234d89a6119"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "rank_unknowns",
+        "description": "[라운드 2] 'FPL revolving credit facilities' 선택 — 세 후보 중 letter_of_credit 유형(neech_letter_of_credit_facilities_1)은 과거 47건 조사에서 판정을 뒤집은 사례가 0건(0%)으로 π=0.0이어서 조사 가치가 낮습니다. 반면 revolving 유형인 fpl_revolving_credit_facilities_2와 neech_revolving_credit_facilities_3은 동일하게 267건 중 173건(65%)에서 판정을 뒤집었고 평균 비용도 $0.0226으로 낮아 π=28.6으로 압도적으로 높습니다.\n\n두 revolving 후보가 이력상 동일하므로 그 중 하나를 선택해야 하는데, 현재 부족액 범위가 [-inf, 687.0]로 상한이 열려 있는 상태에서 D(3,499.0)-현금(2,812.0)=687.0의 갭을 메울 가용 신용한도를 확인하는 것이 핵심입니다. FPL(Florida Power & Light)은 NEECH(모회사/지주 계열)보다 일반적으로 더 큰 운영 규모와 별도의 대형 리볼빙 크레딧 라인을 보유하는 경우가 많아, 가용 금액이 부족액 687.0을 반전시킬 만큼 클 가능성이 더 높다고 판단됩니다. 또한 공시상 FPL의 리볼빙 시설 정보는 통상 모회사 통합 공시와 별도로 명확히 구분되어 기재되는 경우가 많아 확인 비용도 낮을 것으로 예상됩니다.\n\n따라서 동일한 높은 π값(28.6) 중에서도 판정 반전 가능성이 더 크고 확인이 용이해 보이는 fpl_revolving_credit_facilities_2를 우선 조사 대상으로 선택합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "investigate",
+        "description": "[추출 실패] 'FPL revolving credit facilities' 조사했으나 가용액을 특정하지 못함(value_status=unknown) — 다만 약정한도 4,500.0는 공시로 확인돼 이 자원의 상한으로 반영(가용액 ≤ 한도) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "a6462f1e-f8b8-4acf-aa07-28ceedab0fdc"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "rank_unknowns",
+        "description": "[라운드 3] 'NEECH revolving credit facilities' 선택 — 두 후보의 이력을 비교하면, revolving credit facilities 유형은 과거 268건 조사 중 173건(65%)에서 판정을 뒤집었고 평균 비용은 $0.0226로 낮아 π(뒤집은 비율/비용) 지표가 28.5로 매우 높습니다. 반면 letter_of_credit 유형은 47건 조사 중 판정을 뒤집은 사례가 0건(0%)으로, 비용이 비슷함에도 불구하고 판정 반전 가능성이 전혀 없어 조사 가치가 없습니다.\n\n현재 부족액 범위가 [-inf, 687.0]로 임계값 0을 포함하는 넓은 미결 구간이며, revolving credit facilities의 가용 한도가 확인되면 현금성 유동성(현금+가용 한도)이 크게 변동하여 D(3,499.0백만 달러) 대비 부족액이 687.0백만 달러 이하로 줄거나 음수(여유)로 전환될 가능성이 높습니다. 이는 과거 통계상 65%의 높은 반전률로 뒷받침됩니다.\n\n따라서 조사 비용 대비 판정을 반전시킬 기대 효과가 가장 큰 neech_revolving_credit_facilities_3을 우선 조사 대상으로 선택합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 10,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 교차검증 불일치] 'NEECH revolving credit facilities' 추출값 9,650.0에 대한 독립 재검증 불일치 — 발췌문에는 NEECH 신디케이트 신용공여한도 총액이 $10,500 million이라는 정보(각주 b)와 \"Net available liquidity\" 합계(FPL $3,335, NEECH $15,319, 합계 $18,654)가 제시되어 있으나, 이 표 중 NEECH 신디케이트 회전신용공여(revolving credit facilities)만의 '가용(미인출) 금액'을 직접 보여주는 개별 수치는 발췌문에 포함되어 있지 않습니다. 후보 수치 9,650.0은 발췌문 어디에도 명시되어 있지 않으며, $10,500 million(총 한도)에서 어떤 차입액을 빼서 역산한 값으로 보이지만 그 차감 근거(차입 잔액)가 발췌문에 제시되어 있지 않아 확인할 수 없습니다. 또한 '$15,319'는 NEECH 전체(신디케이트+양자간+LC 포함) 순가용 유동성이지 신디케이트 회전신용공여만의 가용액이 아닙니다. 따라서 후보 수치를 뒷받침할 근거가 부족하며, 더 적합한 값도 발췌문에서 확정할 수 없습니다. — 미확인으로 유지 (다만 약정한도 10,500.0는 공시로 확인돼 상한으로 반영) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "2424952e-2239-4966-a82b-740bad093f70"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 11,
+        "stage": "rank_unknowns",
+        "description": "[라운드 4] 'NEECH letter of credit facilities' 선택 — 현재 미확인 후보가 neech_letter_of_credit_facilities_1 하나뿐이므로 선택의 여지가 없습니다. 다만 참고로, 이 변수의 과거 이력(letter_of_credit 유형 47건 중 0건 판정 뒤집음, 0%)을 보면 π(뒤집은 비율/비용)=0.0으로, 판정을 반전시킬 가능성은 매우 낮아 보입니다. 그럼에도 불구하고:\n1) 현재 부족액 범위가 [-inf, 687.0]로 상한이 임계값(0)을 초과하는 미결 상태이며, D-현금=687.0백만 달러의 부족액이 존재합니다.\n2) NEECH LOC 가용(미인출) 금액은 이 부족액을 상쇄할 수 있는 유동성 버퍼로 작용할 수 있어, 확정되면 부족액 상한이 낮아지거나 범위가 좁혀져 판정에 실질적 영향을 줄 수 있습니다.\n3) 평균 호출 2.0회, 평균 비용 $0.0414로 조사 비용이 낮은 편이며, 공시(신용공여계약 주석 등)에서 가용 한도를 직접 확인하기 쉬운 항목입니다.\n4) 과거 뒤집힘 비율이 0%라는 점은 '확정 후 여전히 부족액이 남아있을 가능성'이 높다는 신호로 해석되지만, 이는 오히려 부족액 범위를 더 좁고 확실하게 만들어 미결 상태를 해소하는 데 기여합니다(즉, 판정을 반전시키지는 않더라도 불확실성 제거에는 유용).\n5) 다른 대안이 없는 상황에서 이 변수를 조사하는 것이 현재 미결 상태를 해소하기 위한 유일하고 합리적인 다음 단계입니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 12,
+        "stage": "investigate",
+        "description": "[추출 실패] 'NEECH letter of credit facilities' 조사했으나 가용액을 특정하지 못함(value_status=unknown) — 다만 약정한도 4,928.0는 공시로 확인돼 이 자원의 상한으로 반영(가용액 ≤ 한도) — 남은 후보 없음(모두 확인), 근거 부족으로 미결 종료",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "0a3e9f1e-18fe-4dc9-85cf-918fcd2925cc"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 13,
+        "stage": "draft_dd_question",
+        "description": "'NEECH letter of credit facilities' 손익분기값 687.0 산출 — 실사 질의 1건 작성: NEECH letter of credit facilities 관련하여 현재 가용(미인출) 금액이 687.0 USD 이상입니까?",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 14,
+        "stage": "terminal",
+        "description": "최종 판정: undetermined (종료 사유: evidence_exhausted, 반증탐색: not_run)",
+        "g_min": null,
+        "g_max": 687.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 16,
+    "llm_calls_used": 11,
+    "cost_usd_used": 0.11536699999999998,
+    "pre_g_min": null,
+    "pre_g_max": 687.0,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [],
+    "investigated_names": [
+      "neech_bilateral_revolving_credit_facilities_0",
+      "fpl_revolving_credit_facilities_2",
+      "neech_revolving_credit_facilities_3",
+      "neech_letter_of_credit_facilities_1"
+    ],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 4,
+    "current_unknown_name": "neech_letter_of_credit_facilities_1",
+    "current_unknown_reason": "현재 미확인 후보가 neech_letter_of_credit_facilities_1 하나뿐이므로 선택의 여지가 없습니다. 다만 참고로, 이 변수의 과거 이력(letter_of_credit 유형 47건 중 0건 판정 뒤집음, 0%)을 보면 π(뒤집은 비율/비용)=0.0으로, 판정을 반전시킬 가능성은 매우 낮아 보입니다. 그럼에도 불구하고:\n1) 현재 부족액 범위가 [-inf, 687.0]로 상한이 임계값(0)을 초과하는 미결 상태이며, D-현금=687.0백만 달러의 부족액이 존재합니다.\n2) NEECH LOC 가용(미인출) 금액은 이 부족액을 상쇄할 수 있는 유동성 버퍼로 작용할 수 있어, 확정되면 부족액 상한이 낮아지거나 범위가 좁혀져 판정에 실질적 영향을 줄 수 있습니다.\n3) 평균 호출 2.0회, 평균 비용 $0.0414로 조사 비용이 낮은 편이며, 공시(신용공여계약 주석 등)에서 가용 한도를 직접 확인하기 쉬운 항목입니다.\n4) 과거 뒤집힘 비율이 0%라는 점은 '확정 후 여전히 부족액이 남아있을 가능성'이 높다는 신호로 해석되지만, 이는 오히려 부족액 범위를 더 좁고 확실하게 만들어 미결 상태를 해소하는 데 기여합니다(즉, 판정을 반전시키지는 않더라도 불확실성 제거에는 유용).\n5) 다른 대안이 없는 상황에서 이 변수를 조사하는 것이 현재 미결 상태를 해소하기 위한 유일하고 합리적인 다음 단계입니다.",
+    "round_start_tool_calls_used": 13,
+    "round_start_llm_calls_used": 8,
+    "round_start_cost_usd_used": 0.08806399999999999,
+    "ready_for_recompute": false,
+    "_route_after_investigate": "draft_dd_question",
+    "dd_question": {
+      "computable": true,
+      "decisive_variable": "neech_letter_of_credit_facilities_1",
+      "decisive_variable_label": "NEECH letter of credit facilities",
+      "question_text": "NEECH letter of credit facilities 관련하여 현재 가용(미인출) 금액이 687.0 USD 이상입니까?",
+      "breakeven_value": 687.0,
+      "if_yes": "가용(미인출) 금액이 687.0 USD 이상인 경우, 손익분기 기준을 충족하는 방향으로 판정이 확정됩니다.",
+      "if_no": "가용(미인출) 금액이 687.0 USD 미만인 경우, 손익분기 기준을 충족하지 못하는 방향으로 판정됩니다.",
+      "required_data": [
+        "최신 10-Q 'NEECH letter of credit facilities' 가용액 공시, 또는 발행사 IR 확인 회신"
+      ],
+      "basis": [
+        {
+          "figure": "D (12개월 내 상환 의무)",
+          "value": 3499.0,
+          "as_of": "2026-02-13",
+          "accession": "0000753308-26-000015"
+        },
+        {
+          "figure": "현금성 자산",
+          "value": 2812.0,
+          "as_of": "2026-02-13",
+          "accession": "0000753308-26-000015"
+        }
+      ]
+    },
+    "final_g_min": null,
+    "final_g_max": 687.0,
+    "final_verdict": "undetermined",
+    "terminal_reason": "evidence_exhausted",
+    "model_id": "claude-sonnet-5",
+    "input_tokens": 27460,
+    "output_tokens": 4140,
+    "falsification_status": "not_run",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "generated_at": "2026-12-11T02:04:32.008469+00:00",
+    "commit": "51d02df",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.1154)"
+  },
+  "company": "NEXTERA ENERGY INC"
+}

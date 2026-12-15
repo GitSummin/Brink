@@ -1,0 +1,420 @@
+{
+  "state": {
+    "ticker": "PK",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "d0c17ed8-496c-41a4-9220-b5fccf5b81b0",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0001617406",
+    "filing_accession": "0001617406-26-000006",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-20",
+    "filing_primary_document": "pk-20251231.htm",
+    "issuer_id": "0001617406",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0001617406-26-000006",
+      "form_label": "10-K",
+      "filed_at": "2026-02-20",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "pk-20251231.htm",
+        "cik": "0001617406"
+      }
+    },
+    "d_value": 1601.0,
+    "cash_value": 232.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": 1601000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "revolver_0",
+        "label": "Revolver",
+        "resource_type": "revolving",
+        "description": "Revolver(revolving) 가용(미인출) 금액 미확인",
+        "query": "Revolver available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Revolver' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Revolver",
+          "senior unsecured revolving"
+        ]
+      },
+      {
+        "name": "2024_term_loan_1",
+        "label": "2024 Term Loan",
+        "resource_type": "term_loan",
+        "description": "2024 Term Loan(term_loan) 가용(미인출) 금액 미확인",
+        "query": "2024 Term Loan available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K '2024 Term Loan' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "2024 Term Loan",
+          "senior unsecured term"
+        ]
+      },
+      {
+        "name": "2025_delayed_draw_term_loan_2",
+        "label": "2025 Delayed Draw Term Loan",
+        "resource_type": "delayed_draw_term_loan",
+        "description": "2025 Delayed Draw Term Loan(delayed_draw_term_loan) 가용(미인출) 금액 미확인",
+        "query": "2025 Delayed Draw Term Loan available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K '2025 Delayed Draw Term Loan' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "2025 Delayed Draw",
+          "delayed draw term"
+        ]
+      },
+      {
+        "name": "standby_letters_of_credit_3",
+        "label": "Standby Letters of Credit",
+        "resource_type": "letter_of_credit",
+        "description": "Standby Letters of Credit(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "Standby Letters of Credit available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Standby Letters of Credit' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "standby letters of credit",
+          "letter of credit"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "확인 안 됨",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 기말 총부채(= LongTermDebtNoncurrent + LongTermDebtCurrent) 태그 둘 다 없음",
+        "[XBRL] 기말 기준일을 확정할 수 없어 기초 잔액 조회 불가",
+        "[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 발행: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 상환: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)",
+        "[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "발행",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기타 조정",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.007452
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "532bccc0-1501-4e4a-aa3b-f3f741b97dea",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0001617406-26-000006",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "0869b036-e0e5-4609-9d19-6852497a928a",
+        "description": "현금성 자산",
+        "accession": "0001617406-26-000006",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "1f52fee0-f13e-48d2-a3dc-0e70fb753db5",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001617406-26-000006",
+        "source": "full_text"
+      },
+      {
+        "span_id": "866d0700-f831-40ad-b18f-3e0d36c82cb9",
+        "description": "Revolver 가용액 (원문)",
+        "accession": "0001617406-26-000006",
+        "source": "full_text"
+      },
+      {
+        "span_id": "1d42209d-4e87-4a65-95d6-834ae3a3e5a4",
+        "description": "Revolver 가용액 (원문)",
+        "accession": "0001617406-26-000006",
+        "source": "full_text"
+      },
+      {
+        "span_id": "ac166f1f-1ab8-43d2-b317-97072232234e",
+        "description": "Revolver 가용액 (원문)",
+        "accession": "0001617406-26-000006",
+        "source": "full_text"
+      },
+      {
+        "span_id": "a580a1f1-4ece-4070-9d2f-74d7fbae8dd1",
+        "description": "2025 Delayed Draw Term Loan 가용액 (원문)",
+        "accession": "0001617406-26-000006",
+        "source": "full_text"
+      },
+      {
+        "span_id": "2e251287-f837-46f6-af1b-8cbc6eea3c0a",
+        "description": "2025 Delayed Draw Term Loan 가용액 (원문)",
+        "accession": "0001617406-26-000006",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=1,601.0, 현금=232.0 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 4건 발견: 'Revolver', '2024 Term Loan', '2025 Delayed Draw Term Loan', 'Standby Letters of Credit'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "1f52fee0-f13e-48d2-a3dc-0e70fb753db5"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 확인 안 됨",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 4건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 1369.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] 'Revolver' 선택 — 판정을 반전시킬 가능성과 조사 비용 대비 효과를 모두 고려했을 때 revolver_0이 가장 우선순위가 높습니다. 이력상 'revolving' 유형은 143건 중 121건(85%)에서 판정을 뒤집었으며, 평균 비용은 $0.0100으로 네 후보 중 가장 낮습니다. 참고 지표 π(뒤집은 비율/평균비용)=84.4로 다른 후보들(2024_term_loan_1: π=0.0, standby_letters_of_credit_3: π=0.0)보다 압도적으로 높습니다. 또한 발행사 아키타입('다중시설혼재형') 자체의 반전율도 85%로 revolver 유형과 일치해, 이 발행사에서 revolver 가용 한도가 부족액 판정에 실제로 큰 영향을 미칠 가능성이 높다는 것을 시사합니다. 반면 2024_term_loan_1은 표본이 1건뿐이고 반전율 0%, standby_letters_of_credit_3도 표본 2건에서 반전율 0%로 판정을 바꿀 가능성이 낮고 비용도 더 높습니다. 2025_delayed_draw_term_loan_2는 이력 데이터가 없어 불확실성이 크므로, 이력 기반으로 가장 신뢰도 높은 revolver_0을 먼저 조사하는 것이 합리적입니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[근거검증 통과] 'Revolver' 원문 근거로 가용액 1,000.0 확인 (신뢰도 0.95)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "866d0700-f831-40ad-b18f-3e0d36c82cb9",
+          "1d42209d-4e87-4a65-95d6-834ae3a3e5a4",
+          "ac166f1f-1ab8-43d2-b317-97072232234e"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "recompute",
+        "description": "1/4개 자원 반영 후 재계산 — 아직 미결 — 남은 미확인(2024 Term Loan, 2025 Delayed Draw Term Loan, Standby Letters of Credit) 중 하나를 더 조사해야 판정을 확정할 수 있음",
+        "g_min": null,
+        "g_max": 369.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "rank_unknowns",
+        "description": "[라운드 2] '2025 Delayed Draw Term Loan' 선택 — 현재 부족액 범위는 [-inf, 369.0]로 D(1,601.0백만)-현금(232.0백만)=1,369.0백만 기준에서 아직 임계값 τ=0.0을 확정적으로 넘지 못해 판정이 미결 상태입니다. 세 후보 모두 가용(미인출) 한도가 확인되면 부족액을 줄이는 방향으로 작용해 판정을 뒤집을 잠재력이 있습니다.\n\nterm_loan(2024_term_loan_1)과 letter_of_credit(standby_letters_of_credit_3)는 각각 과거 이력상 뒤집은 비율이 0%(0/1, 0/2)로 매우 낮고, 평균 비용도 상대적으로 높습니다($0.0414, $0.0444). 즉 과거 경험상 이 두 유형은 조사해도 판정을 바꿀 가능성이 거의 없었고 비용 대비 효용(π)도 0으로 평가되어 우선순위가 낮습니다.\n\n반면 2025_delayed_draw_term_loan_2(delayed_draw_term_loan)는 별도의 부정적 이력이 제시되지 않았고, 이 발행사의 아키타입('다중시설혼재형')이 142건 중 120건(85%)에서 판정을 뒤집은 높은 전환율과 낮은 평균 비용($0.0106)을 보였다는 전체 맥락을 고려할 때, 이력 데이터가 불리하게 나오지 않은 이 후보가 상대적으로 판정을 반전시킬 가능성이 더 높고 조사 비용도 낮을 것으로 추정됩니다. Delayed draw term loan은 통상 미인출 한도가 크게 설정되는 경우가 많아 공시에서 가용 금액을 확인하면 부족액이 369.0백만 아래로 줄어들 가능성, 즉 임계값 아래로 확정될 가능성이 커 조사 우선순위가 가장 높다고 판단했습니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "investigate",
+        "description": "[근거검증 통과] '2025 Delayed Draw Term Loan' 원문 근거로 가용액 800.0 확인 (신뢰도 0.95)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "a580a1f1-4ece-4070-9d2f-74d7fbae8dd1",
+          "2e251287-f837-46f6-af1b-8cbc6eea3c0a"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 10,
+        "stage": "recompute",
+        "description": "2/4개 자원 반영 후 재계산 — 남은 미확인(2024 Term Loan, Standby Letters of Credit)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -431.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 11,
+        "stage": "falsify_conclusion",
+        "description": "예산 소진 — 반증 탐색을 완료하지 못함 (기존 잠정 판정 유지, 미검증 표시)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 12,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: incomplete_budget)",
+        "g_min": null,
+        "g_max": -431.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 13,
+    "llm_calls_used": 7,
+    "cost_usd_used": 0.09107199999999999,
+    "pre_g_min": null,
+    "pre_g_max": 1369.0,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [
+      "2024_term_loan_1",
+      "standby_letters_of_credit_3"
+    ],
+    "investigated_names": [
+      "revolver_0",
+      "2025_delayed_draw_term_loan_2"
+    ],
+    "resolved_resources": {
+      "revolver_0": 1000.0,
+      "2025_delayed_draw_term_loan_2": 800.0
+    },
+    "resolved_spans": {
+      "revolver_0": "866d0700-f831-40ad-b18f-3e0d36c82cb9",
+      "2025_delayed_draw_term_loan_2": "a580a1f1-4ece-4070-9d2f-74d7fbae8dd1"
+    },
+    "resolved_resource_sources": {
+      "revolver_0": {
+        "accession": "0001617406-26-000006",
+        "as_of": "2026-02-20",
+        "period_end": "2025-12-31",
+        "primary_document": "pk-20251231.htm"
+      },
+      "2025_delayed_draw_term_loan_2": {
+        "accession": "0001617406-26-000006",
+        "as_of": "2026-02-20",
+        "period_end": "2025-12-31",
+        "primary_document": "pk-20251231.htm"
+      }
+    },
+    "rank_round": 2,
+    "current_unknown_name": "2025_delayed_draw_term_loan_2",
+    "current_unknown_reason": "현재 부족액 범위는 [-inf, 369.0]로 D(1,601.0백만)-현금(232.0백만)=1,369.0백만 기준에서 아직 임계값 τ=0.0을 확정적으로 넘지 못해 판정이 미결 상태입니다. 세 후보 모두 가용(미인출) 한도가 확인되면 부족액을 줄이는 방향으로 작용해 판정을 뒤집을 잠재력이 있습니다.\n\nterm_loan(2024_term_loan_1)과 letter_of_credit(standby_letters_of_credit_3)는 각각 과거 이력상 뒤집은 비율이 0%(0/1, 0/2)로 매우 낮고, 평균 비용도 상대적으로 높습니다($0.0414, $0.0444). 즉 과거 경험상 이 두 유형은 조사해도 판정을 바꿀 가능성이 거의 없었고 비용 대비 효용(π)도 0으로 평가되어 우선순위가 낮습니다.\n\n반면 2025_delayed_draw_term_loan_2(delayed_draw_term_loan)는 별도의 부정적 이력이 제시되지 않았고, 이 발행사의 아키타입('다중시설혼재형')이 142건 중 120건(85%)에서 판정을 뒤집은 높은 전환율과 낮은 평균 비용($0.0106)을 보였다는 전체 맥락을 고려할 때, 이력 데이터가 불리하게 나오지 않은 이 후보가 상대적으로 판정을 반전시킬 가능성이 더 높고 조사 비용도 낮을 것으로 추정됩니다. Delayed draw term loan은 통상 미인출 한도가 크게 설정되는 경우가 많아 공시에서 가용 금액을 확인하면 부족액이 369.0백만 아래로 줄어들 가능성, 즉 임계값 아래로 확정될 가능성이 커 조사 우선순위가 가장 높다고 판단했습니다.",
+    "round_start_tool_calls_used": 10,
+    "round_start_llm_calls_used": 4,
+    "round_start_cost_usd_used": 0.046592999999999996,
+    "ready_for_recompute": true,
+    "final_g_min": null,
+    "final_g_max": -431.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 15384,
+    "output_tokens": 1990,
+    "falsification_status": "incomplete_budget",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T16:13:42.912327+00:00",
+    "commit": "2db7c7b",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0911)"
+  },
+  "company": "Park Hotels & Resorts Inc."
+}

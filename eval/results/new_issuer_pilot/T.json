@@ -1,0 +1,274 @@
+{
+  "state": {
+    "ticker": "T",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "175af4ae-4f7f-429d-b1f4-c27f169808a7",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0000732717",
+    "filing_accession": "0000732717-26-000120",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-09",
+    "filing_primary_document": "t-20251231.htm",
+    "issuer_id": "0000732717",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0000732717-26-000120",
+      "form_label": "10-K",
+      "filed_at": "2026-02-09",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "t-20251231.htm",
+        "cik": "0000732717"
+      }
+    },
+    "d_value": 8652.0,
+    "cash_value": 18234.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": 8652000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "364_day_term_loan_facility_0",
+        "label": "364-Day Term Loan Facility",
+        "resource_type": "delayed_draw_term_loan",
+        "description": "364-Day Term Loan Facility(delayed_draw_term_loan) 가용(미인출) 금액 미확인",
+        "query": "364-Day Term Loan Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K '364-Day Term Loan Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "364-Day",
+          "Term Loan",
+          "Delayed Draw"
+        ]
+      },
+      {
+        "name": "two_year_term_loan_facility_1",
+        "label": "Two-Year Term Loan Facility",
+        "resource_type": "delayed_draw_term_loan",
+        "description": "Two-Year Term Loan Facility(delayed_draw_term_loan) 가용(미인출) 금액 미확인",
+        "query": "Two-Year Term Loan Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Two-Year Term Loan Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Two-Year",
+          "Term Loan",
+          "Delayed Draw"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "Total long-term debt, including current maturities (AT&T Inc. consolidated)",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 기말 총부채(= LongTermDebtNoncurrent + LongTermDebtCurrent) 태그 둘 다 없음",
+        "[XBRL] 기말 기준일을 확정할 수 없어 기초 잔액 조회 불가",
+        "[원문] 기초 잔액: LLM이 인용한 구절이 원문에서 확인되지 않아 거부(환각 의심)",
+        "[원문] 기말 잔액: LLM이 인용한 구절이 원문에서 확인되지 않아 거부(환각 의심)",
+        "[원문] 발행: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 상환: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "발행",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기타 조정",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.009298
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "f711d580-9365-4b53-b7fd-606cd801f89f",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0000732717-26-000120",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "3ff955cc-6a57-43f1-9718-3afb8d1ea7e6",
+        "description": "현금성 자산",
+        "accession": "0000732717-26-000120",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "d79158fa-45d9-44f3-8dcd-701e9e221948",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000732717-26-000120",
+        "source": "full_text"
+      },
+      {
+        "span_id": "71fd8cae-d122-40b7-9822-41a2b08aa598",
+        "description": "반증 탐색: 10-Q 2026-10-21 신용시설 가용액 재확인",
+        "accession": "0000732717-26-000372",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=8,652.0, 현금=18,234.0 — 신용시설 가용액 아직 미확인 (아키타입: 현금풍부형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 2건 발견: '364-Day Term Loan Facility', 'Two-Year Term Loan Facility'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "d79158fa-45d9-44f3-8dcd-701e9e221948"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: Total long-term debt, including current maturities (AT&T Inc. consolidated)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 2건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -9582.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "recompute",
+        "description": "0/2개 자원 반영 후 재계산 — 남은 미확인(364-Day Term Loan Facility, Two-Year Term Loan Facility)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -9582.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "falsify_conclusion",
+        "description": "'10-Q 2026-10-21' 확인 — 가용액 0.0 (원래 미확인), 감소 근거 없음 — 판정 유지",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "71fd8cae-d122-40b7-9822-41a2b08aa598"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": null,
+        "g_max": -9582.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 10,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.005434,
+    "pre_g_min": null,
+    "pre_g_max": -9582.0,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "364_day_term_loan_facility_0",
+      "two_year_term_loan_facility_1"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -9582.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 3654,
+    "output_tokens": 356,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T15:51:52.615464+00:00",
+    "commit": "c4049ec",
+    "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+  },
+  "company": "AT&T INC."
+}

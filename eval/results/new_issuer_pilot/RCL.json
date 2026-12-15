@@ -1,0 +1,346 @@
+{
+  "state": {
+    "ticker": "RCL",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "a0e6da17-3d74-4594-92c6-d4061b4df32f",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 30,
+    "max_llm_calls": 18,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "0000884887",
+    "filing_accession": "0000884887-26-000007",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-11",
+    "filing_primary_document": "rcl-20251231.htm",
+    "issuer_id": "0000884887",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0000884887-26-000007",
+      "form_label": "10-K",
+      "filed_at": "2026-02-11",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "rcl-20251231.htm",
+        "cik": "0000884887"
+      }
+    },
+    "d_value": 3187.0,
+    "cash_value": 825.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": 3187000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "unsecured_revolving_credit_facilities_0",
+        "label": "Unsecured Revolving Credit Facilities",
+        "resource_type": "revolving",
+        "description": "Unsecured Revolving Credit Facilities(revolving) 가용(미인출) 금액 미확인",
+        "query": "Unsecured Revolving Credit Facilities available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Unsecured Revolving Credit Facilities' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Revolving",
+          "Credit Facilities",
+          "Unsecured"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "Debt roll-forward for Royal Caribbean Cruises Ltd., presented in the Consolidated Statements of Cash Flows - Financing Activities section",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 기말 총부채(= LongTermDebtNoncurrent + LongTermDebtCurrent) 태그 둘 다 없음",
+        "[XBRL] 기말 기준일을 확정할 수 없어 기초 잔액 조회 불가",
+        "[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 상환: LLM이 인용한 구절이 원문에서 확인되지 않아 거부(환각 의심)",
+        "[원문] 기타 조정: LLM이 인용한 구절이 원문에서 확인되지 않아 거부(환각 의심)",
+        "[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "발행",
+          "value": 4671.0,
+          "period_end": null
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기타 조정",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.007663999999999999
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "0c91fed5-33ec-43fa-b891-451c8eea1cd0",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0000884887-26-000007",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "d8cccbbb-07f4-4215-9a2a-558843940dfe",
+        "description": "현금성 자산",
+        "accession": "0000884887-26-000007",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "9dfeed02-f507-403d-9ff8-56b45d8e235f",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000884887-26-000007",
+        "source": "full_text"
+      },
+      {
+        "span_id": "99f2bef7-84b6-4f63-8f8d-9c0aeb3e3d8c",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000884887-26-000007",
+        "source": "full_text"
+      },
+      {
+        "span_id": "f4782c65-32a6-4a71-a6c4-7744e7df3b11",
+        "description": "Unsecured Revolving Credit Facilities 가용액 (원문)",
+        "accession": "0000884887-26-000007",
+        "source": "full_text"
+      },
+      {
+        "span_id": "d8342dad-5b41-4a50-bed9-8ffb332b6ac4",
+        "description": "Unsecured Revolving Credit Facilities 가용액 (원문)",
+        "accession": "0000884887-26-000007",
+        "source": "full_text"
+      },
+      {
+        "span_id": "f316e382-5671-4826-aa92-699703239778",
+        "description": "Unsecured Revolving Credit Facilities 가용액 (원문)",
+        "accession": "0000884887-26-000007",
+        "source": "full_text"
+      },
+      {
+        "span_id": "59943b6d-012d-4944-8f1d-251366008081",
+        "description": "Unsecured Revolving Credit Facilities 가용액 (원문)",
+        "accession": "0000884887-26-000007",
+        "source": "full_text"
+      },
+      {
+        "span_id": "5270233b-04d9-4c03-b1f9-e60572c1181e",
+        "description": "Unsecured Revolving Credit Facilities 가용액 (원문)",
+        "accession": "0000884887-26-000007",
+        "source": "full_text"
+      },
+      {
+        "span_id": "5c15d8a2-14ff-4896-94ff-8b2e4704cf99",
+        "description": "반증 탐색: 10-Q 2026-10-27 신용시설 가용액 재확인",
+        "accession": "0000884887-26-000044",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=3,187.0, 현금=825.0 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 1건 발견: 'Unsecured Revolving Credit Facilities'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "9dfeed02-f507-403d-9ff8-56b45d8e235f",
+          "99f2bef7-84b6-4f63-8f8d-9c0aeb3e3d8c"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: Debt roll-forward for Royal Caribbean Cruises Ltd., presented in the Consolidated Statements of Cash Flows - Financing Activities section",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 1건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 2362.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] 'Unsecured Revolving Credit Facilities' 선택 — 현재 유일한 미확인 변수이며, 동일 유형('revolving') 자원에 대한 과거 조사 이력이 매우 강력한 근거를 제공합니다: 164건 중 136건(83%)에서 판정을 뒤집었고, 평균 조사 비용은 $0.0106로 매우 낮으며, 참고 지표 π(뒤집은 비율/평균비용)=78.5로 매우 높습니다. 이는 발행사 아키타입('단일시설형') 자체의 반전율(12%, 비용 $0.0329)보다 훨씬 효율적인 조사 대상임을 시사합니다.\n\n또한 도메인 논리상으로도 타당합니다: 현재 부족액 범위는 [-inf, 2362.0]로 추정되어 있는데, 이는 D(3,187.0백만 달러)에서 현금(825.0백만 달러)을 뺀 값(2,362.0백만 달러)을 상한으로 하는 보수적 추정치입니다. 즉 아직 리볼빙 크레딧 시설의 가용(미인출) 금액이 반영되지 않은 상태입니다. 만약 가용 리볼빙 한도가 충분히 크다면(예: 2,362백만 달러 이상), 실질적 부족액은 음수(즉 부족 없음, τ=0.0 미만)로 반전될 수 있어 판정이 뒤집힐 가능성이 매우 높습니다. 반대로 가용 금액이 적다면 현재의 부족 판정이 그대로 유지되거나 강화됩니다.\n\n이 변수는 공시 자료(크레딧 계약서, 10-K/10-Q의 유동성 섹션)에서 직접 확인 가능한 수치로, 조사 비용이 낮고 확인이 용이합니다. 따라서 판정을 반전시킬 가능성이 크면서도 조사 비용이 낮은 이 변수를 최우선으로 조사해야 합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[근거검증 통과] 'Unsecured Revolving Credit Facilities' 원문 근거로 가용액 6,400.0 확인 (신뢰도 0.95)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "f4782c65-32a6-4a71-a6c4-7744e7df3b11",
+          "d8342dad-5b41-4a50-bed9-8ffb332b6ac4",
+          "f316e382-5671-4826-aa92-699703239778",
+          "59943b6d-012d-4944-8f1d-251366008081",
+          "5270233b-04d9-4c03-b1f9-e60572c1181e"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "recompute",
+        "description": "1/1개 자원 반영 후 재계산 — 더 이상 미확인 변수 없음",
+        "g_min": -4038.0,
+        "g_max": -4038.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "falsify_conclusion",
+        "description": "반증 발견 — '10-Q 2026-10-27' 가용액 6.6 (원래 6,400.0에서 감소) 반영 재계산: [-4,038.0, -4,038.0] → [2,355.4, 2,355.4] (판정 반전: sufficiency_confirmed → shortfall_confirmed)",
+        "g_min": 2355.4,
+        "g_max": 2355.4,
+        "verdict": "shortfall_confirmed",
+        "evidence_span_ids": [
+          "5c15d8a2-14ff-4896-94ff-8b2e4704cf99"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "terminal",
+        "description": "최종 판정: shortfall_confirmed (종료 사유: verdict_stable, 반증탐색: reversed)",
+        "g_min": 2355.4,
+        "g_max": 2355.4,
+        "verdict": "shortfall_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 12,
+    "llm_calls_used": 4,
+    "cost_usd_used": 0.029272,
+    "pre_g_min": null,
+    "pre_g_max": 2362.0,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [],
+    "investigated_names": [
+      "unsecured_revolving_credit_facilities_0"
+    ],
+    "resolved_resources": {
+      "unsecured_revolving_credit_facilities_0": 6.6
+    },
+    "resolved_spans": {
+      "unsecured_revolving_credit_facilities_0": "f4782c65-32a6-4a71-a6c4-7744e7df3b11"
+    },
+    "resolved_resource_sources": {
+      "unsecured_revolving_credit_facilities_0": {
+        "accession": "0000884887-26-000044",
+        "as_of": "2026-10-27",
+        "period_end": "2026-09-30",
+        "primary_document": "rcl-20260930.htm"
+      }
+    },
+    "rank_round": 1,
+    "current_unknown_name": "unsecured_revolving_credit_facilities_0",
+    "current_unknown_reason": "현재 유일한 미확인 변수이며, 동일 유형('revolving') 자원에 대한 과거 조사 이력이 매우 강력한 근거를 제공합니다: 164건 중 136건(83%)에서 판정을 뒤집었고, 평균 조사 비용은 $0.0106로 매우 낮으며, 참고 지표 π(뒤집은 비율/평균비용)=78.5로 매우 높습니다. 이는 발행사 아키타입('단일시설형') 자체의 반전율(12%, 비용 $0.0329)보다 훨씬 효율적인 조사 대상임을 시사합니다.\n\n또한 도메인 논리상으로도 타당합니다: 현재 부족액 범위는 [-inf, 2362.0]로 추정되어 있는데, 이는 D(3,187.0백만 달러)에서 현금(825.0백만 달러)을 뺀 값(2,362.0백만 달러)을 상한으로 하는 보수적 추정치입니다. 즉 아직 리볼빙 크레딧 시설의 가용(미인출) 금액이 반영되지 않은 상태입니다. 만약 가용 리볼빙 한도가 충분히 크다면(예: 2,362백만 달러 이상), 실질적 부족액은 음수(즉 부족 없음, τ=0.0 미만)로 반전될 수 있어 판정이 뒤집힐 가능성이 매우 높습니다. 반대로 가용 금액이 적다면 현재의 부족 판정이 그대로 유지되거나 강화됩니다.\n\n이 변수는 공시 자료(크레딧 계약서, 10-K/10-Q의 유동성 섹션)에서 직접 확인 가능한 수치로, 조사 비용이 낮고 확인이 용이합니다. 따라서 판정을 반전시킬 가능성이 크면서도 조사 비용이 낮은 이 변수를 최우선으로 조사해야 합니다.",
+    "round_start_tool_calls_used": 7,
+    "round_start_llm_calls_used": 1,
+    "round_start_cost_usd_used": 0.00281,
+    "ready_for_recompute": true,
+    "final_g_min": 2355.4,
+    "final_g_max": 2355.4,
+    "final_verdict": "shortfall_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 12612,
+    "output_tokens": 1270,
+    "falsification_status": "reversed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": false,
+    "final_g_min_label": null,
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T16:46:53.424905+00:00",
+    "commit": "84dd30a",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0293, 조사예산 상향(도구 30회/LLM 18회))"
+  },
+  "company": "ROYAL CARIBBEAN CRUISES LTD"
+}

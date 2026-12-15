@@ -1,0 +1,290 @@
+{
+  "state": {
+    "ticker": "KO",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "28c9069e-9d8a-41d5-b828-7ffab293226f",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "0000021344",
+    "filing_accession": "0001628280-26-010047",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-20",
+    "filing_primary_document": "ko-20251231.htm",
+    "issuer_id": "0000021344",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0001628280-26-010047",
+      "form_label": "10-K",
+      "filed_at": "2026-02-20",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "ko-20251231.htm",
+        "cik": "0000021344"
+      }
+    },
+    "d_value": 1822.0,
+    "cash_value": 10270.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": 1822000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "commercial_paper_0",
+        "label": "Commercial paper",
+        "resource_type": "other",
+        "description": "Commercial paper(other) 가용(미인출) 금액 미확인",
+        "query": "Commercial paper available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Commercial paper' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Commercial paper",
+          "borrowings"
+        ]
+      },
+      {
+        "name": "lines_of_credit_and_other_short_term_borrowings_1",
+        "label": "Lines of credit and other short-term borrowings",
+        "resource_type": "revolving",
+        "description": "Lines of credit and other short-term borrowings(revolving) 가용(미인출) 금액 미확인",
+        "query": "Lines of credit and other short-term borrowings available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Lines of credit and other short-term borrowings' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Lines of credit",
+          "short-term borrowings"
+        ]
+      },
+      {
+        "name": "corporate_backup_lines_of_credit_2",
+        "label": "Corporate backup lines of credit",
+        "resource_type": "revolving",
+        "description": "Corporate backup lines of credit(revolving) 가용(미인출) 금액 미확인",
+        "query": "Corporate backup lines of credit available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Corporate backup lines of credit' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "backup lines",
+          "corporate",
+          "credit"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "loans, notes payable and long-term debt",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 기말 총부채(= LongTermDebtNoncurrent + LongTermDebtCurrent) 태그 둘 다 없음",
+        "[XBRL] 기말 기준일을 확정할 수 없어 기초 잔액 조회 불가",
+        "[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "발행",
+          "value": 4980.0,
+          "period_end": null
+        },
+        {
+          "label": "상환",
+          "value": 4967.0,
+          "period_end": null
+        },
+        {
+          "label": "기타 조정",
+          "value": 0.0,
+          "period_end": null
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.006712
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "d6e4c762-9406-4705-9dc1-d93a73c643e8",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0001628280-26-010047",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "70f4068b-25d1-41ea-b163-663ebe123519",
+        "description": "현금성 자산",
+        "accession": "0001628280-26-010047",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "f47b0339-edc7-4f58-97c6-24eb75e3eb61",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001628280-26-010047",
+        "source": "full_text"
+      },
+      {
+        "span_id": "bfd90a16-367f-469b-925b-c3a9711c640c",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001628280-26-010047",
+        "source": "full_text"
+      },
+      {
+        "span_id": "c700c9d9-6de7-4077-8ddc-66afe6c09e42",
+        "description": "반증 탐색: 10-Q 2026-10-28 신용시설 가용액 재확인",
+        "accession": "0001628280-26-067844",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=1,822.0, 현금=10,270.0 — 신용시설 가용액 아직 미확인 (아키타입: 현금풍부형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 3건 발견: 'Commercial paper', 'Lines of credit and other short-term borrowings', 'Corporate backup lines of credit'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "f47b0339-edc7-4f58-97c6-24eb75e3eb61",
+          "bfd90a16-367f-469b-925b-c3a9711c640c"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: loans, notes payable and long-term debt",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 3건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -8448.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "recompute",
+        "description": "0/3개 자원 반영 후 재계산 — 남은 미확인(Commercial paper, Lines of credit and other short-term borrowings, Corporate backup lines of credit)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -8448.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "falsify_conclusion",
+        "description": "'10-Q 2026-10-28' 확인 — 가용액 미확인 (원래 미확인), 감소 근거 없음 — 판정 유지",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "c700c9d9-6de7-4077-8ddc-66afe6c09e42"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": null,
+        "g_max": -8448.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 10,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.006084,
+    "pre_g_min": null,
+    "pre_g_max": -8448.0,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "commercial_paper_0",
+      "lines_of_credit_and_other_short_term_borrowings_1",
+      "corporate_backup_lines_of_credit_2"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -8448.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 4244,
+    "output_tokens": 368,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T15:48:19.434562+00:00",
+    "commit": "c4049ec",
+    "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+  },
+  "company": "COCA COLA CO"
+}

@@ -1,0 +1,776 @@
+{
+  "state": {
+    "ticker": "093370",
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "case_id": "7c6a164f-6782-486e-81b9-69e0062e0aa9",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 40,
+    "max_llm_calls": 34,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "00595191",
+    "filing_accession": "20260318001491",
+    "filing_form": "사업보고서 (2025.12)",
+    "filing_filed_at": "2026-03-18",
+    "issuer_id": "00595191",
+    "market": "kr-dart",
+    "filing_ref": {
+      "id": "20260318001491",
+      "form_label": "사업보고서 (2025.12)",
+      "filed_at": "2026-03-18",
+      "report_date": null,
+      "raw": {
+        "corp_code": "00595191",
+        "corp_name": "후성",
+        "stock_code": "093370"
+      }
+    },
+    "d_value": 95387.15172,
+    "cash_value": 67697.035372,
+    "d_tag": "단기차입금",
+    "candidate_upper_bounds": {
+      "credit_line_loan_15": 5000000.0,
+      "overdraft_1": 3000000.0,
+      "general_loan_2": 14000000.0,
+      "foreign_currency_loan_3": 3000000.0,
+      "payment_guarantee_5": 4700000.0
+    },
+    "d_value_anchor": 95387.15172,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": null,
+    "credit_facility_candidates": [
+      {
+        "name": "letter_of_credit_issuance_0",
+        "label": "수입신용장발행 (Letter of Credit Issuance)",
+        "resource_type": "letter_of_credit",
+        "description": "수입신용장발행 (Letter of Credit Issuance)(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "수입신용장발행 (Letter of Credit Issuance) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '수입신용장발행 (Letter of Credit Issuance)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "수입신용장발행",
+          "수입신용장"
+        ]
+      },
+      {
+        "name": "overdraft_1",
+        "label": "당좌대출 (Overdraft)",
+        "resource_type": "other",
+        "description": "당좌대출 (Overdraft)(other) 가용(미인출) 금액 미확인",
+        "query": "당좌대출 (Overdraft) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '당좌대출 (Overdraft)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "당좌대출"
+        ]
+      },
+      {
+        "name": "general_loan_2",
+        "label": "일반자금대출 (General Loan)",
+        "resource_type": "other",
+        "description": "일반자금대출 (General Loan)(other) 가용(미인출) 금액 미확인",
+        "query": "일반자금대출 (General Loan) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '일반자금대출 (General Loan)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "일반자금대출"
+        ]
+      },
+      {
+        "name": "foreign_currency_loan_3",
+        "label": "외담대 (Foreign Currency Loan)",
+        "resource_type": "other",
+        "description": "외담대 (Foreign Currency Loan)(other) 가용(미인출) 금액 미확인",
+        "query": "외담대 (Foreign Currency Loan) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '외담대 (Foreign Currency Loan)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "외담대"
+        ]
+      },
+      {
+        "name": "domestic_letter_of_credit_issuance_4",
+        "label": "내국신용장발행 (Domestic Letter of Credit Issuance)",
+        "resource_type": "letter_of_credit",
+        "description": "내국신용장발행 (Domestic Letter of Credit Issuance)(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "내국신용장발행 (Domestic Letter of Credit Issuance) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '내국신용장발행 (Domestic Letter of Credit Issuance)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "내국신용장발행"
+        ]
+      },
+      {
+        "name": "payment_guarantee_5",
+        "label": "지급보증 (Payment Guarantee)",
+        "resource_type": "other",
+        "description": "지급보증 (Payment Guarantee)(other) 가용(미인출) 금액 미확인",
+        "query": "지급보증 (Payment Guarantee) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '지급보증 (Payment Guarantee)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "지급보증"
+        ]
+      },
+      {
+        "name": "operating_loan_6",
+        "label": "운영자금대출 (Operating Loan)",
+        "resource_type": "other",
+        "description": "운영자금대출 (Operating Loan)(other) 가용(미인출) 금액 미확인",
+        "query": "운영자금대출 (Operating Loan) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '운영자금대출 (Operating Loan)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "운영자금대출"
+        ]
+      },
+      {
+        "name": "facility_loan_7",
+        "label": "시설자금대출 (Facility Loan)",
+        "resource_type": "other",
+        "description": "시설자금대출 (Facility Loan)(other) 가용(미인출) 금액 미확인",
+        "query": "시설자금대출 (Facility Loan) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '시설자금대출 (Facility Loan)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "시설자금대출"
+        ]
+      },
+      {
+        "name": "woori_co_prosperity_partner_loan_8",
+        "label": "우리상생파트너론 (Woori Co-prosperity Partner Loan)",
+        "resource_type": "other",
+        "description": "우리상생파트너론 (Woori Co-prosperity Partner Loan)(other) 가용(미인출) 금액 미확인",
+        "query": "우리상생파트너론 (Woori Co-prosperity Partner Loan) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '우리상생파트너론 (Woori Co-prosperity Partner Loan)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "우리상생파트너론"
+        ]
+      },
+      {
+        "name": "accounts_receivable_securitization_9",
+        "label": "매출채권담보대출 (Accounts Receivable Securitization)",
+        "resource_type": "accounts_receivable_securitization",
+        "description": "매출채권담보대출 (Accounts Receivable Securitization)(accounts_receivable_securitization) 가용(미인출) 금액 미확인",
+        "query": "매출채권담보대출 (Accounts Receivable Securitization) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '매출채권담보대출 (Accounts Receivable Securitization)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "매출채권담보대출"
+        ]
+      },
+      {
+        "name": "revolving_loan_10",
+        "label": "회전대출 (Revolving Loan)",
+        "resource_type": "revolving",
+        "description": "회전대출 (Revolving Loan)(revolving) 가용(미인출) 금액 미확인",
+        "query": "회전대출 (Revolving Loan) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '회전대출 (Revolving Loan)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "회전대출"
+        ]
+      },
+      {
+        "name": "trade_finance_loan_11",
+        "label": "무역금융대출 (Trade Finance Loan)",
+        "resource_type": "other",
+        "description": "무역금융대출 (Trade Finance Loan)(other) 가용(미인출) 금액 미확인",
+        "query": "무역금융대출 (Trade Finance Loan) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '무역금융대출 (Trade Finance Loan)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "무역금융대출"
+        ]
+      },
+      {
+        "name": "export_guarantee_12",
+        "label": "수출보증 (Export Guarantee)",
+        "resource_type": "other",
+        "description": "수출보증 (Export Guarantee)(other) 가용(미인출) 금액 미확인",
+        "query": "수출보증 (Export Guarantee) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '수출보증 (Export Guarantee)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "수출보증"
+        ]
+      },
+      {
+        "name": "import_letter_of_credit_13",
+        "label": "수입신용장 (Import Letter of Credit)",
+        "resource_type": "letter_of_credit",
+        "description": "수입신용장 (Import Letter of Credit)(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "수입신용장 (Import Letter of Credit) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '수입신용장 (Import Letter of Credit)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "수입신용장"
+        ]
+      },
+      {
+        "name": "electronic_bill_discount_facility_14",
+        "label": "전자채권 할인한도 (Electronic Bill Discount Facility)",
+        "resource_type": "other",
+        "description": "전자채권 할인한도 (Electronic Bill Discount Facility)(other) 가용(미인출) 금액 미확인",
+        "query": "전자채권 할인한도 (Electronic Bill Discount Facility) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '전자채권 할인한도 (Electronic Bill Discount Facility)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "전자채권",
+          "할인한도"
+        ]
+      },
+      {
+        "name": "credit_line_loan_15",
+        "label": "한도대출 (Credit Line Loan)",
+        "resource_type": "revolving",
+        "description": "한도대출 (Credit Line Loan)(revolving) 가용(미인출) 금액 미확인",
+        "query": "한도대출 (Credit Line Loan) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '한도대출 (Credit Line Loan)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "한도대출"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "장기차입금 합계(유동성 대체분 포함, 사채 제외)",
+      "source": "account_fact",
+      "reasons": [
+        "기초(전기) 비교 금액을 같은 응답에서 찾지 못함(frmtrm_amount 없음)"
+      ],
+      "basis": [
+        {
+          "label": "장기차입금",
+          "value": 115413.58,
+          "period_end": "2025-12-31",
+          "tag": "장기차입금",
+          "accession": "20260318001491"
+        },
+        {
+          "label": "유동성장기부채",
+          "value": null,
+          "period_end": null,
+          "tag": "유동성장기부채",
+          "accession": null
+        }
+      ],
+      "materiality_applied": false,
+      "flag": null,
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "6b3d2f03-2fc4-451d-b797-25c581237d8e",
+        "description": "12개월 내 상환 원금 (대차대조표 유동성 분류 태그 — 만기 스케줄 태그 없음)",
+        "accession": "20260318001491",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "99861f09-2c06-4495-961e-b702d6c99e07",
+        "description": "현금성 자산",
+        "accession": "20260318001491",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "d291692a-7b33-455c-a341-387cf6caa2c0",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "20260318001491",
+        "source": "full_text"
+      },
+      {
+        "span_id": "e24f09e3-6aaf-43c8-895b-631fb7e7564d",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "20260318001491",
+        "source": "full_text"
+      },
+      {
+        "span_id": "73fc1b4b-d2ab-4cc8-a969-204e069c9fc5",
+        "description": "회전대출 (Revolving Loan) 가용액 (원문)",
+        "accession": "20260318001491",
+        "source": "full_text"
+      },
+      {
+        "span_id": "7fc4dbe8-5e09-4cb4-bdbf-d4bd509e47b6",
+        "description": "회전대출 (Revolving Loan) 가용액 (원문)",
+        "accession": "20260318001491",
+        "source": "full_text"
+      },
+      {
+        "span_id": "387c4b4b-dc8a-4076-ada3-3f26e52b4d7a",
+        "description": "회전대출 (Revolving Loan) 가용액 (원문)",
+        "accession": "20260318001491",
+        "source": "full_text"
+      },
+      {
+        "span_id": "16a311b8-d384-4cdf-86ad-b0a5fffc9ad1",
+        "description": "한도대출 (Credit Line Loan) 가용액 (원문)",
+        "accession": "20260318001491",
+        "source": "full_text"
+      },
+      {
+        "span_id": "cc7ae6ea-9aee-4409-8f3e-2c422771fad0",
+        "description": "한도대출 (Credit Line Loan) 가용액 (원문)",
+        "accession": "20260318001491",
+        "source": "full_text"
+      },
+      {
+        "span_id": "78f2f143-83ed-4e4e-8ea1-e932eebde7c9",
+        "description": "한도대출 (Credit Line Loan) 가용액 (원문)",
+        "accession": "20260318001491",
+        "source": "full_text"
+      },
+      {
+        "span_id": "9558f37f-c8d1-4f6d-99d3-0e4dffae2a1c",
+        "description": "한도대출 (Credit Line Loan) 가용액 (원문)",
+        "accession": "20260318001491",
+        "source": "full_text"
+      },
+      {
+        "span_id": "81021de6-95c9-4270-bcf4-ac5b8cb2e0f4",
+        "description": "당좌대출 (Overdraft) 가용액 (원문)",
+        "accession": "20260318001491",
+        "source": "full_text"
+      },
+      {
+        "span_id": "5691882c-247d-4df4-bc24-952f141e42b6",
+        "description": "당좌대출 (Overdraft) 가용액 (원문)",
+        "accession": "20260318001491",
+        "source": "full_text"
+      },
+      {
+        "span_id": "03e96863-d424-4a4d-be2b-1eb665cb1e89",
+        "description": "당좌대출 (Overdraft) 가용액 (원문)",
+        "accession": "20260318001491",
+        "source": "full_text"
+      },
+      {
+        "span_id": "2b5d06c5-9eba-4e7e-b6af-88a8bdcfe199",
+        "description": "당좌대출 (Overdraft) 가용액 (원문)",
+        "accession": "20260318001491",
+        "source": "full_text"
+      },
+      {
+        "span_id": "aec23b44-9dd6-4160-974c-56cf98f9fc83",
+        "description": "일반자금대출 (General Loan) 가용액 (원문)",
+        "accession": "20260318001491",
+        "source": "full_text"
+      },
+      {
+        "span_id": "533ad1b1-be0c-417d-975a-307b484812c8",
+        "description": "일반자금대출 (General Loan) 가용액 (원문)",
+        "accession": "20260318001491",
+        "source": "full_text"
+      },
+      {
+        "span_id": "839ec225-95db-46fe-8343-f9a295a00af2",
+        "description": "일반자금대출 (General Loan) 가용액 (원문)",
+        "accession": "20260318001491",
+        "source": "full_text"
+      },
+      {
+        "span_id": "f3c3ce0a-a1ae-4a44-bd06-538d5a6e9d48",
+        "description": "일반자금대출 (General Loan) 가용액 (원문)",
+        "accession": "20260318001491",
+        "source": "full_text"
+      },
+      {
+        "span_id": "8d146f27-dd20-4fb0-8ae1-1bc6a3761f06",
+        "description": "외담대 (Foreign Currency Loan) 가용액 (원문)",
+        "accession": "20260318001491",
+        "source": "full_text"
+      },
+      {
+        "span_id": "9394c371-b504-4ff2-bead-52cf14980a63",
+        "description": "외담대 (Foreign Currency Loan) 가용액 (원문)",
+        "accession": "20260318001491",
+        "source": "full_text"
+      },
+      {
+        "span_id": "18a39bc8-9bef-45e2-b740-34bc119fea28",
+        "description": "외담대 (Foreign Currency Loan) 가용액 (원문)",
+        "accession": "20260318001491",
+        "source": "full_text"
+      },
+      {
+        "span_id": "4dff4cec-af12-4b6b-a941-e8230ce23221",
+        "description": "외담대 (Foreign Currency Loan) 가용액 (원문)",
+        "accession": "20260318001491",
+        "source": "full_text"
+      },
+      {
+        "span_id": "56be9077-819a-472b-bd51-49a890b64ee5",
+        "description": "지급보증 (Payment Guarantee) 가용액 (원문)",
+        "accession": "20260318001491",
+        "source": "full_text"
+      },
+      {
+        "span_id": "0430273f-8742-4f2a-a037-c44d58467a92",
+        "description": "지급보증 (Payment Guarantee) 가용액 (원문)",
+        "accession": "20260318001491",
+        "source": "full_text"
+      },
+      {
+        "span_id": "e190b15e-2d3c-4997-bf03-ba13b6433b72",
+        "description": "지급보증 (Payment Guarantee) 가용액 (원문)",
+        "accession": "20260318001491",
+        "source": "full_text"
+      },
+      {
+        "span_id": "3c019d2b-234c-45ed-a221-dad9f11c08f7",
+        "description": "지급보증 (Payment Guarantee) 가용액 (원문)",
+        "accession": "20260318001491",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=95,387.2, 현금=67,697.0 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 16건 발견: '수입신용장발행 (Letter of Credit Issuance)', '당좌대출 (Overdraft)', '일반자금대출 (General Loan)', '외담대 (Foreign Currency Loan)', '내국신용장발행 (Domestic Letter of Credit Issuance)', '지급보증 (Payment Guarantee)', '운영자금대출 (Operating Loan)', '시설자금대출 (Facility Loan)', '우리상생파트너론 (Woori Co-prosperity Partner Loan)', '매출채권담보대출 (Accounts Receivable Securitization)', '회전대출 (Revolving Loan)', '무역금융대출 (Trade Finance Loan)', '수출보증 (Export Guarantee)', '수입신용장 (Import Letter of Credit)', '전자채권 할인한도 (Electronic Bill Discount Facility)', '한도대출 (Credit Line Loan)'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "d291692a-7b33-455c-a341-387cf6caa2c0",
+          "e24f09e3-6aaf-43c8-895b-631fb7e7564d"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 장기차입금 합계(유동성 대체분 포함, 사채 제외)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 16건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 27690.116347999996,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] '회전대출 (Revolving Loan)' 선택 — revolving_loan_10과 credit_line_loan_15 모두 'revolving' 유형으로 과거 255건 중 173건(68%)에서 판정을 뒤집은 이력이 있고, 평균 비용도 $0.0221로 가장 낮아 π(뒤집은 비율/평균비용)=30.6으로 전체 후보 중 가장 높습니다. 이는 'letter_of_credit'(π=0.0), 'other'(π=0.2), 'accounts_receivable_securitization'(π=0.0) 유형들과 비교해 압도적으로 높은 수치로, 조사 비용 대비 판정 반전 가능성이 가장 큽니다. 두 후보 중 revolving_loan_10을 먼저 선택하는 이유는 일반적으로 회전대출(Revolving Loan)이 한도대출(Credit Line Loan)보다 가용 한도 규모가 크고 공시에서 금액 정보가 더 명확하게 구분되어 기재되는 경우가 많아 확인 비용이 상대적으로 낮고, 현재 부족액 상한(27,690.1백만 달러)을 반전시킬 수 있는 가용 금액 규모를 보유할 가능성이 높기 때문입니다. 두 변수 모두 동일 유형이므로 추후 credit_line_loan_15도 이어서 조사할 필요가 있으나, 우선순위는 revolving_loan_10으로 설정합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 프롬프트 주입 의심] '회전대출 (Revolving Loan)' 추출값 5,000,000.0이 원문 스팬에서 확인되지 않아 거부 — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "73fc1b4b-d2ab-4cc8-a969-204e069c9fc5",
+          "7fc4dbe8-5e09-4cb4-bdbf-d4bd509e47b6",
+          "387c4b4b-dc8a-4076-ada3-3f26e52b4d7a"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "rank_unknowns",
+        "description": "[라운드 2] '한도대출 (Credit Line Loan)' 선택 — credit_line_loan_15(한도대출, revolving 유형)은 과거 이력상 256건 중 173건(68%)에서 판정을 뒤집은 바 있어 다른 후보들(대부분 0~1% 뒤집음율)보다 압도적으로 판정 반전 가능성이 높습니다. 게다가 평균 조사 비용도 $0.0222로 전체 후보 중 가장 낮아, 참고 지표 π(뒤집은 비율/평균비용)=30.4로 다른 후보(최대 0.2)에 비해 수십~수백 배 높은 효율을 보입니다.\n\n현재 부족액 상한이 27,690.1백만 달러로 비교적 크기 때문에, revolving 성격의 한도대출처럼 가용 한도가 크고 변동성이 큰 자원이 미인출 금액에 따라 부족액 범위를 τ=0.0 기준으로 쉽게 반전시킬 잠재력이 큽니다. 반면 letter_of_credit, accounts_receivable_securitization, 기타 other 유형들은 과거 뒤집음 비율이 0~1%에 불과해 조사 비용 대비 정보 가치가 낮습니다.\n\n따라서 조사 비용 대비 판정 반전 가능성이 가장 큰 credit_line_loan_15를 최우선으로 조사하는 것이 합리적입니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 교차검증 불일치] '한도대출 (Credit Line Loan)' 추출값 5,000,000.0에 대한 독립 재검증 불일치 (제안값 5,000,000.0) — 발췌문에서 '한도대출' 항목은 두 건이 있습니다: 신한은행 개별한도 3,000,000(한도)-사용액 '-' 과 기업은행 개별한도 2,000,000(한도)-사용액 '-'. 두 건 모두 사용액이 없어 가용(미인출) 금액은 한도금액과 동일합니다. 두 건을 합산하면 3,000,000+2,000,000=5,000,000천원이 되어 후보 수치 5,000,000과 일치합니다. 다만 '전자채권 할인한도' 5,000,000(우리은행)이라는 별도 항목이 있어 혼동 가능성이 있으나, 이는 '한도대출'이 아닌 별도 항목이므로 제외해야 합니다. 한도대출 항목만 합산한 값 5,000,000(= 3,000,000 + 2,000,000, 사용액 모두 0)이 가용금액으로 타당합니다. — 미확인으로 유지 (다만 약정한도 5,000,000.0는 공시로 확인돼 상한으로 반영) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "16a311b8-d384-4cdf-86ad-b0a5fffc9ad1",
+          "cc7ae6ea-9aee-4409-8f3e-2c422771fad0",
+          "78f2f143-83ed-4e4e-8ea1-e932eebde7c9",
+          "9558f37f-c8d1-4f6d-99d3-0e4dffae2a1c"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "rank_unknowns",
+        "description": "[라운드 3] '당좌대출 (Overdraft)' 선택 — 현재 부족액 범위는 [-inf, 27690.12]로 τ=0 기준 판정이 미결인 상태이며, 판정을 뒤집을 가능성이 있는 자원 중 'other' 유형(당좌대출, 일반자금대출, 외담대, 지급보증 등)이 'letter_of_credit'(0% 뒤집음) 및 'accounts_receivable_securitization'(0% 뒤집음) 유형보다 과거 이력상 뒤집힘 비율이 1%로 더 높고, 참고 지표 π(뒤집은 비율/평균비용)도 0.2로 가장 큽니다. 'other' 유형 후보들은 모두 동일한 이력(79건, 1% 뒤집음, 평균비용 $0.0579, π=0.2)을 공유하므로 동률이지만, 그 중 overdraft(당좌대출)는 일반적으로 한도 미인출 잔액이 공시에서 가장 명확하고 표준화된 형식으로 기재되어 확인이 용이하며, 금액 규모도 통상 여타 특수목적 대출(무역금융, 수출보증 등)보다 커서 부족액 범위를 반전시킬 잠재력이 크다고 판단됩니다. 따라서 동일 이력 지표 중 조사 용이성과 반전 잠재력을 고려해 overdraft_1을 우선 조사 대상으로 선택합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 10,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 교차검증 불일치] '당좌대출 (Overdraft)' 추출값 3,000,000.0에 대한 독립 재검증 불일치 — 발췌문에서 '당좌대출' 항목은 한도 3,000,000(천원)과 사용액 '-'(0)로 표시되어 있습니다. 후보 수치 3,000,000은 한도(약정 한도) 금액이며, 사용액이 '-'이므로 가용(미인출) 금액은 한도와 사용액의 차이로 계산해야 합니다. 사용액이 0이면 가용 금액은 한도와 동일한 3,000,000이 될 수도 있으나, 질문이 요구하는 것이 '가용(미인출) 금액'이라는 별도 항목인지, 아니면 단순히 한도 금액을 가져온 것인지 불분명합니다. 표 구조상 세 번째 열(한도)과 네 번째 열(사용액)만 제공되고 '가용 금액'이라는 명시적 열은 없으므로, 후보 수치가 한도 금액을 그대로 가져온 것인지 가용액을 의미하는지 혼동될 수 있습니다. 사용액이 '-'(0)이라면 가용액은 한도와 동일한 3,000,000이 되어 후보가 맞을 수도 있으나, 이는 명시적으로 '가용 금액'으로 표기된 수치가 아니라 한도 금액이므로 확신할 수 없습니다. — 미확인으로 유지 (다만 약정한도 3,000,000.0는 공시로 확인돼 상한으로 반영) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "81021de6-95c9-4270-bcf4-ac5b8cb2e0f4",
+          "5691882c-247d-4df4-bc24-952f141e42b6",
+          "03e96863-d424-4a4d-be2b-1eb665cb1e89",
+          "2b5d06c5-9eba-4e7e-b6af-88a8bdcfe199"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 11,
+        "stage": "rank_unknowns",
+        "description": "[라운드 4] '일반자금대출 (General Loan)' 선택 — 'other' 유형 후보들(general_loan_2, foreign_currency_loan_3, payment_guarantee_5, operating_loan_6, facility_loan_7, woori_co_prosperity_partner_loan_8, trade_finance_loan_11, export_guarantee_12, electronic_bill_discount_facility_14)은 모두 동일한 과거 이력(뒤집음 1%, 평균비용 $0.0585, π=0.2)을 가지고 있어 기대 정보가치 지표(π)가 가장 높습니다. 반면 letter_of_credit 유형(π=0.0)과 accounts_receivable_securitization 유형(π=0.0)은 과거에 판정을 전혀 뒤집은 적이 없어 조사 가치가 낮습니다.\n\n'other' 유형 내에서는 모두 동일한 이력 수치를 보이므로, 그 중 일반적으로 발행사의 가용 한도 공시가 가장 명확하고 표준화되어 있어 확인 비용이 낮은 '일반자금대출(General Loan)'을 우선 선택합니다. 일반자금대출은 보통 공시 자료(여신 현황표)에서 한도/실행액/가용액이 명시적으로 구분되어 있어 추가 해석 없이 바로 가용 금액을 확인할 수 있는 경우가 많습니다. 또한 금액 규모가 상대적으로 크고 부족액 범위([-inf, 27690.12])에 직접적인 영향을 줄 가능성이 높아, 적은 비용으로 판정을 반전시킬 잠재력이 가장 큰 변수로 판단됩니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 12,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 교차검증 불일치] '일반자금대출 (General Loan)' 추출값 14,000,000.0에 대한 독립 재검증 불일치 (제안값 0.0) — 발췌문에서 수출입은행 개별한도 14,000,000 / 일반자금대출 14,000,000 / 사용액 '-' (즉 0)으로 기재되어 있습니다. 세 열은 '한도', '한도(동일)', '사용액' 구조이며, 14,000,000은 한도금액이고 실제 사용액(인출액)은 '-'로 0입니다. 가용(미인출) 금액을 묻는다면 한도(14,000,000)에서 사용액(0)을 뺀 값이 되어 결과적으로 14,000,000이 가용 금액이 될 수도 있으나, 질문이 '가용(미인출) 금액' 자체를 요구하므로 단순히 한도 수치를 그대로 가져온 후보값은 사용액과 혼동될 위험이 있습니다. 문맥상 한도=14,000,000, 사용액=0(-)이므로 가용 금액은 한도-사용액=14,000,000으로 후보값과 일치할 수 있으나, 이는 '사용액'이 아니라 '가용액'을 묻는 것이므로 계산을 통해 도출된 값(14,000,000)이 맞는지 재검토 필요. 그러나 표에 가용액이 별도로 명시되지 않고 한도와 사용액만 제공되므로, 후보값 14,000,000이 가용액으로 적합한지 확신할 수 없습니다. — 미확인으로 유지 (다만 약정한도 14,000,000.0는 공시로 확인돼 상한으로 반영) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "aec23b44-9dd6-4160-974c-56cf98f9fc83",
+          "533ad1b1-be0c-417d-975a-307b484812c8",
+          "839ec225-95db-46fe-8343-f9a295a00af2",
+          "f3c3ce0a-a1ae-4a44-bd06-538d5a6e9d48"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 13,
+        "stage": "rank_unknowns",
+        "description": "[라운드 5] '외담대 (Foreign Currency Loan)' 선택 — 현재 부족액 상한이 약 27,690.1백만 달러로 임계값(0)을 초과해 미결 상태이며, 이를 반전시키려면 가용(미인출) 한도가 큰 자원을 확인하는 것이 효율적입니다. 'other' 유형(외담대, 지급보증, 운영자금대출 등)은 과거 이력상 뒤집음 비율 1%, 평균 비용 $0.0591로 π=0.2를 보여, letter_of_credit 유형(뒤집음 비율 0%, π=0.0)이나 accounts_receivable_securitization(뒤집음 비율 0%, π=0.0)보다 상대적으로 판정 반전 가능성이 높고 조사 비용 대비 효율(π)이 가장 큰 그룹입니다. 'other' 유형 후보들 중 외담대(foreign_currency_loan_3)는 일반적으로 무역업체의 외화 운전자금 조달에 사용되는 핵심 가용 한도로, 공시상 가용 금액이 비교적 명확히 기재되어 확인이 용이하며, 다중시설혼재형 아키타입의 높은 전체 반전률(43%)과 결합할 때 이 자원의 미인출 잔액이 부족액 상한을 임계값 이하로 끌어내릴 가능성이 가장 커 보입니다. 따라서 동일 π 지표를 가진 'other' 유형 후보들 중에서도 가장 먼저 확인하기 쉬운 외담대를 우선 조사 대상으로 선정합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 14,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 교차검증 불일치] '외담대 (Foreign Currency Loan)' 추출값 2,851,390.0에 대한 독립 재검증 불일치 — 발췌문에는 KEB하나은행 외담대 항목에 대해 한도 3,000,000천원, 사용액 148,610천원만 명시되어 있습니다. 가용(미인출) 금액은 한도-사용액으로 계산 시 3,000,000 - 148,610 = 2,851,390천원이 되어 후보 수치와 산술적으로는 일치하지만, 발췌문 자체에 '가용금액' 또는 '미인출금액'이라는 항목이 별도로 제시되어 있지 않으므로 이는 추출이 아닌 계산(추정)에 의한 값입니다. 따라서 발췌문이 해당 수치를 직접적으로 뒷받침한다고 보기는 어렵고, 한도(3,000,000)와 사용액(148,610)이 명시된 원 수치이며 가용액은 파생값이라는 점을 명확히 해야 합니다. 확신할 수 없어 corrected_value는 null로 둡니다. — 미확인으로 유지 (다만 약정한도 3,000,000.0는 공시로 확인돼 상한으로 반영) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "8d146f27-dd20-4fb0-8ae1-1bc6a3761f06",
+          "9394c371-b504-4ff2-bead-52cf14980a63",
+          "18a39bc8-9bef-45e2-b740-34bc119fea28",
+          "4dff4cec-af12-4b6b-a941-e8230ce23221"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 15,
+        "stage": "rank_unknowns",
+        "description": "[라운드 6] '지급보증 (Payment Guarantee)' 선택 — 현재 부족액 상한(27,690.1백만)이 0을 초과하는 미결 상태로, 미인출 가용금액이 확인되면 부족액이 줄어 판정이 반전될 수 있습니다. 후보들의 과거 이력을 비교하면 'letter_of_credit' 유형(letter_of_credit_issuance_0, domestic_letter_of_credit_issuance_4, import_letter_of_credit_13)과 'accounts_receivable_securitization' 유형은 과거 뒤집힘 비율이 0%로 π=0이어서 조사 실익이 낮습니다. 반면 'other' 유형(payment_guarantee_5, operating_loan_6, facility_loan_7, woori_co_prosperity_partner_loan_8, trade_finance_loan_11, export_guarantee_12, electronic_bill_discount_facility_14)은 뒤집힘 비율 1%에 평균비용 $0.0596으로 π=0.2로 상대적으로 가장 높습니다. 같은 'other' 유형 내에서는 추가 정보가 동일하므로, 지급보증(payment_guarantee)은 통상 한도 규모가 크고 공시에서 가용(미인출) 금액이 명확히 구분 표기되는 경우가 많아 확인 비용이 낮고 금액 규모 면에서 부족액 범위를 반전시킬 잠재력이 가장 큰 항목으로 판단되어 우선 조사 대상으로 선택합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 16,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 교차검증 불일치] '지급보증 (Payment Guarantee)' 추출값 4,700,000.0에 대한 독립 재검증 불일치 (제안값 4,700,000.0) — KEB하나은행 개별한도 지급보증 항목: 한도 4,700,000천원, 사용액 '-'(0). 후보 수치 4,700,000은 한도 금액과 일치하며, 가용(미인출) 금액 = 한도 - 사용액 = 4,700,000 - 0 = 4,700,000으로 동일하게 계산됨. 따라서 후보 수치 자체는 맞지만, 이는 '한도' 금액이면서 동시에 사용액이 0이므로 가용금액과도 일치함. 다른 은행/항목(예: 한국산업은행 운영자금대출 12,800,000 등)과 혼동되지 않았으며 지급보증 항목에 정확히 대응됨. — 미확인으로 유지 (다만 약정한도 4,700,000.0는 공시로 확인돼 상한으로 반영) — 남은 후보 없음(모두 확인), 근거 부족으로 미결 종료",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "56be9077-819a-472b-bd51-49a890b64ee5",
+          "0430273f-8742-4f2a-a037-c44d58467a92",
+          "e190b15e-2d3c-4997-bf03-ba13b6433b72",
+          "3c019d2b-234c-45ed-a221-dad9f11c08f7"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 17,
+        "stage": "draft_dd_question",
+        "description": "'지급보증 (Payment Guarantee)' 손익분기값 27,690.1 산출 — 실사 질의 1건 작성: 현재 지급보증(Payment Guarantee) 관련 가용(미인출) 금액이 27,690.1 USD 이상입니까?",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 18,
+        "stage": "terminal",
+        "description": "최종 판정: undetermined (종료 사유: evidence_exhausted, 반증탐색: not_run)",
+        "g_min": null,
+        "g_max": 27690.116347999996,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 21,
+    "llm_calls_used": 19,
+    "cost_usd_used": 0.5847939999999999,
+    "pre_g_min": null,
+    "pre_g_max": 27690.116347999996,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [
+      "letter_of_credit_issuance_0",
+      "domestic_letter_of_credit_issuance_4",
+      "operating_loan_6",
+      "facility_loan_7",
+      "woori_co_prosperity_partner_loan_8",
+      "accounts_receivable_securitization_9",
+      "trade_finance_loan_11",
+      "export_guarantee_12",
+      "import_letter_of_credit_13",
+      "electronic_bill_discount_facility_14"
+    ],
+    "investigated_names": [
+      "revolving_loan_10",
+      "credit_line_loan_15",
+      "overdraft_1",
+      "general_loan_2",
+      "foreign_currency_loan_3",
+      "payment_guarantee_5"
+    ],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 6,
+    "current_unknown_name": "payment_guarantee_5",
+    "current_unknown_reason": "현재 부족액 상한(27,690.1백만)이 0을 초과하는 미결 상태로, 미인출 가용금액이 확인되면 부족액이 줄어 판정이 반전될 수 있습니다. 후보들의 과거 이력을 비교하면 'letter_of_credit' 유형(letter_of_credit_issuance_0, domestic_letter_of_credit_issuance_4, import_letter_of_credit_13)과 'accounts_receivable_securitization' 유형은 과거 뒤집힘 비율이 0%로 π=0이어서 조사 실익이 낮습니다. 반면 'other' 유형(payment_guarantee_5, operating_loan_6, facility_loan_7, woori_co_prosperity_partner_loan_8, trade_finance_loan_11, export_guarantee_12, electronic_bill_discount_facility_14)은 뒤집힘 비율 1%에 평균비용 $0.0596으로 π=0.2로 상대적으로 가장 높습니다. 같은 'other' 유형 내에서는 추가 정보가 동일하므로, 지급보증(payment_guarantee)은 통상 한도 규모가 크고 공시에서 가용(미인출) 금액이 명확히 구분 표기되는 경우가 많아 확인 비용이 낮고 금액 규모 면에서 부족액 범위를 반전시킬 잠재력이 가장 큰 항목으로 판단되어 우선 조사 대상으로 선택합니다.",
+    "round_start_tool_calls_used": 18,
+    "round_start_llm_calls_used": 15,
+    "round_start_cost_usd_used": 0.4752390000000001,
+    "ready_for_recompute": false,
+    "_route_after_investigate": "draft_dd_question",
+    "dd_question": {
+      "computable": true,
+      "decisive_variable": "payment_guarantee_5",
+      "decisive_variable_label": "지급보증 (Payment Guarantee)",
+      "question_text": "현재 지급보증(Payment Guarantee) 관련 가용(미인출) 금액이 27,690.1 USD 이상입니까?",
+      "breakeven_value": 27690.116347999996,
+      "if_yes": "가용(미인출) 금액이 손익분기 값(27,690.1 USD) 이상인 것으로 확인되어 해당 변수는 '충족' 방향으로 확정됩니다. 다만 수입신용장발행, 내국신용장발행, 운영자금대출, 시설자금대출, 우리상생파트너론, 매출채권담보대출, 무역금융대출, 수출보증, 수입신용장, 전자채권 할인한도 등 나머지 미확인 변수들은 여전히 별도 확인이 필요합니다.",
+      "if_no": "가용(미인출) 금액이 손익분기 값(27,690.1 USD) 미만인 것으로 확인되어 해당 변수는 '미충족' 방향으로 판정되며, 추가 확인(실제 금액 확인)이 필요합니다. 이 경우에도 나머지 미확인 변수들에 대한 실사가 별도로 진행되어야 합니다.",
+      "required_data": [
+        "최신 A '지급보증 (Payment Guarantee)' 가용액 공시, 또는 발행사 IR 확인 회신"
+      ],
+      "basis": [
+        {
+          "figure": "D (12개월 내 상환 의무)",
+          "value": 95387.15172,
+          "as_of": "2026-03-18",
+          "accession": "20260318001491"
+        },
+        {
+          "figure": "현금성 자산",
+          "value": 67697.035372,
+          "as_of": "2026-03-18",
+          "accession": "20260318001491"
+        }
+      ]
+    },
+    "final_g_min": null,
+    "final_g_max": 27690.116347999996,
+    "final_verdict": "undetermined",
+    "terminal_reason": "evidence_exhausted",
+    "model_id": "claude-sonnet-5",
+    "input_tokens": 143108,
+    "output_tokens": 6225,
+    "falsification_status": "not_run",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "generated_at": "2026-12-11T01:56:32.649426+00:00",
+    "commit": "51d02df",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.5848)"
+  },
+  "company": "후성"
+}

@@ -1,0 +1,73 @@
+case_id: tupperware_q1_2023_shortfall_confirmed
+issuer: "Tupperware Brands Corp (TUP)"
+market: US
+as_of: "2024-04-01"  # 10-K 접수(2024-03-29) 바로 다음 — 72건 그리드의 Tupperware T2(2번째 real 시점)
+tau: 0.0
+task: investigate  # XBRL 단일 집계값을 그대로 쓰면 틀림 — 원문 조사로 약정/비약정을
+  # 분리해야 함(tupperware_fy2022_shortfall_confirmed와 같은 원칙, 다만 결론은 반대 — 아래 참고)
+variant_of: null  # Tupperware의 독립된 두 번째 real 시점(행) — T1(FY2022)의 변형이 아님
+label_status: confirmed
+verified_via: real_call  # 실제 SEC EDGAR XBRL + 원문 조사, _investigate_credit_line 직접 재사용(2026-12-06)
+expected_verdict: shortfall_confirmed  # D가 현금+가용신용한도를 여전히 초과 — T1(585.9)보다는 완화됐지만 부족확정 유지
+expected_g_min: 592.8  # 747.1 - 116.7 - 37.6
+expected_g_max: 592.8  # 미확인 변수 없음
+inputs:
+  d_value: 747.1  # XBRL 태그 DebtCurrent(2023-04-01 기준, 원 단위->백만달러) — T1의 709.8에서 악화
+  cash_value: 116.7  # CashAndCashEquivalentsAtCarryingValue
+  resolved:
+    credit_line_availability: 37.6  # 약정 30.9 + 비약정 6.7 전액(아래 notes 참고 — T1과 다른 처리)
+  unresolved: []
+currency: USD
+unit: 백만 달러
+evidence:
+  - accession: "0001008654-24-000033"
+    form: 10-Q
+    filed_at: "2024-03-29"
+    period_end: "2023-04-01"
+    claim: >
+      XBRL 태그 DebtCurrent=$747,100,000(2023-04-01). CashAndCashEquivalents
+      AtCarryingValue=$116,700,000. 원문(Note 7: Debt): "At April 1, 2023,
+      the Company had $37.6 million of unused lines of credit, including
+      $30.9 million under the committed, secured Amended Credit Agreement,
+      and $6.7 million available under various uncommitted lines around the
+      world. As a result of the Third Amendment, the Global Tranche
+      Revolving Commitments were reduced by $30.0 million. Between May and
+      August 2023, the Company had no availability to borrow further under
+      its Revolver Facility until it entered into the DRA..." — 이 10-Q는
+      Q1/Q2/Q3 2023 세 건이 2024-03-29에 한꺼번에 지연 접수된 것 중
+      하나(다른 distress 신호).
+notes: >
+  **T1(FY2022)과 반대 결론이 나온 이유 — 날짜가 근거를 가른다**: T1
+  (`tupperware_fy2022_shortfall_confirmed`, 기준일 2022-12-31)은 "약정분은
+  인출 제약으로 제외, 비약정분만 반영"이었다. 이 사례(기준일 2023-04-01)
+  는 **약정분도 포함**한다 — 이유는 원문이 인출 제약의 **유효기간을
+  명시**하기 때문이다: "Between May and August 2023, the Company had no
+  availability..." 이 기간은 2023-04-01보다 뒤에 시작한다(실제 증서 일정:
+  Second Amendment 2022-12-21, Third Amendment 2023-02-22, **Fourth
+  Amendment(제약의 실제 계기) 2023-05-05**, DRA 2023-08-02 — 전부 원문의
+  Note 7 Amendment 목록으로 직접 확인). 즉 2023-04-01 시점엔 아직 Fourth
+  Amendment 전이라 그 제약이 적용되지 않았다고 원문이 직접 구분해서
+  알려준다 — "근거 없으면 unknown"의 반대 방향 적용("제약이 있다는 근거가
+  이 날짜엔 없다"도 근거로 인정).
+
+  어느 쪽으로 처리해도 판정(부족확정)은 바뀌지 않는다(비약정만 쓰면
+  G=747.1-116.7-6.7=623.7, 전액 쓰면 592.8 — 둘 다 shortfall_confirmed)지만
+  수치 정확도를 위해 원문이 실제로 구분해 주는 쪽을 따랐다.
+
+  **실행 중 발견·수정한 버그(소급 적용)**: 기존 `_investigate_credit_line`
+  의 "인출 제약" 검사(`_DRAW_RESTRICTED_RE`)는 문서 전체에서 그 문구를
+  찾기만 하면 날짜 무관하게 "제약 중"으로 처리했다 — 이 사례를 만들며
+  "Between May and August 2023"가 2023-04-01엔 적용 안 된다는 걸 먼저
+  발견한 뒤, 같은 로직을 역으로 적용해 **기존 라벨
+  `tupperware_falsify_worsening_confirmed`(기준일 2023-09-30)도 같은
+  유효기간 밖(8월보다 뒤)인데 과대 제외하고 있었음**을 발견 —
+  `_is_draw_restricted_at`에 유효기간·anchor_date 비교 로직을 추가해 두
+  사례 모두 수정했다(해당 라벨은 649.7→636.1로 수정, 판정 불변).
+  `tests/test_case_pipeline_tup.py`에 `_is_draw_restricted_at` 단위
+  테스트 + 이 사례의 real EDGAR 회귀 테스트 추가, 정규식 경로라 LLM 호출
+  없음(cost_usd=0.0).
+
+  **공통 함수 재사용**: 새 파이프라인 함수 없이 `_investigate_credit_line`
+  (T1·falsify와 공유)을 다른 filing/anchor_date로 그대로 재호출했다 —
+  Tupperware 그리드의 T2 행을 "기능 개발"이 아니라 "리서치 + 기존 함수
+  재사용"으로 메운 사례.

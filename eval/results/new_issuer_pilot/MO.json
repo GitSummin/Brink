@@ -1,0 +1,261 @@
+{
+  "state": {
+    "ticker": "MO",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "83058a4a-5fd5-4322-987d-13670f940dcb",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0000764180",
+    "filing_accession": "0000764180-26-000017",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-25",
+    "filing_primary_document": "mo-20251231.htm",
+    "issuer_id": "0000764180",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0000764180-26-000017",
+      "form_label": "10-K",
+      "filed_at": "2026-02-25",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "mo-20251231.htm",
+        "cik": "0000764180"
+      }
+    },
+    "d_value": 1569.0,
+    "cash_value": 4474.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": 1569000000.0,
+    "_maturity_value": 1569000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "term_loan_facility_0",
+        "label": "Term Loan Facility",
+        "resource_type": "term_loan",
+        "description": "Term Loan Facility(term_loan) 가용(미인출) 금액 미확인",
+        "query": "Term Loan Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Term Loan Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Term Loan",
+          "Facility"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "match",
+      "epsilon": 398000000.0,
+      "pct_of_beginning": 0.015967263098772368,
+      "debt_scope": "장기부채 합계(유동성 대체분 포함)",
+      "source": "xbrl",
+      "reasons": [],
+      "basis": [
+        {
+          "label": "LongTermDebtNoncurrent",
+          "value": 24140000000.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "LongTermDebtCurrent",
+          "value": 1569000000.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "LongTermDebtNoncurrent(기초)",
+          "value": 23399000000.0,
+          "period_end": "2024-12-31"
+        },
+        {
+          "label": "LongTermDebtCurrent(기초)",
+          "value": 1527000000.0,
+          "period_end": "2024-12-31"
+        },
+        {
+          "label": "ProceedsFromIssuanceOfLongTermDebt",
+          "value": 1992000000.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "RepaymentsOfLongTermDebt",
+          "value": 1607000000.0,
+          "period_end": "2025-12-31"
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "fc3f39bc-ac08-456c-8903-a03c8cd0e503",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0000764180-26-000017",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "f1fbd4b9-eeb6-40be-b5ac-1094a9242d40",
+        "description": "현금성 자산",
+        "accession": "0000764180-26-000017",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "c6caca50-c291-4052-a74b-908887d7d290",
+        "description": "대차대조표 유동성 분류 태그 (비교용)",
+        "accession": "0000764180-26-000017",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "66c99c85-fe0f-4840-bb98-f46021cce2c4",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000764180-26-000017",
+        "source": "full_text"
+      },
+      {
+        "span_id": "0b473b21-703e-42bf-bd0d-ce58c7d07998",
+        "description": "반증 탐색: 10-Q 2026-10-29 신용시설 가용액 재확인",
+        "accession": "0000764180-26-000114",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=1,569.0, 현금=4,474.0 — 신용시설 가용액 아직 미확인 (아키타입: 현금풍부형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 1건 발견: 'Term Loan Facility'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "66c99c85-fe0f-4840-bb98-f46021cce2c4"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[일치] 비교 범위: 장기부채 합계(유동성 대체분 포함) (잔차 ε=398,000,000.0, 기초 대비 1.6%)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 1건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -2905.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "recompute",
+        "description": "0/1개 자원 반영 후 재계산 — 남은 미확인(Term Loan Facility)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -2905.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "falsify_conclusion",
+        "description": "'10-Q 2026-10-29' 확인 — 가용액 미확인 (원래 미확인), 감소 근거 없음 — 판정 유지",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "0b473b21-703e-42bf-bd0d-ce58c7d07998"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": null,
+        "g_max": -2905.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 10,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.004958000000000001,
+    "pre_g_min": null,
+    "pre_g_max": -2905.0,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "term_loan_facility_0"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -2905.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 3583,
+    "output_tokens": 275,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T15:52:15.648081+00:00",
+    "commit": "c4049ec",
+    "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+  },
+  "company": "ALTRIA GROUP, INC."
+}

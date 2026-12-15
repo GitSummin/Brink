@@ -1,0 +1,64 @@
+=== WMB ===
+classification=verification_impossible source=filing_text debt_scope=확인 안 됨
+epsilon=None pct=None
+reasons=['[XBRL] 기말 총부채(= LongTermDebtNoncurrent + LongTermDebtCurrent) 태그 둘 다 없음', '[XBRL] 기말 기준일을 확정할 수 없어 기초 잔액 조회 불가', '[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함', '[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함', '[원문] 발행: 해당 구간에서 위치를 찾지 못함', '[원문] 상환: 해당 구간에서 위치를 찾지 못함', '[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함', '[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)', '[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)']
+  기초 잔액: value=None
+  발행: value=None
+  상환: value=None
+  기타 조정: value=None
+  기말 잔액: value=None
+=== ROP ===
+classification=verification_impossible source=filing_text debt_scope=확인 안 됨
+epsilon=None pct=None
+reasons=['[XBRL] 발행 태그(ProceedsFromIssuanceOfLongTermDebt, ProceedsFromLongTermLinesOfCredit, ProceedsFromOtherLongTermDebt) 중 같은 기말일(2025-12-31)·~1년 구간의 사실 없음', '[XBRL] 상환 태그(RepaymentsOfLongTermDebt, RepaymentsOfLongTermLinesOfCredit, RepaymentsOfOtherLongTermDebt) 중 같은 기말일(2025-12-31)·~1년 구간의 사실 없음', '[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함', '[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함', '[원문] 발행: 해당 구간에서 위치를 찾지 못함', '[원문] 상환: 해당 구간에서 위치를 찾지 못함', '[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함', '[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)', '[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)']
+  기초 잔액: value=None
+  발행: value=None
+  상환: value=None
+  기타 조정: value=None
+  기말 잔액: value=None
+=== CCL ===
+classification=verification_impossible source=filing_text debt_scope=확인 안 됨
+epsilon=None pct=None
+reasons=['[XBRL] 발행 태그(ProceedsFromIssuanceOfLongTermDebt, ProceedsFromLongTermLinesOfCredit, ProceedsFromOtherLongTermDebt) 중 같은 기말일(2025-11-30)·~1년 구간의 사실 없음', '[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함', '[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함', '[원문] 발행: 해당 구간에서 위치를 찾지 못함', '[원문] 상환: 해당 구간에서 위치를 찾지 못함', '[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함', '[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)', '[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)']
+  기초 잔액: value=None
+  발행: value=None
+  상환: value=None
+  기타 조정: value=None
+  기말 잔액: value=None
+=== RCL ===
+classification=verification_impossible source=filing_text debt_scope=Debt proceeds, debt issuance costs, repayments of debt, and premium on repayment of debt from financing activities for Royal Caribbean Cruises Ltd. — consolidated
+epsilon=None pct=None
+reasons=['[XBRL] 기말 총부채(= LongTermDebtNoncurrent + LongTermDebtCurrent) 태그 둘 다 없음', '[XBRL] 기말 기준일을 확정할 수 없어 기초 잔액 조회 불가', '[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함', '[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함', '[원문] 상환: LLM이 인용한 구절이 원문에서 확인되지 않아 거부(환각 의심)', '[원문] 기타 조정: LLM이 인용한 구절이 원문에서 확인되지 않아 거부(환각 의심)', '[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)']
+  기초 잔액: value=None
+  발행: value=4671.0
+  상환: value=None
+  기타 조정: value=None
+  기말 잔액: value=None
+=== NCLH ===
+classification=verification_impossible source=filing_text debt_scope=확인 안 됨
+epsilon=None pct=None
+reasons=['[XBRL] 기말 총부채(= LongTermDebtNoncurrent + LongTermDebtCurrent) 태그 둘 다 없음', '[XBRL] 기말 기준일을 확정할 수 없어 기초 잔액 조회 불가', '[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함', '[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함', '[원문] 발행: 해당 구간에서 위치를 찾지 못함', '[원문] 상환: 해당 구간에서 위치를 찾지 못함', '[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함', '[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)', '[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)']
+  기초 잔액: value=None
+  발행: value=None
+  상환: value=None
+  기타 조정: value=None
+  기말 잔액: value=None
+=== AAL ===
+classification=verification_impossible source=filing_text debt_scope=long-term debt and finance leases
+epsilon=None pct=None
+reasons=["[XBRL] 참고: ['LongTermDebtCurrent']만으로 비교(두 해 모두 동일) — ['LongTermDebtNoncurrent'] 미보고, 총부채 중 일부만 포함할 수 있음", '[XBRL] 상환 태그(RepaymentsOfLongTermDebt, RepaymentsOfLongTermLinesOfCredit, RepaymentsOfOtherLongTermDebt) 중 같은 기말일(2025-12-31)·~1년 구간의 사실 없음', '[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함', '[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함', '[원문] 상환: LLM이 인용한 구절이 원문에서 확인되지 않아 거부(환각 의심)', '[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)']
+  기초 잔액: value=None
+  발행: value=3773.0
+  상환: value=None
+  기타 조정: value=0.0
+  기말 잔액: value=None
+classification=verification_impossible source=filing_text debt_scope=확인 안 됨
+epsilon=None pct=None
+reasons=["[XBRL] 참고: ['LongTermDebtCurrent']만으로 비교(두 해 모두 동일) — ['LongTermDebtNoncurrent'] 미보고, 총부채 중 일부만 포함할 수 있음", '[XBRL] 상환 태그(RepaymentsOfLongTermDebt, RepaymentsOfLongTermLinesOfCredit, RepaymentsOfOtherLongTermDebt) 중 같은 기말일(2025-12-31)·~1년 구간의 사실 없음', '[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함', '[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함', '[원문] 발행: 해당 구간에서 위치를 찾지 못함', '[원문] 상환: 해당 구간에서 위치를 찾지 못함', '[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함', '[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)', '[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)']
+  기초 잔액: value=None
+  발행: value=None
+  상환: value=None
+  기타 조정: value=None
+  기말 잔액: value=None
+
+[exited with code 0]

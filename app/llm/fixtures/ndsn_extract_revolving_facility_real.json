@@ -1,0 +1,14 @@
+{
+  "_comment": "Nordson FY2025 10-K 원문 그대로 — '...a multicurrency revolving credit facility in the aggregate principal amount of $850,000 (the \"Revolving Facility\")... In June 2024, the Revolving Facility was amended to increase the aggregate principal amount to $922,500. The Company borrowed and has outstanding ... $135,000 on the Revolving Facility as of October 31, 2025'. committed(증액 후)-drawn=922500-135000=787500(원문 단위 그대로, /1000=787.5로 정규화) — 저장된 eval/results/new_issuer_pilot/NDSN.json의 실제 값(787.5)과 일치.",
+  "parsed": {
+    "facility_name": "Revolving Facility",
+    "committed_amount": 922500.0,
+    "drawn_amount": 135000.0,
+    "available_amount": 787500.0,
+    "maturity_date": "2028-06",
+    "currency": "USD",
+    "value_status": "disclosed",
+    "confidence": 0.95,
+    "ambiguity": {"is_ambiguous": false, "branches": []}
+  }
+}

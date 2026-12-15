@@ -1,0 +1,7 @@
+{
+  "_comment": "Revolving Facility(약정 $922,500천, 가용 $787,500천=$787.5M)를 조사 대상으로 선택.",
+  "parsed": {
+    "selected_name": "revolving_facility_2",
+    "reason": "Revolving Facility는 유동성 섹션에서 가장 먼저 논의되고 한도가 가장 커 판정을 반전시킬 가능성이 가장 높다."
+  }
+}

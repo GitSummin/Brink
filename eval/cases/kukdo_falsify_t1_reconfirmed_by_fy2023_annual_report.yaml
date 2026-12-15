@@ -1,0 +1,58 @@
+case_id: kukdo_falsify_t1_reconfirmed_by_fy2023_annual_report
+issuer: "국도화학 (KukDo Chemical, 007690)"
+market: KR
+as_of: "2024-04-01"  # FY2023 사업보고서(T2 자신의 접수, 2024-03-07) 바로 다음
+tau: 0.0
+task: falsify_conclusion  # 72건 그리드의 "국도화학 T1 × falsify_conclusion" 칸 —
+  # run_case_kr_falsify는 case_result만 받는 범용 함수라 T1 base case에도 그대로 재사용 가능
+variant_of: kukdo_fy2022_investigated_confirmed
+label_status: confirmed
+verified_via: real_call  # 실제 OpenDART 호출로 검증(2026-12-06)
+expected_verdict: sufficiency_confirmed
+expected_g_min: -.inf
+expected_g_max: -113004.513  # kukdo_base_credit_line_confirmed와 완전히 동일(같은 실제 공시)
+inputs:
+  d_value: 22360.188829  # T2 자신의 사업보고서(2023.12) 수치 — T1의 40364.761144에서 갱신됨
+  cash_value: 44664.702089
+  resolved:
+    credit_line_availability: 90700.0
+  unresolved: []
+currency: KRW
+unit: 백만원
+evidence:
+  - accession: "20240307000864"
+    form: "사업보고서"
+    filed_at: "2024-03-07"
+    period_end: "2023-12-31"
+    claim: >
+      T1(FY2022, 2023-03-02 접수)을 기준으로 find_latest_subsequent_disclosure를
+      호출하면 — as_of를 2024-04-01로 두면 — T2 자신의 정기공시(사업보고서
+      2023.12, 2024-03-07 접수)가 "그 이후 가장 최근 공시"로 발견된다. 원문은
+      kukdo_base_credit_line_confirmed와 완전히 동일(같은 접수번호).
+notes: >
+  **왜 이 사례가 중복이 아닌가**: as_of를 "오늘"(2026-12-05)로 두고 T1을
+  기준점으로 falsify_conclusion을 돌리면, find_latest_subsequent_disclosure
+  는 "as_of 이전 가장 최근 공시" 하나만 찾으므로 T1 기준이든 T2 기준이든
+  **완전히 동일한 분기보고서(2026.09, rcept_no 20261116001276)**로
+  수렴한다 — 기준점(anchor)과 무관하게 "가장 최근" 하나로 모이는 구조상
+  당연한 중복이라, 별도 케이스로 추가하지 않았다(실제로 재현·확인함).
+
+  반면 as_of를 **T2 자신의 사업보고서 접수 직후**(2024-04-01)로 좁히면,
+  T1 기준 falsify는 T2의 사업보고서(2023.12) 자체를 "후속 공시"로 찾는다
+  — 이건 T2의 자체 falsify(`kukdo_falsify_no_comparable_disclosure`, T2
+  자신을 기준으로 그 이후인 2026년 분기보고서를 찾는 것)와 **기준점도
+  후속공시도 다른, 진짜로 별개인 real 사례**다: "T1의 충족확정 결론이
+  1년 뒤 다음 연차보고서로도 재확인되는가"를 falsify_conclusion 메커니즘
+  그대로 검증한다.
+
+  결과 수치(D=22,360.2, 현금=44,664.7, 가용액=90,700.0, G_max=-113,004.5)
+  는 `kukdo_base_credit_line_confirmed`(같은 실제 공시를 처음부터 새로
+  실행한 결과)와 **완전히 일치** — falsify_conclusion으로 연쇄 재확인한
+  경로와, 처음부터 새로 실행(run_case_kr)한 경로가 서로 다른 코드를
+  타면서도 같은 결론에 도달함을 보여준다(교차검증). 정규식 경로라 LLM
+  호출 없음(cost_usd=0.0) — 원 사례(T2)와 문서 레이아웃이 같기 때문.
+
+  **아키텍처 메모**: `run_case_kr_falsify`는 `case_result`(dataclass)만
+  받는 범용 함수라 T1이든 T2든 base case를 그대로 넘길 수 있다 — 그리드의
+  "국도화학 T1 × falsify_conclusion"을 🔴(기능 없음)에서 ✅로 바꾼 것은
+  새 기능이 아니라 **기존 함수를 다른 anchor로 재호출**한 것뿐이다.

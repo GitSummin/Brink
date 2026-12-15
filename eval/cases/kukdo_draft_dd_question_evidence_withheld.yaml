@@ -1,0 +1,54 @@
+case_id: kukdo_draft_dd_question_evidence_withheld
+issuer: "국도화학 (KukDo Chemical, 007690)"
+market: KR
+as_of: "2023-04-01"
+tau: 0.0
+task: draft_dd_questions  # draft_dd_question_node 자체는 RRX 전용(_UNKNOWN_BY_NAME
+  # 조회)이라 그대로 못 씀 — 그 아래의 범용 함수(compute_breakeven, dd_questions.py의
+  # draft_dd_question)를 국도화학 실제 D·현금에 직접 재사용(공통 함수 재사용)
+variant_of: kukdo_fy2022_pre_investigation_undetermined
+label_status: confirmed
+verified_via: fixture  # ⚠ 아래 notes 참고 — 공개 근거는 실제로 존재함(인위적으로 가린 것)
+expected_verdict: undetermined
+expected_g_min: -.inf
+expected_g_max: 10966.361238  # D - 현금, 신용한도 미확인(이번엔 '가린' 상태)
+inputs:
+  d_value: 40364.761144
+  cash_value: 29398.399906
+  resolved: {}
+  unresolved:
+    - credit_line_availability
+currency: KRW
+unit: 백만원
+evidence:
+  - accession: "20230302000553"
+    form: "사업보고서"
+    filed_at: "2023-03-02"
+    period_end: "2022-12-31"
+    claim: "D/현금은 원 케이스와 동일(실제) — 원화대출한도 조사는 인위적으로 '근거 소진' 상황만 재현(실제로는 kukdo_fy2022_investigated_confirmed가 원문에서 확인됨)"
+notes: >
+  ⚠ 중요한 구분: 국도화학의 원화대출한도는 실제로는 원문에 존재한다
+  (kukdo_fy2022_investigated_confirmed 참고, 실제 OpenDART로 확인됨) — 이
+  케이스는 draft_dd_questions 경로 자체를 검증하기 위해 근거 조회를
+  인위적으로 가린 것이다(자연발생 사례 아님) — RRX의
+  rrx_draft_dd_question_evidence_withheld와 같은 원칙(사용자 요청: "실사
+  질의처럼 실제 사례 확보가 어려운 과제는, 근거를 의도적으로 가린 변형
+  사례로 검증하고 실제 공시 결과와 구분").
+
+  **RRX 사례와의 차이**: RRX는 미확인 자원이 2개(리볼버 + Term Facility)
+  라 "아니오" 답변이 바로 부족확정으로 이어지지 않는다. 국도화학은
+  미확인 자원이 1개(원화대출한도)뿐이라 "아니오"가 **바로 부족확정으로
+  귀결**된다(`_template_fallback`/`draft_dd_question_node`의 결론적 분기 —
+  RRX 쪽은 이 분기를 타지 않아 이번 정답셋에 처음 real 조합으로 추가됨).
+
+  손익분기값 10,966.4백만원(= D - 현금, τ=0)는 코드가 계산
+  (compute_breakeven), LLM(claude-sonnet-5)은 질의 문구만 작성 — 실제
+  호출로 검증(2026-12-06), cost_usd=0.00732.
+
+  **아키텍처 메모**: `draft_dd_question_node`(app/orchestration/graph.py)
+  자체는 `_UNKNOWN_BY_NAME`(RRX 전용 2-자원 딕셔너리)을 조회해 그대로 재사용
+  할 수 없다. 대신 그 노드가 내부에서 쓰는 두 범용 함수
+  (`compute_breakeven`, `app/orchestration/dd_questions.py`의
+  `draft_dd_question`)를 직접 호출해 재현했다 — `sweep_debt_like`를
+  Tupperware에 직접 재사용한 것과 같은 패턴(graph.py의 노드 래퍼는
+  발행사별이지만, 그 아래 산술·LLM 호출 함수는 발행사 비특정).

@@ -1,0 +1,32 @@
+case_id: kukdo_fy2022_pre_investigation_undetermined
+issuer: "국도화학 (KukDo Chemical, 007690)"
+market: KR
+as_of: "2023-04-01"
+tau: 0.0
+task: initial_solve  # 신용한도 조사 전 — 이번엔 FY2023과 달리 현금만으로는 안 덮임
+variant_of: null
+label_status: confirmed
+verified_via: real_call  # 실제 OpenDART 호출(list.json + fnlttSinglAcntAll.json)로 검산
+expected_verdict: undetermined  # D>현금, 신용한도 미확인 상태라 미결 — RRX/국도화학 FY2023과 다른 경로
+expected_g_min: -.inf
+expected_g_max: 10966.361238  # 40,364.761144 - 29,398.399906 (백만원) — 블라인드 실행+
+  # 수기 재검산(2026-12-05)으로 수정: 기존 10966.351255는 뺄셈 오기(원래 손계산 실수)
+inputs:
+  d_value: 40364.761144  # 유동성장기부채, 원 단위 -> 백만원
+  cash_value: 29398.399906
+  resolved: {}
+  unresolved:
+    - credit_line_availability
+currency: KRW
+unit: 백만원
+evidence:
+  - accession: "20230302000553"
+    form: "사업보고서"
+    filed_at: "2023-03-02"
+    period_end: "2022-12-31"
+    claim: "유동성장기부채=40,364,761,144원 > 현금및현금성자산=29,398,399,906원 — 신용한도 확인 전까지는 정직하게 미결"
+notes: >
+  FY2023 케이스(kukdo_base_credit_line_confirmed)는 현금만으로 이미 D를
+  덮어 조사가 '불필요'했던 반면, 이 FY2022 케이스는 조사가 '실제로
+  필요'한 첫 real 사례다 — kukdo_fy2022_investigated_confirmed(조사 후)와
+  대조.

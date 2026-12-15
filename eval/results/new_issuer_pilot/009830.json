@@ -1,0 +1,563 @@
+{
+  "state": {
+    "ticker": "009830",
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "case_id": "33be7e6a-eb73-4bb1-a6ab-968839949a5c",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 18,
+    "max_llm_calls": 12,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "00162461",
+    "filing_accession": "20261112000461",
+    "filing_form": "[기재정정]사업보고서 (2025.12)",
+    "filing_filed_at": "2026-11-12",
+    "issuer_id": "00162461",
+    "market": "kr-dart",
+    "filing_ref": {
+      "id": "20261112000461",
+      "form_label": "[기재정정]사업보고서 (2025.12)",
+      "filed_at": "2026-11-12",
+      "report_date": null,
+      "raw": {
+        "corp_code": "00162461",
+        "corp_name": "한화솔루션",
+        "stock_code": "009830"
+      }
+    },
+    "d_value": 7125323.0,
+    "cash_value": 2470461.0,
+    "d_tag": "차입금",
+    "candidate_upper_bounds": {
+      "facility_0": 6000.0
+    },
+    "d_value_anchor": 7125323.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": null,
+    "credit_facility_candidates": [
+      {
+        "name": "facility_0",
+        "label": "대출약정",
+        "resource_type": "other",
+        "description": "대출약정(other) 가용(미인출) 금액 미확인",
+        "query": "대출약정 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '대출약정' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "대출",
+          "약정"
+        ]
+      },
+      {
+        "name": "usance_1",
+        "label": "수입관련 Usance",
+        "resource_type": "other",
+        "description": "수입관련 Usance(other) 가용(미인출) 금액 미확인",
+        "query": "수입관련 Usance 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '수입관련 Usance' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "수입",
+          "Usance"
+        ]
+      },
+      {
+        "name": "d_a_d_p_local_2",
+        "label": "수출관련 D/A,D/P,Local 및 무역어음 등",
+        "resource_type": "other",
+        "description": "수출관련 D/A,D/P,Local 및 무역어음 등(other) 가용(미인출) 금액 미확인",
+        "query": "수출관련 D/A,D/P,Local 및 무역어음 등 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '수출관련 D/A,D/P,Local 및 무역어음 등' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "수출",
+          "D/A",
+          "D/P"
+        ]
+      },
+      {
+        "name": "facility_3",
+        "label": "당좌보증금",
+        "resource_type": "letter_of_credit",
+        "description": "당좌보증금(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "당좌보증금 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '당좌보증금' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "당좌",
+          "보증금"
+        ]
+      },
+      {
+        "name": "facility_4",
+        "label": "중장기할인어음약정",
+        "resource_type": "commercial_paper_backup",
+        "description": "중장기할인어음약정(commercial_paper_backup) 가용(미인출) 금액 미확인",
+        "query": "중장기할인어음약정 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '중장기할인어음약정' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "중장기할인",
+          "어음",
+          "약정"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "장기차입금 합계(유동성 대체분 포함, 사채 제외)",
+      "source": "account_fact",
+      "reasons": [
+        "기초(전기) 비교 금액을 같은 응답에서 찾지 못함(frmtrm_amount 없음)"
+      ],
+      "basis": [
+        {
+          "label": "장기차입금",
+          "value": 7852018.0,
+          "period_end": "2025-12-31",
+          "tag": "장기차입금",
+          "accession": "20261112000461"
+        },
+        {
+          "label": "유동성장기부채",
+          "value": null,
+          "period_end": null,
+          "tag": "유동성장기부채",
+          "accession": null
+        }
+      ],
+      "materiality_applied": false,
+      "flag": null,
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "023afa5e-4bd7-4d75-b6b8-226f27f21243",
+        "description": "12개월 내 상환 원금 (대차대조표 유동성 분류 태그 — 만기 스케줄 태그 없음)",
+        "accession": "20261112000461",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "fe2f3d6c-b2d9-4613-bdcc-777ffe5076cf",
+        "description": "현금성 자산",
+        "accession": "20261112000461",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "603d082f-6299-47b2-bb2b-e43ad737bcb3",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "20261112000461",
+        "source": "full_text"
+      },
+      {
+        "span_id": "e3f875d9-e6d9-4401-bfb5-f5122ca20307",
+        "description": "중장기할인어음약정 가용액 (원문)",
+        "accession": "20261112000461",
+        "source": "full_text"
+      },
+      {
+        "span_id": "8097cdf4-48dd-4987-bac7-49bc106e8d73",
+        "description": "중장기할인어음약정 가용액 (원문)",
+        "accession": "20261112000461",
+        "source": "full_text"
+      },
+      {
+        "span_id": "3ac105f4-9287-4a90-a3f0-b1c977abfa2a",
+        "description": "중장기할인어음약정 가용액 (원문)",
+        "accession": "20261112000461",
+        "source": "full_text"
+      },
+      {
+        "span_id": "c48e8495-fdd2-4434-8449-8849453d2c64",
+        "description": "중장기할인어음약정 가용액 (원문)",
+        "accession": "20261112000461",
+        "source": "full_text"
+      },
+      {
+        "span_id": "8b119da6-3263-4857-ae20-151c58d2a6f3",
+        "description": "중장기할인어음약정 가용액 (원문)",
+        "accession": "20261112000461",
+        "source": "full_text"
+      },
+      {
+        "span_id": "7452035f-bae4-4988-8979-d115733c23b1",
+        "description": "대출약정 가용액 (원문)",
+        "accession": "20261112000461",
+        "source": "full_text"
+      },
+      {
+        "span_id": "1ca0a253-ce14-4383-8721-9b7387044dd2",
+        "description": "대출약정 가용액 (원문)",
+        "accession": "20261112000461",
+        "source": "full_text"
+      },
+      {
+        "span_id": "f4b6fc51-83b1-4c63-953b-3b6d6717c38c",
+        "description": "대출약정 가용액 (원문)",
+        "accession": "20261112000461",
+        "source": "full_text"
+      },
+      {
+        "span_id": "90c1759e-781f-4435-86cd-4f2329ad4ea4",
+        "description": "대출약정 가용액 (원문)",
+        "accession": "20261112000461",
+        "source": "full_text"
+      },
+      {
+        "span_id": "b4c569e4-cdd4-45fc-b200-76475511b7df",
+        "description": "대출약정 가용액 (원문)",
+        "accession": "20261112000461",
+        "source": "full_text"
+      },
+      {
+        "span_id": "476637b6-0cf8-4cb2-b2d8-bdbf8a2e9ea3",
+        "description": "수입관련 Usance 가용액 (원문)",
+        "accession": "20261112000461",
+        "source": "full_text"
+      },
+      {
+        "span_id": "443dfcf4-cba0-4cbc-94fa-6dbe596f892c",
+        "description": "수입관련 Usance 가용액 (원문)",
+        "accession": "20261112000461",
+        "source": "full_text"
+      },
+      {
+        "span_id": "0bfe4eb5-ede8-4413-8e06-e8b0788a08de",
+        "description": "수입관련 Usance 가용액 (원문)",
+        "accession": "20261112000461",
+        "source": "full_text"
+      },
+      {
+        "span_id": "a38b6d12-cf0c-4b85-ad27-f7aa362ec5a8",
+        "description": "수입관련 Usance 가용액 (원문)",
+        "accession": "20261112000461",
+        "source": "full_text"
+      },
+      {
+        "span_id": "2ff83ae7-baf3-4d2a-9db9-b9e5dfd4f97b",
+        "description": "수입관련 Usance 가용액 (원문)",
+        "accession": "20261112000461",
+        "source": "full_text"
+      },
+      {
+        "span_id": "b4bd4c33-e521-4ca9-b491-cf98e78d8f24",
+        "description": "수출관련 D/A,D/P,Local 및 무역어음 등 가용액 (원문)",
+        "accession": "20261112000461",
+        "source": "full_text"
+      },
+      {
+        "span_id": "45103a5d-3847-495d-9400-dfbb4681c427",
+        "description": "수출관련 D/A,D/P,Local 및 무역어음 등 가용액 (원문)",
+        "accession": "20261112000461",
+        "source": "full_text"
+      },
+      {
+        "span_id": "600f7f1b-12c5-4377-97ec-86b40496a93a",
+        "description": "수출관련 D/A,D/P,Local 및 무역어음 등 가용액 (원문)",
+        "accession": "20261112000461",
+        "source": "full_text"
+      },
+      {
+        "span_id": "134bb47e-d367-4e40-857d-8e112cfa38ec",
+        "description": "수출관련 D/A,D/P,Local 및 무역어음 등 가용액 (원문)",
+        "accession": "20261112000461",
+        "source": "full_text"
+      },
+      {
+        "span_id": "05d9146e-c3f0-4677-906b-486e936e725b",
+        "description": "수출관련 D/A,D/P,Local 및 무역어음 등 가용액 (원문)",
+        "accession": "20261112000461",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=7,125,323.0, 현금=2,470,461.0 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 5건 발견: '대출약정', '수입관련 Usance', '수출관련 D/A,D/P,Local 및 무역어음 등', '당좌보증금', '중장기할인어음약정'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "603d082f-6299-47b2-bb2b-e43ad737bcb3"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 장기차입금 합계(유동성 대체분 포함, 사채 제외)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 5건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 4654862.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] '중장기할인어음약정' 선택 — 판정을 반전시킬 가능성과 조사 효율성을 종합적으로 고려했을 때 facility_4(중장기할인어음약정, commercial_paper_backup 유형)가 가장 우선순위가 높습니다. 이 유형은 과거 이력상 뒤집힌 비율이 20%로 다른 후보들(각 1%, 0%)에 비해 현저히 높으며, 참고 지표 π(뒤집은 비율/평균비용)=2.8로 나머지 후보들(0.2, 0.2, 0.2, 0.0)보다 월등히 큽니다. 비록 평균 비용($0.0703)이 다소 높은 편이지만, 판정 반전 가능성이 압도적으로 커서 비용 대비 효용(π)이 가장 우수합니다. 다른 후보들(facility_0, usance_1, d_a_d_p_local_2)은 동일한 'other' 유형으로 뒤집힌 비율이 1%에 불과해 판정을 바꿀 가능성이 낮고, facility_3(letter_of_credit)은 과거 39건 중 0건이 뒤집혀 사실상 반전 가능성이 없다고 판단됩니다. 따라서 현재 미결 상태인 부족액 범위를 확정시킬 가능성이 가장 큰 facility_4를 먼저 조사하는 것이 합리적입니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[추출 실패] '중장기할인어음약정' 조사했으나 가용액을 특정하지 못함(value_status=unknown) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "e3f875d9-e6d9-4401-bfb5-f5122ca20307",
+          "8097cdf4-48dd-4987-bac7-49bc106e8d73",
+          "3ac105f4-9287-4a90-a3f0-b1c977abfa2a",
+          "c48e8495-fdd2-4434-8449-8849453d2c64",
+          "8b119da6-3263-4857-ae20-151c58d2a6f3"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "rank_unknowns",
+        "description": "[라운드 2] '대출약정' 선택 — 네 후보 중 판정 반전 가능성(π 지표)이 가장 높은 것은 facility_0, usance_1, d_a_d_p_local_2로 동률(π=0.2, 뒤집힘 비율 1%, 평균비용 $0.0585)이며, facility_3(letter_of_credit, π=0.0, 뒤집힘 0%)보다 명백히 우선순위가 높습니다. 동률인 세 후보 중에서는 '대출약정(other)' 항목인 facility_0을 먼저 선택합니다. 대출약정 가용(미인출) 금액은 일반적으로 공시상 회전한도/약정총액과 기인출액 차이로 가장 직접적이고 명확하게 확인 가능한 항목이며, 수입 Usance나 D/A,D/P,Local 등 무역금융성 한도보다 공시서류(사업보고서 주석의 '차입금 및 사채' 또는 '담보 및 보증' 주석)에서 표준화된 형태로 자주 기재되어 있어 조사 비용이 낮고 신속하게 확정할 수 있습니다. 또한 현재 부족액 범위가 임계값 0을 포함하는 넓은 구간([-inf, 4,654,862])에 걸쳐 있어, 미인출 가용액이 확인될 경우 현금성 자원으로 즉시 반영되어 판정을 반전시킬 잠재력이 크다는 점에서 우선 조사 대상으로 적합합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "investigate",
+        "description": "[추출 실패] '대출약정' 조사했으나 가용액을 특정하지 못함(value_status=unknown) — 다만 약정한도 6,000.0는 공시로 확인돼 이 자원의 상한으로 반영(가용액 ≤ 한도) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "7452035f-bae4-4988-8979-d115733c23b1",
+          "1ca0a253-ce14-4383-8721-9b7387044dd2",
+          "f4b6fc51-83b1-4c63-953b-3b6d6717c38c",
+          "90c1759e-781f-4435-86cd-4f2329ad4ea4",
+          "b4c569e4-cdd4-45fc-b200-76475511b7df"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "rank_unknowns",
+        "description": "[라운드 3] '수입관련 Usance' 선택 — 세 후보 모두 \"가용(미인출) 금액 미확인\"이라는 동일 성격의 불확실성을 가지고 있지만, 과거 이력 데이터를 비교하면 usance_1과 d_a_d_p_local_2는 동일하게 뒤집음 비율 1%(70건 중 1건), 평균 비용 $0.0582, π=0.2로 가장 높은 참고 지표를 보이는 반면, facility_3(letter_of_credit 유형)은 뒤집음 비율 0%(39건 중 0건), π=0.0으로 과거에 판정을 전혀 뒤집은 적이 없어 조사 우선순위가 가장 낮습니다.\n\nusance_1과 d_a_d_p_local_2는 수치상 완전히 동일한 이력(π=0.2)을 가지므로, 두 후보 중에서는 금액 규모와 일반적 조사 접근성을 고려해야 합니다. 수입관련 Usance는 통상 공시상 한도와 실행잔액이 별도 항목으로 명확히 구분되어 공시되는 경우가 많아 가용금액 확인이 비교적 용이하고, 현재 부족액 상한(4,654,862백만 달러)이 D(7,125,323백만 달러)와 현금(2,470,461백만 달러)의 차이 수준에서 결정되는 만큼, 수입 관련 미인출 한도가 부족액 범위의 상한을 끌어내려 임계값(τ=0) 이하로 반전시킬 가능성이 있습니다.\n\n따라서 동일한 뒤집음 확률과 비용 구조를 가진 두 후보 중, 공시에서 직접 한도/잔액 구조가 더 명확히 드러나는 경향이 있는 '수입관련 Usance'(usance_1)를 먼저 조사하는 것이 비용 대비 반전 가능성 측면에서 가장 합리적입니다. facility_3은 뒤집음 이력이 0%로 판정 변경 가능성이 낮아 후순위로 미룹니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 10,
+        "stage": "investigate",
+        "description": "[추출 실패] '수입관련 Usance' 조사했으나 가용액을 특정하지 못함(value_status=unknown) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "476637b6-0cf8-4cb2-b2d8-bdbf8a2e9ea3",
+          "443dfcf4-cba0-4cbc-94fa-6dbe596f892c",
+          "0bfe4eb5-ede8-4413-8e06-e8b0788a08de",
+          "a38b6d12-cf0c-4b85-ad27-f7aa362ec5a8",
+          "2ff83ae7-baf3-4d2a-9db9-b9e5dfd4f97b"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 11,
+        "stage": "rank_unknowns",
+        "description": "[라운드 4] '수출관련 D/A,D/P,Local 및 무역어음 등' 선택 — 두 후보 모두 과거 판정 반전 비율이 낮지만(1% vs 0%), d_a_d_p_local_2('other' 유형)는 facility_3('letter_of_credit' 유형)보다 반전 비율이 높고(1% > 0%) 참고 지표 π(반전비율/평균비용)도 0.2로 facility_3의 0.0보다 큽니다. 평균 조사 비용은 d_a_d_p_local_2가 다소 높지만($0.0580 vs $0.0415), 반전 가능성이 0%인 facility_3를 조사해봐야 판정을 바꿀 실익이 거의 없는 반면, d_a_d_p_local_2는 최소한의 반전 이력이 존재해 현재 미결 상태([-inf, 4654862.0])를 좁히거나 반전시킬 여지가 상대적으로 더 큽니다. 또한 두 후보 모두 평균 호출 횟수가 동일(2.0회)하여 조사 난이도 차이가 크지 않으므로, 반전 가능성과 π 지표가 더 높은 d_a_d_p_local_2를 우선 조사하는 것이 합리적입니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 12,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 프롬프트 주입 의심] '수출관련 D/A,D/P,Local 및 무역어음 등' 추출값 40,000.0이 원문 스팬에서 확인되지 않아 거부 — 예산 소진으로 종료",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "b4bd4c33-e521-4ca9-b491-cf98e78d8f24",
+          "45103a5d-3847-495d-9400-dfbb4681c427",
+          "600f7f1b-12c5-4377-97ec-86b40496a93a",
+          "134bb47e-d367-4e40-857d-8e112cfa38ec",
+          "05d9146e-c3f0-4677-906b-486e936e725b"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 13,
+        "stage": "draft_dd_question",
+        "description": "'수출관련 D/A,D/P,Local 및 무역어음 등' 손익분기값 4,654,862.0 산출 — 실사 질의 1건 작성: 수출관련 D/A,D/P,Local 및 무역어음 등의 확정(검증된) 가용액이 4,654,862.0 이상입니까?",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 14,
+        "stage": "terminal",
+        "description": "최종 판정: undetermined (종료 사유: budget_exhausted, 반증탐색: not_run)",
+        "g_min": null,
+        "g_max": 4654862.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 20,
+    "llm_calls_used": 9,
+    "cost_usd_used": 0.156782,
+    "pre_g_min": null,
+    "pre_g_max": 4654862.0,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [
+      "facility_3"
+    ],
+    "investigated_names": [
+      "facility_4",
+      "facility_0",
+      "usance_1",
+      "d_a_d_p_local_2"
+    ],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 4,
+    "current_unknown_name": "d_a_d_p_local_2",
+    "current_unknown_reason": "두 후보 모두 과거 판정 반전 비율이 낮지만(1% vs 0%), d_a_d_p_local_2('other' 유형)는 facility_3('letter_of_credit' 유형)보다 반전 비율이 높고(1% > 0%) 참고 지표 π(반전비율/평균비용)도 0.2로 facility_3의 0.0보다 큽니다. 평균 조사 비용은 d_a_d_p_local_2가 다소 높지만($0.0580 vs $0.0415), 반전 가능성이 0%인 facility_3를 조사해봐야 판정을 바꿀 실익이 거의 없는 반면, d_a_d_p_local_2는 최소한의 반전 이력이 존재해 현재 미결 상태([-inf, 4654862.0])를 좁히거나 반전시킬 여지가 상대적으로 더 큽니다. 또한 두 후보 모두 평균 호출 횟수가 동일(2.0회)하여 조사 난이도 차이가 크지 않으므로, 반전 가능성과 π 지표가 더 높은 d_a_d_p_local_2를 우선 조사하는 것이 합리적입니다.",
+    "round_start_tool_calls_used": 17,
+    "round_start_llm_calls_used": 7,
+    "round_start_cost_usd_used": 0.121968,
+    "ready_for_recompute": false,
+    "_route_after_investigate": "draft_dd_question",
+    "dd_question": {
+      "computable": true,
+      "decisive_variable": "d_a_d_p_local_2",
+      "decisive_variable_label": "수출관련 D/A,D/P,Local 및 무역어음 등",
+      "question_text": "수출관련 D/A,D/P,Local 및 무역어음 등의 확정(검증된) 가용액이 4,654,862.0 이상입니까?",
+      "breakeven_value": 4654862.0,
+      "if_yes": "예 — 해당 자원만으로 부족액 범위의 상한이 임계값 이하로 내려가 충족확정으로 종결됩니다.",
+      "if_no": "아니오 — 이 자원만으로는 부족을 배제할 수 없습니다. 다만 당좌보증금가 아직 미확인 상태이므로 그 쪽에서 해소될 수 있어 즉시 부족확정은 아니며, 추가 확인이 필요합니다.",
+      "required_data": [
+        "최신 A '수출관련 D/A,D/P,Local 및 무역어음 등' 가용액 공시, 또는 발행사 IR 확인 회신"
+      ],
+      "basis": [
+        {
+          "figure": "D (12개월 내 상환 의무)",
+          "value": 7125323.0,
+          "as_of": "2026-11-12",
+          "accession": "20261112000461"
+        },
+        {
+          "figure": "현금성 자산",
+          "value": 2470461.0,
+          "as_of": "2026-11-12",
+          "accession": "20261112000461"
+        }
+      ]
+    },
+    "final_g_min": null,
+    "final_g_max": 4654862.0,
+    "final_verdict": "undetermined",
+    "terminal_reason": "budget_exhausted",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 99726,
+    "output_tokens": 3842,
+    "falsification_status": "not_run",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "generated_at": "2026-12-11T01:48:34.866694+00:00",
+    "commit": "51d02df",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.1568)"
+  },
+  "company": "한화솔루션"
+}

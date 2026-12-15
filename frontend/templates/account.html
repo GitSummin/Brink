@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}내 분석 — Brink{% endblock %}
+
+{% block content %}
+<div class="wrap" style="max-width: 980px;">
+  <div class="page-head">
+    <h1 class="page-title">내 분석 이력</h1>
+    <p class="page-lede">직접 실행한 분석이 실행 시점 그대로 자동 저장됩니다.<br class="br-lg">
+    언제든 다시 열어 판정 근거를 확인하거나 신용 메모 PDF를 내려받을 수 있습니다.<br class="br-lg">
+    저장된 분석은 계정별로 분리되어 본인만 열람할 수 있습니다.</p>
+    <p class="page-lede-sub">로그인 없이 실행할 수 있는 예시 발행사는 저장되지 않습니다.
+    <a class="text-link" href="/analysis?tab=common">발행사 분석</a>에서 실행한 결과가 여기에 쌓입니다.</p>
+  </div>
+
+  <div class="panel">
+    <div id="history-list"><div class="loading-box">불러오는 중...</div></div>
+  </div>
+
+  <div id="result-panel"></div>
+  <input type="hidden" id="field-common-ticker" value="" />
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<!-- analysis-common.js가 $·escapeHtml·verdictBadge·renderCommonResult·
+     buildCommonMemoPayload의 유일한 정의 위치다. 이게 빠져 있어서
+     /account는 저장된 분석을 받아오고도 렌더링이 전부 실패했고,
+     catch 블록조차 $를 써서 오류 박스도 안 뜨고 빈 화면이 됐다. -->
+<script src="/assets/js/analysis-common.js?v={{ commit or 'dev' }}"></script>
+<script src="/assets/js/analysis.js?v={{ commit or 'dev' }}"></script>
+<script src="/assets/js/account.js?v={{ commit or 'dev' }}"></script>
+{% endblock %}

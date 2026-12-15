@@ -1,0 +1,56 @@
+case_id: rrx_falsify_t1_reconfirmed_by_fy2025_10k
+issuer: RRX
+market: US
+as_of: "2026-03-01"  # T2(FY2025) 10-K 접수(2026-02-20) 직후
+tau: 0.0
+task: falsify_conclusion  # 72건 그리드의 "RRX T1 × falsify_conclusion" 칸 —
+  # find_latest_subsequent_filing + investigate + decide_continue_investigation(모두 기존 공통 함수) 직접 재사용
+variant_of: rrx_fy2024_initial_solve_confirmed
+label_status: confirmed
+verified_via: real_call  # 실제 EDGAR 조회 + 실제 Claude 호출로 검증(2026-12-06)
+expected_verdict: sufficiency_confirmed
+expected_g_min: -.inf
+expected_g_max: -897.6  # 1124.1 - 521.7 - 1500.0 (rrx_base_revolver_confirmed의 falsify 이전 수치와 완전히 일치)
+inputs:
+  d_value: 1124.1  # T2 자신의 10-K 수치 — T1의 5.0에서 갱신됨
+  cash_value: 521.7
+  resolved:
+    revolving_facility_availability: 1500.0
+  unresolved:
+    - term_facility_availability
+currency: USD
+unit: 백만 달러
+evidence:
+  - accession: "0000082811-26-000054"
+    form: 10-K
+    filed_at: "2026-02-20"
+    period_end: "2025-12-31"
+    claim: >
+      T1(FY2024, 2025-02-21 접수)을 기준으로 find_latest_subsequent_filing을
+      호출하면(as_of=2026-03-01) T2 자신의 10-K(2026-02-20 접수)가 "그
+      이후 가장 최근 10-K"로 발견된다. D=1,124,100,000, 현금=521,700,000
+      (XBRL). 리볼빙 조사 원문: "As of December 31, 2025, the Company had
+      no borrowings under the 2025 Revolving Facility, and had $1,500.0
+      million of available borrowing capacity."
+notes: >
+  **이 사례가 보여주는 것(Q3 — 근거가 바뀌면 적절히 재조사하는가)**: T1
+  (FY2024)은 현금(393.5)이 D(5.0)를 압도해 **리볼빙을 조사할 필요 자체가
+  없었다**(`rrx_fy2024_initial_solve_confirmed`, initial_solve에서 이미
+  확정). 그런데 1년 뒤 공시(T2, FY2025)가 보여주는 D는 1,124.1로 훨씬
+  커져 현금만으론 더 이상 부족하다(D>현금) — 이번엔 리볼빙 조사가
+  **실제로 필요**해진다. Brink는 이 변화를 그대로 반영해 조사를
+  수행했고, 조사 결과($1,500.0M)는 T2 자신을 처음부터 새로 실행한 결과
+  (`rrx_base_revolver_confirmed`의 falsify 이전 수치, G_max=-897.6)와
+  완전히 일치한다 — falsify_conclusion으로 연쇄 재확인한 경로와 처음부터
+  새로 실행한 경로가 같은 결론에 도달함을 보여준다(교차검증).
+
+  **국도화학의 같은 패턴과 짝을 이룸**: `kukdo_falsify_t1_reconfirmed_
+  by_fy2023_annual_report`와 완전히 같은 아이디어(T1의 결론을 T2 자신의
+  연차공시로 재확인)를 RRX에 적용한 것. 다만 RRX의 graph.py는 falsify_
+  conclusion 노드 자체가 LangGraph 체크포인트에 엮여 있어 전체 플로우를
+  그대로 재호출할 수 없었다 — 그 노드가 내부에서 쓰는 공통 함수
+  (`find_latest_subsequent_filing`, `investigate`, 신설한
+  `decide_continue_investigation`)를 직접 호출해 같은 결과를 재현했다
+  (`tests/test_falsify_conclusion.py`의
+  `test_rrx_t1_anchored_falsify_reconfirmed_by_fy2025_10k_real_edgar`
+  참고). 실제 호출: claude-haiku-4-5, cost_usd=0.002285, elapsed≈3.2s.

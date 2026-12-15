@@ -1,0 +1,17 @@
+# docker-compose.dev.yml이 `context: ..`(저장소 루트)로 빌드하므로, 이 파일이
+# 없으면 작업 트리 전체가 빌드 컨텍스트로 전송된다 — .venv(1.5GB)·data(수백MB)·
+# .git까지 포함돼 빌드가 느려지고 컨텍스트 크기가 로컬 상태에 좌우된다.
+.venv/
+venv/
+__pycache__/
+*.pyc
+.git/
+.github/
+data/
+.env
+.pytest_cache/
+.ruff_cache/
+node_modules/
+*.duckdb
+*.duckdb.wal
+eval/results/roll_forward/

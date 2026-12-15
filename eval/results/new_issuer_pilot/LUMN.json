@@ -1,0 +1,339 @@
+{
+  "state": {
+    "ticker": "LUMN",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "0e20cf0f-2ccc-4f68-a47c-f86766e03e08",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0000018926",
+    "filing_accession": "0000018926-26-000014",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-20",
+    "filing_primary_document": "lumn-20251231.htm",
+    "issuer_id": "0000018926",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0000018926-26-000014",
+      "form_label": "10-K",
+      "filed_at": "2026-02-20",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "lumn-20251231.htm",
+        "cik": "0000018926"
+      }
+    },
+    "d_value": 88.0,
+    "cash_value": 1003.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": null,
+    "credit_facility_candidates": [
+      {
+        "name": "225_million_revolving_letter_of_credit_facility_0",
+        "label": "225 Million Revolving Letter of Credit Facility",
+        "resource_type": "letter_of_credit",
+        "description": "225 Million Revolving Letter of Credit Facility(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "225 Million Revolving Letter of Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K '225 Million Revolving Letter of Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Revolving",
+          "Letter of Credit",
+          "225"
+        ]
+      },
+      {
+        "name": "lumen_revolving_credit_facilities_1",
+        "label": "Lumen Revolving Credit Facilities",
+        "resource_type": "revolving",
+        "description": "Lumen Revolving Credit Facilities(revolving) 가용(미인출) 금액 미확인",
+        "query": "Lumen Revolving Credit Facilities available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Lumen Revolving Credit Facilities' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Lumen Revolving",
+          "Credit Facilities"
+        ]
+      },
+      {
+        "name": "superpriority_revolving_term_loan_a_credit_agreement_2",
+        "label": "Superpriority Revolving/Term Loan A Credit Agreement",
+        "resource_type": "revolving",
+        "description": "Superpriority Revolving/Term Loan A Credit Agreement(revolving) 가용(미인출) 금액 미확인",
+        "query": "Superpriority Revolving/Term Loan A Credit Agreement available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Superpriority Revolving/Term Loan A Credit Agreement' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Superpriority Revolving",
+          "Term Loan A"
+        ]
+      },
+      {
+        "name": "series_a_revolving_credit_facility_3",
+        "label": "Series A Revolving Credit Facility",
+        "resource_type": "revolving",
+        "description": "Series A Revolving Credit Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "Series A Revolving Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Series A Revolving Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Series A Revolving",
+          "150 million"
+        ]
+      },
+      {
+        "name": "series_b_revolving_credit_facility_4",
+        "label": "Series B Revolving Credit Facility",
+        "resource_type": "revolving",
+        "description": "Series B Revolving Credit Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "Series B Revolving Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Series B Revolving Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Series B Revolving",
+          "150 million"
+        ]
+      },
+      {
+        "name": "superpriority_term_loan_b_credit_agreement_5",
+        "label": "Superpriority Term Loan B Credit Agreement",
+        "resource_type": "term_loan",
+        "description": "Superpriority Term Loan B Credit Agreement(term_loan) 가용(미인출) 금액 미확인",
+        "query": "Superpriority Term Loan B Credit Agreement available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Superpriority Term Loan B Credit Agreement' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Superpriority Term Loan B",
+          "Credit Agreement"
+        ]
+      },
+      {
+        "name": "lumen_tla_6",
+        "label": "Lumen TLA",
+        "resource_type": "term_loan",
+        "description": "Lumen TLA(term_loan) 가용(미인출) 금액 미확인",
+        "query": "Lumen TLA available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Lumen TLA' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Lumen",
+          "TLA"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "확인 안 됨",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 기말 총부채(= LongTermDebtNoncurrent + LongTermDebtCurrent) 태그 둘 다 없음",
+        "[XBRL] 기말 기준일을 확정할 수 없어 기초 잔액 조회 불가",
+        "[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 발행: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 상환: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)",
+        "[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "발행",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기타 조정",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.008248
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "c73074a7-b4a2-4a7e-be12-e97a0b6beffe",
+        "description": "12개월 내 상환 원금 (대차대조표 유동성 분류 태그 — 만기 스케줄 태그 없음)",
+        "accession": "0000018926-26-000014",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "3afd9fd3-bc6f-4cfc-8a8c-ac206044eb4a",
+        "description": "현금성 자산",
+        "accession": "0000018926-26-000014",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "4062c742-18fa-4508-aeb8-f7790a66de53",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000018926-26-000014",
+        "source": "full_text"
+      },
+      {
+        "span_id": "3aad98e8-d779-49e2-9886-5d122853cded",
+        "description": "반증 탐색: 10-Q 2026-11-04 신용시설 가용액 재확인",
+        "accession": "0000018926-26-000073",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=88.0, 현금=1,003.0 — 신용시설 가용액 아직 미확인 (D는 알려진 태그로 못 찾아 'LongTermDebtAndCapitalLeaseObligationsCurrent' 태그를 추론으로 사용) (아키타입: 현금풍부형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 7건 발견: '225 Million Revolving Letter of Credit Facility', 'Lumen Revolving Credit Facilities', 'Superpriority Revolving/Term Loan A Credit Agreement', 'Series A Revolving Credit Facility', 'Series B Revolving Credit Facility', 'Superpriority Term Loan B Credit Agreement', 'Lumen TLA'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "4062c742-18fa-4508-aeb8-f7790a66de53"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 확인 안 됨",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 7건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -915.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "recompute",
+        "description": "0/7개 자원 반영 후 재계산 — 남은 미확인(225 Million Revolving Letter of Credit Facility, Lumen Revolving Credit Facilities, Superpriority Revolving/Term Loan A Credit Agreement, Series A Revolving Credit Facility, Series B Revolving Credit Facility, Superpriority Term Loan B Credit Agreement, Lumen TLA)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -915.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "falsify_conclusion",
+        "description": "[비교 불가] '10-Q 2026-11-04' 확인 — 단위 선언을 찾지 못했고 추출값(677.0)이 기존 확정값과 스케일이 맞지 않아 비교 불가 — 금액 크기로 단위를 추정하지 않음 (기존 잠정 판정 유지, 미검증 표시)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "3aad98e8-d779-49e2-9886-5d122853cded"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: incomplete_evidence_error)",
+        "g_min": null,
+        "g_max": -915.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 14,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.006573000000000001,
+    "pre_g_min": null,
+    "pre_g_max": -915.0,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "225_million_revolving_letter_of_credit_facility_0",
+      "lumen_revolving_credit_facilities_1",
+      "superpriority_revolving_term_loan_a_credit_agreement_2",
+      "series_a_revolving_credit_facility_3",
+      "series_b_revolving_credit_facility_4",
+      "superpriority_term_loan_b_credit_agreement_5",
+      "lumen_tla_6"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -915.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 3568,
+    "output_tokens": 601,
+    "falsification_status": "incomplete_evidence_error",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T15:57:04.668688+00:00",
+    "commit": "c4049ec",
+    "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+  },
+  "company": "Lumen Technologies, Inc."
+}

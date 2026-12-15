@@ -1,0 +1,272 @@
+{
+  "state": {
+    "ticker": "PEP",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "23207710-0073-4678-b1bd-707544702618",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0000077476",
+    "filing_accession": "0000077476-26-000007",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-03",
+    "filing_primary_document": "pep-20251227.htm",
+    "issuer_id": "0000077476",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0000077476-26-000007",
+      "form_label": "10-K",
+      "filed_at": "2026-02-03",
+      "report_date": "2025-12-27",
+      "raw": {
+        "primary_document": "pep-20251227.htm",
+        "cik": "0000077476"
+      }
+    },
+    "d_value": 6861.0,
+    "cash_value": 9159.0,
+    "cash_period_end": "2025-12-27",
+    "_balance_sheet_value": null,
+    "_maturity_value": null,
+    "credit_facility_candidates": [
+      {
+        "name": "2025_five_year_credit_agreement_0",
+        "label": "2025 Five-Year Credit Agreement",
+        "resource_type": "revolving",
+        "description": "2025 Five-Year Credit Agreement(revolving) 가용(미인출) 금액 미확인",
+        "query": "2025 Five-Year Credit Agreement available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K '2025 Five-Year Credit Agreement' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Five-Year",
+          "Credit Agreement",
+          "revolving"
+        ]
+      },
+      {
+        "name": "2025_364_day_credit_agreement_1",
+        "label": "2025 364-Day Credit Agreement",
+        "resource_type": "revolving",
+        "description": "2025 364-Day Credit Agreement(revolving) 가용(미인출) 금액 미확인",
+        "query": "2025 364-Day Credit Agreement available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K '2025 364-Day Credit Agreement' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "364-Day",
+          "Credit Agreement",
+          "revolving"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "match",
+      "epsilon": 990000000.0,
+      "pct_of_beginning": 0.026595744680851064,
+      "debt_scope": "비유동 장기부채만(유동성 대체분 미보고 — 장기부채 합계 중 일부만 비교)",
+      "source": "xbrl",
+      "reasons": [
+        "참고: ['LongTermDebtNoncurrent']만으로 비교(두 해 모두 동일) — ['LongTermDebtCurrent'] 미보고, 총부채 중 일부만 포함할 수 있음"
+      ],
+      "basis": [
+        {
+          "label": "LongTermDebtNoncurrent",
+          "value": 42321000000.0,
+          "period_end": "2025-12-27"
+        },
+        {
+          "label": "LongTermDebtCurrent",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "LongTermDebtNoncurrent(기초)",
+          "value": 37224000000.0,
+          "period_end": "2024-12-28"
+        },
+        {
+          "label": "LongTermDebtCurrent(기초)",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "ProceedsFromIssuanceOfLongTermDebt",
+          "value": 8189000000.0,
+          "period_end": "2025-12-27"
+        },
+        {
+          "label": "RepaymentsOfLongTermDebt",
+          "value": 4082000000.0,
+          "period_end": "2025-12-27"
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "d21ff30e-e1b6-4559-b51a-c6938e1e3591",
+        "description": "12개월 내 상환 원금 (대차대조표 유동성 분류 태그 — 만기 스케줄 태그 없음)",
+        "accession": "0000077476-26-000007",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "2b9bf7e8-32ed-4250-a954-4710a352582a",
+        "description": "현금성 자산",
+        "accession": "0000077476-26-000007",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "a7747fcb-3248-4538-99c2-bbaa83292051",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000077476-26-000007",
+        "source": "full_text"
+      },
+      {
+        "span_id": "0f90f1c4-4631-49a8-b384-797b8383ee03",
+        "description": "반증 탐색: 10-Q 2026-10-08 신용시설 가용액 재확인",
+        "accession": "0000077476-26-000048",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=6,861.0, 현금=9,159.0 — 신용시설 가용액 아직 미확인 (아키타입: 현금풍부형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 2건 발견: '2025 Five-Year Credit Agreement', '2025 364-Day Credit Agreement'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "a7747fcb-3248-4538-99c2-bbaa83292051"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[일치] 비교 범위: 비유동 장기부채만(유동성 대체분 미보고 — 장기부채 합계 중 일부만 비교) (잔차 ε=990,000,000.0, 기초 대비 2.7%)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 2건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -2298.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "recompute",
+        "description": "0/2개 자원 반영 후 재계산 — 남은 미확인(2025 Five-Year Credit Agreement, 2025 364-Day Credit Agreement)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -2298.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "falsify_conclusion",
+        "description": "'10-Q 2026-10-08' 확인 — 가용액 미확인 (원래 미확인), 감소 근거 없음 — 판정 유지",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "0f90f1c4-4631-49a8-b384-797b8383ee03"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": null,
+        "g_max": -2298.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 11,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.0054009999999999996,
+    "pre_g_min": null,
+    "pre_g_max": -2298.0,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "2025_five_year_credit_agreement_0",
+      "2025_364_day_credit_agreement_1"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -2298.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 3656,
+    "output_tokens": 349,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T15:50:08.291506+00:00",
+    "commit": "c4049ec",
+    "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+  },
+  "company": "PEPSICO INC"
+}

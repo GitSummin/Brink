@@ -1,0 +1,408 @@
+{
+  "state": {
+    "ticker": "FE",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "6aa5b8cd-a6b1-4b37-a565-b2aea4998c94",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0001031296",
+    "filing_accession": "0001031296-26-000046",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-18",
+    "filing_primary_document": "fe-20251231.htm",
+    "issuer_id": "0001031296",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0001031296-26-000046",
+      "form_label": "10-K",
+      "filed_at": "2026-02-18",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "fe-20251231.htm",
+        "cik": "0001031296"
+      }
+    },
+    "d_value": 720.0,
+    "cash_value": 57.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": 723000000.0,
+    "_maturity_value": 720000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "fe_amended_credit_facility_0",
+        "label": "FE Amended Credit Facility",
+        "resource_type": "revolving",
+        "description": "FE Amended Credit Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "FE Amended Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'FE Amended Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "FE",
+          "Amended",
+          "Credit"
+        ]
+      },
+      {
+        "name": "electric_companies_amended_credit_facility_1",
+        "label": "Electric Companies Amended Credit Facility",
+        "resource_type": "revolving",
+        "description": "Electric Companies Amended Credit Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "Electric Companies Amended Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Electric Companies Amended Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Electric",
+          "Companies",
+          "Amended"
+        ]
+      },
+      {
+        "name": "transmission_companies_amended_credit_facility_2",
+        "label": "Transmission Companies Amended Credit Facility",
+        "resource_type": "revolving",
+        "description": "Transmission Companies Amended Credit Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "Transmission Companies Amended Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Transmission Companies Amended Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Transmission",
+          "Companies",
+          "Amended"
+        ]
+      },
+      {
+        "name": "fet_amended_credit_facility_3",
+        "label": "FET Amended Credit Facility",
+        "resource_type": "revolving",
+        "description": "FET Amended Credit Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "FET Amended Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'FET Amended Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "FET",
+          "Amended",
+          "Credit"
+        ]
+      },
+      {
+        "name": "katco_amended_credit_facility_4",
+        "label": "KATCo Amended Credit Facility",
+        "resource_type": "revolving",
+        "description": "KATCo Amended Credit Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "KATCo Amended Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'KATCo Amended Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "KATCo",
+          "Amended",
+          "Credit"
+        ]
+      },
+      {
+        "name": "jcp_l_amended_credit_facility_5",
+        "label": "JCP&L Amended Credit Facility",
+        "resource_type": "revolving",
+        "description": "JCP&L Amended Credit Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "JCP&L Amended Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'JCP&L Amended Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "JCP&L",
+          "Amended",
+          "Credit"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "mismatch",
+      "epsilon": -3050000000.0,
+      "pct_of_beginning": 3.121801432958035,
+      "debt_scope": "유동성 대체분만(비유동 장기부채 미보고 — 장기부채 합계 중 일부만 비교)",
+      "source": "xbrl",
+      "reasons": [
+        "참고: ['LongTermDebtCurrent']만으로 비교(두 해 모두 동일) — ['LongTermDebtNoncurrent'] 미보고, 총부채 중 일부만 포함할 수 있음"
+      ],
+      "basis": [
+        {
+          "label": "LongTermDebtNoncurrent",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "LongTermDebtCurrent",
+          "value": 723000000.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "LongTermDebtNoncurrent(기초)",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "LongTermDebtCurrent(기초)",
+          "value": 977000000.0,
+          "period_end": "2024-12-31"
+        },
+        {
+          "label": "ProceedsFromIssuanceOfLongTermDebt",
+          "value": 5925000000.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "RepaymentsOfLongTermDebt",
+          "value": 3129000000.0,
+          "period_end": "2025-12-31"
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "6a8bd8aa-abdd-4eb4-9a46-e9375ad683f0",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0001031296-26-000046",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "d16960dc-8df2-4173-9a52-87e39ab0f9a9",
+        "description": "현금성 자산",
+        "accession": "0001031296-26-000046",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "b7d2336d-e817-4cf0-b26c-d1c4d3f156bf",
+        "description": "대차대조표 유동성 분류 태그 (비교용)",
+        "accession": "0001031296-26-000046",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "bfedf240-9673-4f37-96cb-f397c022eaef",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001031296-26-000046",
+        "source": "full_text"
+      },
+      {
+        "span_id": "227d236f-34b1-4a26-a79a-53290f88be1a",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001031296-26-000046",
+        "source": "full_text"
+      },
+      {
+        "span_id": "56213d82-c31d-4366-831d-370d633dc482",
+        "description": "FE Amended Credit Facility 가용액 (원문)",
+        "accession": "0001031296-26-000046",
+        "source": "full_text"
+      },
+      {
+        "span_id": "b3746447-6910-4332-b47c-21fc4e0c551e",
+        "description": "FE Amended Credit Facility 가용액 (원문)",
+        "accession": "0001031296-26-000046",
+        "source": "full_text"
+      },
+      {
+        "span_id": "ae7a6bf1-92c2-404f-8389-3f0d3a6ca719",
+        "description": "FE Amended Credit Facility 가용액 (원문)",
+        "accession": "0001031296-26-000046",
+        "source": "full_text"
+      },
+      {
+        "span_id": "5fbb1580-dbe2-4243-b048-dd8199352583",
+        "description": "반증 탐색: 10-Q 2026-10-28 신용시설 가용액 재확인",
+        "accession": "0001031296-26-000144",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=720.0, 현금=57.0 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 6건 발견: 'FE Amended Credit Facility', 'Electric Companies Amended Credit Facility', 'Transmission Companies Amended Credit Facility', 'FET Amended Credit Facility', 'KATCo Amended Credit Facility', 'JCP&L Amended Credit Facility'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "bfedf240-9673-4f37-96cb-f397c022eaef",
+          "227d236f-34b1-4a26-a79a-53290f88be1a"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[불일치] 비교 범위: 유동성 대체분만(비유동 장기부채 미보고 — 장기부채 합계 중 일부만 비교) (잔차 ε=-3,050,000,000.0, 기초 대비 312.2%)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 6건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 663.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] 'FE Amended Credit Facility' 선택 — 모든 후보가 동일한 'revolving' 유형으로 과거 이력(142건 중 120건 뒤집음, 85%, 평균비용 $0.0097, π=86.8)이 동일하게 제시되어 반전 가능성과 조사 비용 측면에서 차이가 없습니다. 이런 동률 상황에서는 발행사 그룹의 최상위(모회사격) 시설을 먼저 확인하는 것이 합리적입니다. FE Amended Credit Facility는 다중시설혼재형 아키타입의 지주회사 격 자원으로, 이 가용 금액을 확인하면 하위 계열사(Electric Companies, Transmission Companies, FET, KATCo, JCP&L)의 유사 조건이나 공통 한도 구조를 파악하는 데 참고가 되어 후속 조사의 효율을 높일 수 있습니다. 또한 현재 부족액 범위가 [-inf, 663.0]으로 D-현금=663.0 수준인데, revolving 가용 금액이 조금만 확인되어도 임계값 τ=0.0 대비 판정이 뒤집힐 가능성이 85%로 매우 높아 가장 먼저 확인할 가치가 큽니다. 비용이 가장 낮고(동일 비용) 호출 횟수도 적은(2.8회) 이 유형의 대표 자원을 우선 조사하는 것이 타당합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[근거검증 통과] 'FE Amended Credit Facility' 원문 근거로 가용액 997.0 확인 (신뢰도 0.95)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "56213d82-c31d-4366-831d-370d633dc482",
+          "b3746447-6910-4332-b47c-21fc4e0c551e",
+          "ae7a6bf1-92c2-404f-8389-3f0d3a6ca719"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "recompute",
+        "description": "1/6개 자원 반영 후 재계산 — 남은 미확인(Electric Companies Amended Credit Facility, Transmission Companies Amended Credit Facility, FET Amended Credit Facility, KATCo Amended Credit Facility, JCP&L Amended Credit Facility)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -334.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "falsify_conclusion",
+        "description": "[참고] '10-Q 2026-10-28'에 신규 차입·코베넌트 관련 서술이 있음 — 금액은 자동 산출하지 않으며 판정에도 반영하지 않음(검토 힌트)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "073e4f07-947c-4bde-8b0d-83101267d054"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": null,
+        "g_max": -59.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 14,
+    "llm_calls_used": 5,
+    "cost_usd_used": 0.057499999999999996,
+    "pre_g_min": null,
+    "pre_g_max": 663.0,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [
+      "electric_companies_amended_credit_facility_1",
+      "transmission_companies_amended_credit_facility_2",
+      "fet_amended_credit_facility_3",
+      "katco_amended_credit_facility_4",
+      "jcp_l_amended_credit_facility_5"
+    ],
+    "investigated_names": [
+      "fe_amended_credit_facility_0"
+    ],
+    "resolved_resources": {
+      "fe_amended_credit_facility_0": 722.0
+    },
+    "resolved_spans": {
+      "fe_amended_credit_facility_0": "56213d82-c31d-4366-831d-370d633dc482"
+    },
+    "resolved_resource_sources": {
+      "fe_amended_credit_facility_0": {
+        "accession": "0001031296-26-000144",
+        "as_of": "2026-10-28",
+        "period_end": "2026-09-30",
+        "primary_document": "fe-20260930.htm"
+      }
+    },
+    "rank_round": 1,
+    "current_unknown_name": "fe_amended_credit_facility_0",
+    "current_unknown_reason": "모든 후보가 동일한 'revolving' 유형으로 과거 이력(142건 중 120건 뒤집음, 85%, 평균비용 $0.0097, π=86.8)이 동일하게 제시되어 반전 가능성과 조사 비용 측면에서 차이가 없습니다. 이런 동률 상황에서는 발행사 그룹의 최상위(모회사격) 시설을 먼저 확인하는 것이 합리적입니다. FE Amended Credit Facility는 다중시설혼재형 아키타입의 지주회사 격 자원으로, 이 가용 금액을 확인하면 하위 계열사(Electric Companies, Transmission Companies, FET, KATCo, JCP&L)의 유사 조건이나 공통 한도 구조를 파악하는 데 참고가 되어 후속 조사의 효율을 높일 수 있습니다. 또한 현재 부족액 범위가 [-inf, 663.0]으로 D-현금=663.0 수준인데, revolving 가용 금액이 조금만 확인되어도 임계값 τ=0.0 대비 판정이 뒤집힐 가능성이 85%로 매우 높아 가장 먼저 확인할 가치가 큽니다. 비용이 가장 낮고(동일 비용) 호출 횟수도 적은(2.8회) 이 유형의 대표 자원을 우선 조사하는 것이 타당합니다.",
+    "round_start_tool_calls_used": 7,
+    "round_start_llm_calls_used": 1,
+    "round_start_cost_usd_used": 0.00395,
+    "ready_for_recompute": true,
+    "final_g_min": null,
+    "final_g_max": -59.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 12722,
+    "output_tokens": 1296,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T16:12:52.810220+00:00",
+    "commit": "2db7c7b",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0575)"
+  },
+  "company": "FIRSTENERGY CORP"
+}

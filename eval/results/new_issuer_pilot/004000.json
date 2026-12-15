@@ -1,0 +1,315 @@
+{
+  "state": {
+    "ticker": "004000",
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "case_id": "ef4323e0-f166-46ac-ace8-bb644ad225f0",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 20,
+    "max_llm_calls": 14,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "00157681",
+    "filing_accession": "20260814002211",
+    "filing_form": "[기재정정]사업보고서 (2025.12)",
+    "filing_filed_at": "2026-08-14",
+    "issuer_id": "00157681",
+    "market": "kr-dart",
+    "filing_ref": {
+      "id": "20260814002211",
+      "form_label": "[기재정정]사업보고서 (2025.12)",
+      "filed_at": "2026-08-14",
+      "report_date": null,
+      "raw": {
+        "corp_code": "00157681",
+        "corp_name": "롯데정밀화학",
+        "stock_code": "004000"
+      }
+    },
+    "d_value": 842.86,
+    "cash_value": 172038.879703,
+    "d_tag": "단기차입금",
+    "d_value_anchor": 842.86,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": null,
+    "credit_facility_candidates": [
+      {
+        "name": "term_loan_0",
+        "label": "대출약정 (Term Loan)",
+        "resource_type": "term_loan",
+        "description": "대출약정 (Term Loan)(term_loan) 가용(미인출) 금액 미확인",
+        "query": "대출약정 (Term Loan) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '대출약정 (Term Loan)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "대출약정",
+          "Term"
+        ]
+      },
+      {
+        "name": "overdraft_1",
+        "label": "당좌차월 (Overdraft)",
+        "resource_type": "revolving",
+        "description": "당좌차월 (Overdraft)(revolving) 가용(미인출) 금액 미확인",
+        "query": "당좌차월 (Overdraft) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '당좌차월 (Overdraft)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "당좌차월",
+          "Overdraft"
+        ]
+      },
+      {
+        "name": "general_loan_2",
+        "label": "일반자금대출 (General Loan)",
+        "resource_type": "term_loan",
+        "description": "일반자금대출 (General Loan)(term_loan) 가용(미인출) 금액 미확인",
+        "query": "일반자금대출 (General Loan) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '일반자금대출 (General Loan)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "일반자금대출",
+          "General"
+        ]
+      },
+      {
+        "name": "trade_finance_loan_3",
+        "label": "무역금융대출 (Trade Finance Loan)",
+        "resource_type": "term_loan",
+        "description": "무역금융대출 (Trade Finance Loan)(term_loan) 가용(미인출) 금액 미확인",
+        "query": "무역금융대출 (Trade Finance Loan) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '무역금융대출 (Trade Finance Loan)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "무역금융대출",
+          "Trade"
+        ]
+      },
+      {
+        "name": "1_corporate_purchase_fund_loan_1_4",
+        "label": "기업구매자금대출1 (Corporate Purchase Fund Loan 1)",
+        "resource_type": "term_loan",
+        "description": "기업구매자금대출1 (Corporate Purchase Fund Loan 1)(term_loan) 가용(미인출) 금액 미확인",
+        "query": "기업구매자금대출1 (Corporate Purchase Fund Loan 1) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '기업구매자금대출1 (Corporate Purchase Fund Loan 1)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "기업구매자금대출1",
+          "Purchase"
+        ]
+      },
+      {
+        "name": "2_corporate_purchase_fund_loan_2_5",
+        "label": "기업구매자금대출2 (Corporate Purchase Fund Loan 2)",
+        "resource_type": "term_loan",
+        "description": "기업구매자금대출2 (Corporate Purchase Fund Loan 2)(term_loan) 가용(미인출) 금액 미확인",
+        "query": "기업구매자금대출2 (Corporate Purchase Fund Loan 2) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '기업구매자금대출2 (Corporate Purchase Fund Loan 2)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "기업구매자금대출2",
+          "Purchase"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "장기차입금 합계(유동성 대체분 포함, 사채 제외)",
+      "source": "account_fact",
+      "reasons": [
+        "기말 장기차입금·유동성장기부채 계정 둘 다 없음"
+      ],
+      "basis": [
+        {
+          "label": "장기차입금",
+          "value": null,
+          "period_end": null,
+          "tag": "장기차입금",
+          "accession": null
+        },
+        {
+          "label": "유동성장기부채",
+          "value": null,
+          "period_end": null,
+          "tag": "유동성장기부채",
+          "accession": null
+        }
+      ],
+      "materiality_applied": false,
+      "flag": null,
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "fcb6565e-c9f7-4711-81a6-bdbd42d3767c",
+        "description": "12개월 내 상환 원금 (대차대조표 유동성 분류 태그 — 만기 스케줄 태그 없음)",
+        "accession": "20260814002211",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "799959a8-7a9e-42ef-9018-34fd4a7a04fb",
+        "description": "현금성 자산",
+        "accession": "20260814002211",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "8a30d8af-b09c-4fef-9c75-73b91fae57b1",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "20260814002211",
+        "source": "full_text"
+      },
+      {
+        "span_id": "6f05a366-e473-4764-8445-898a40f040cb",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "20260814002211",
+        "source": "full_text"
+      },
+      {
+        "span_id": "fdecede7-19cb-48e1-b135-d7149be5db7a",
+        "description": "반증 탐색: 분기보고서 (2026.09) 2026-11-16 신용시설 가용액 재확인",
+        "accession": "20261116001072",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=842.9, 현금=172,038.9 — 신용시설 가용액 아직 미확인 (아키타입: 현금풍부형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 6건 발견: '대출약정 (Term Loan)', '당좌차월 (Overdraft)', '일반자금대출 (General Loan)', '무역금융대출 (Trade Finance Loan)', '기업구매자금대출1 (Corporate Purchase Fund Loan 1)', '기업구매자금대출2 (Corporate Purchase Fund Loan 2)'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "8a30d8af-b09c-4fef-9c75-73b91fae57b1",
+          "6f05a366-e473-4764-8445-898a40f040cb"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 장기차입금 합계(유동성 대체분 포함, 사채 제외)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 6건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -171196.01970300003,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "recompute",
+        "description": "0/6개 자원 반영 후 재계산 — 남은 미확인(대출약정 (Term Loan), 당좌차월 (Overdraft), 일반자금대출 (General Loan), 무역금융대출 (Trade Finance Loan), 기업구매자금대출1 (Corporate Purchase Fund Loan 1), 기업구매자금대출2 (Corporate Purchase Fund Loan 2))을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -171196.01970300003,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "falsify_conclusion",
+        "description": "'분기보고서 (2026.09) 2026-11-16'의 동일 태그(단기차입금) 대조 — D 842.9 → 770.1로 증가하지 않음(상환의무 증가 근거 없음)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": null,
+        "g_max": -171196.01970300003,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 11,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.010509000000000001,
+    "pre_g_min": null,
+    "pre_g_max": -171196.01970300003,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "term_loan_0",
+      "overdraft_1",
+      "general_loan_2",
+      "trade_finance_loan_3",
+      "1_corporate_purchase_fund_loan_1_4",
+      "2_corporate_purchase_fund_loan_2_5"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -171196.01970300003,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 7629,
+    "output_tokens": 576,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "generated_at": "2026-12-11T01:44:00.188843+00:00",
+    "commit": "51d02df",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0105)"
+  },
+  "company": "롯데정밀화학"
+}

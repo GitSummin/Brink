@@ -1,0 +1,17 @@
+{
+  "_comment": "고정 테스트 응답 — 실제 국도화학(KOSPI 007690) FY2023 사업보고서(DART 접수번호 20240307000864, 접수일 2024-03-07) 우발상황 및 약정사항 주석 원문(단위: 천원) — '원화대출한도 / 신한은행 외 / 약정한도 153,200,000 / 사용액 62,500,000'. 실제 Claude(claude-haiku-4-5) 응답으로 검증: available_amount=committed-drawn=90,700,000(천원 단위 그대로, 백만원 정규화는 case_pipeline_kr.py의 _FACILITY_UNIT_DIVISOR=1000이 담당), confidence=0.95, 입력 1,383/출력 884 토큰, $0.005803 — 여러 통화(CNY 등) 혼재 행 중 원화(KRW) 행만 정확히 선택함.",
+  "parsed": {
+    "facility_name": "원화대출한도 (Korean Won Loan Facility)",
+    "committed_amount": 153200000.0,
+    "drawn_amount": 62500000.0,
+    "available_amount": 90700000.0,
+    "maturity_date": null,
+    "currency": "KRW",
+    "value_status": "disclosed",
+    "confidence": 0.95,
+    "ambiguity": {
+      "is_ambiguous": false,
+      "branches": []
+    }
+  }
+}

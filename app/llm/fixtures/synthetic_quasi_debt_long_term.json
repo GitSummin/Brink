@@ -1,0 +1,17 @@
+{
+  "_comment": "합성(가상) 테스트 응답 — 12개월 내 미도래 제외 경로 검증용. 실제 RRX 사례가 아님 — due_within_12_months=false면 sweep_debt_like가 D(12개월 상환 의무)에 더하지 않고 제외해야 한다.",
+  "parsed": {
+    "program_name": "Supplier Finance Program (synthetic long-term test)",
+    "outstanding_balance": 42.0,
+    "currency": "USD",
+    "balance_sheet_classification": "long_term_debt",
+    "due_within_12_months": false,
+    "overlaps_with_reported_debt": false,
+    "value_status": "disclosed",
+    "confidence": 0.8,
+    "ambiguity": {
+      "is_ambiguous": false,
+      "branches": []
+    }
+  }
+}

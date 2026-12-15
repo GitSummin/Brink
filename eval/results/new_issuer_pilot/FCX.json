@@ -1,0 +1,310 @@
+{
+  "state": {
+    "ticker": "FCX",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "04311832-4d73-4674-9ad1-b9ef547d54b1",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0000831259",
+    "filing_accession": "0000831259-26-000012",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-13",
+    "filing_primary_document": "fcx-20251231.htm",
+    "issuer_id": "0000831259",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0000831259-26-000012",
+      "form_label": "10-K",
+      "filed_at": "2026-02-13",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "fcx-20251231.htm",
+        "cik": "0000831259"
+      }
+    },
+    "d_value": 500.0,
+    "cash_value": 3824.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": 466000000.0,
+    "_maturity_value": 500000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "fcx_revolving_credit_facility_0",
+        "label": "FCX Revolving Credit Facility",
+        "resource_type": "revolving",
+        "description": "FCX Revolving Credit Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "FCX Revolving Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'FCX Revolving Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Revolving",
+          "Credit Facility",
+          "FCX"
+        ]
+      },
+      {
+        "name": "ptfi_senior_unsecured_revolving_credit_facility_1",
+        "label": "PTFI Senior Unsecured Revolving Credit Facility",
+        "resource_type": "revolving",
+        "description": "PTFI Senior Unsecured Revolving Credit Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "PTFI Senior Unsecured Revolving Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'PTFI Senior Unsecured Revolving Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "PTFI",
+          "Revolving",
+          "Senior Unsecured"
+        ]
+      },
+      {
+        "name": "cerro_verde_senior_unsecured_revolving_credit_facility_2",
+        "label": "Cerro Verde Senior Unsecured Revolving Credit Facility",
+        "resource_type": "revolving",
+        "description": "Cerro Verde Senior Unsecured Revolving Credit Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "Cerro Verde Senior Unsecured Revolving Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Cerro Verde Senior Unsecured Revolving Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Cerro Verde",
+          "Revolving",
+          "Senior Unsecured"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "확인 안 됨",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 발행 태그(ProceedsFromIssuanceOfLongTermDebt, ProceedsFromLongTermLinesOfCredit, ProceedsFromOtherLongTermDebt) 중 같은 기말일(2025-12-31)·~1년 구간의 사실 없음",
+        "[XBRL] 상환 태그(RepaymentsOfLongTermDebt, RepaymentsOfLongTermLinesOfCredit, RepaymentsOfOtherLongTermDebt) 중 같은 기말일(2025-12-31)·~1년 구간의 사실 없음",
+        "[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 발행: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 상환: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)",
+        "[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "발행",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기타 조정",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.006771
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [
+      "만기 스케줄 태그(1년 내 계약상 상환 원금)=500,000,000.0와 대차대조표 유동성 분류 태그=466,000,000.0가 6.8% 차이 — 두 수치는 서로 다른 측정 대상(계약 만기 vs GAAP 유동부채 분류)이므로 만기 스케줄 태그를 D(12개월 상환 의무)로 채택하고 이 불일치를 근거에 남긴다."
+    ],
+    "provenance": [
+      {
+        "span_id": "b9d95a49-3ddf-49c0-a204-d355648bbf41",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0000831259-26-000012",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "424ff84e-a66e-445d-beb7-09bcc798078d",
+        "description": "현금성 자산",
+        "accession": "0000831259-26-000012",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "8a48c149-777d-4678-9e3c-66598b9165dc",
+        "description": "대차대조표 유동성 분류 태그 (비교용)",
+        "accession": "0000831259-26-000012",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "dcbcf7a3-ec1f-4d65-80e8-e9e5303e2948",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000831259-26-000012",
+        "source": "full_text"
+      },
+      {
+        "span_id": "5b825f0e-4406-48e8-9e5e-42b898f44d9b",
+        "description": "반증 탐색: 10-Q 2026-11-06 신용시설 가용액 재확인",
+        "accession": "0000831259-26-000051",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=500.0, 현금=3,824.0 — 신용시설 가용액 아직 미확인 (아키타입: 현금풍부형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 3건 발견: 'FCX Revolving Credit Facility', 'PTFI Senior Unsecured Revolving Credit Facility', 'Cerro Verde Senior Unsecured Revolving Credit Facility'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "dcbcf7a3-ec1f-4d65-80e8-e9e5303e2948"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 확인 안 됨",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "check_constraints",
+        "description": "만기 스케줄 태그(1년 내 계약상 상환 원금)=500,000,000.0와 대차대조표 유동성 분류 태그=466,000,000.0가 6.8% 차이 — 두 수치는 서로 다른 측정 대상(계약 만기 vs GAAP 유동부채 분류)이므로 만기 스케줄 태그를 D(12개월 상환 의무)로 채택하고 이 불일치를 근거에 남긴다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "initial_solve",
+        "description": "미확인 자원 3건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -3324.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "recompute",
+        "description": "0/3개 자원 반영 후 재계산 — 남은 미확인(FCX Revolving Credit Facility, PTFI Senior Unsecured Revolving Credit Facility, Cerro Verde Senior Unsecured Revolving Credit Facility)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -3324.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "falsify_conclusion",
+        "description": "'10-Q 2026-11-06' 확인 — 가용액 미확인 (원래 미확인), 감소 근거 없음 — 판정 유지",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "5b825f0e-4406-48e8-9e5e-42b898f44d9b"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": null,
+        "g_max": -3324.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 10,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.005941999999999999,
+    "pre_g_min": null,
+    "pre_g_max": -3324.0,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "fcx_revolving_credit_facility_0",
+      "ptfi_senior_unsecured_revolving_credit_facility_1",
+      "cerro_verde_senior_unsecured_revolving_credit_facility_2"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -3324.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 3892,
+    "output_tokens": 410,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T15:55:59.282553+00:00",
+    "commit": "c4049ec",
+    "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+  },
+  "company": "FREEPORT-MCMORAN INC"
+}

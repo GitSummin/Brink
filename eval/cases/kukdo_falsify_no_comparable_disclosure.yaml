@@ -1,0 +1,56 @@
+case_id: kukdo_falsify_no_comparable_disclosure
+issuer: "국도화학 (KukDo Chemical, 007690)"
+market: KR
+as_of: "2026-12-05"  # falsify 탐색 시점("오늘")
+tau: 0.0
+task: falsify_conclusion  # OpenDART 쪽 공통 함수(find_latest_subsequent_disclosure, app/orchestration/falsify.py) 재사용 — 그리드의 국도화학×falsify_conclusion 칸
+variant_of: kukdo_base_credit_line_confirmed
+label_status: confirmed
+verified_via: real_call  # 실제 OpenDART 호출 + 실제 분기보고서 원문(2026-12-06 작성)
+expected_verdict: sufficiency_confirmed  # 현금만으로도 이미 D를 압도 — 신용한도 재확인 없이도 확정
+expected_g_min: -.inf  # 신용한도가 '진짜' 미확인(상한 없음) — 아래 notes 참고
+expected_g_max: -180948.7  # 83,063.866259 - 264,012.566113 (백만원)
+inputs:
+  d_value: 83063.866259
+  cash_value: 264012.566113
+  resolved: {}
+  unresolved:
+    - credit_line_availability
+currency: KRW
+unit: 백만원
+evidence:
+  - accession: "20261116001276"
+    form: "분기보고서"
+    filed_at: "2026-11-16"
+    period_end: "2026-09-30"
+    claim: >
+      유동성장기부채=83,063,866,259원, 현금및현금성자산=264,012,566,113원
+      (구조화 재무제표 API, 직접 조회). "여신한도에 대한 공시" 주석 원문에
+      원화대출한도 관련 내용은 없고, "약정의 유형: 단기수출보험계약 /
+      기능통화: USD / 한국무역보험공사와 USD 659,758,524을 한도로 하는
+      단기수출보험계약을 체결, USD 154,715,840을 실행"만 있음 — 추적
+      대상(원화대출한도)과 다른 종류·통화의 약정.
+notes: >
+  **공통 기능 재사용**: `app.orchestration.falsify.find_latest_subsequent_disclosure`
+  (RRX/Tupperware의 `find_latest_subsequent_filing`과 같은 계약의 OpenDART
+  쪽 병렬 구현 — 데이터소스가 달라 완전히 같은 함수는 못 쓰지만 같은 파일,
+  같은 네이밍)로 이 후속 분기보고서를 찾았다. `app/orchestration/
+  case_pipeline_kr.py`에 `run_case_kr_falsify()`를 신규 추가해 D·현금
+  재조회 + 신용한도 재조사(_parse_won_facility_amounts 정규식 → LLM 폴백,
+  run_case_kr과 동일한 기존 함수 재사용)를 그대로 적용했다.
+
+  **실제로 발견·수정한 버그**: 이 분기보고서의 "여신한도" 주석에는
+  원 사례가 추적하는 "원화대출한도"가 **아예 없다**(분기보고서는 사업
+  보고서보다 공시가 가볍다) — 정규식이 실패해 LLM 폴백으로 넘어갔는데,
+  실제 호출이 완전히 다른 약정(한국무역보험공사와의 USD 단기수출보험계약)
+  을 집어 와 "미사용한도"로 반환했다. 그 숫자(USD 659,758,524 /
+  154,715,840) 자체는 원문에 실재하므로 `value_is_evidenced_in_text`
+  가드는 이를 막지 못했다 — 가드는 "지어낸 값"만 막고 "통화·개념이 다른
+  진짜 값"은 막는 설계가 아니었다. `case_pipeline_kr.py`에 통화(KRW) 검증을
+  추가해 추적 대상과 통화가 다른 추출은 거부하도록 수정(run_case_kr의
+  LLM 폴백 경로도 동일하게 보강) — 이 케이스는 수정 후의 올바른 결과
+  (신용한도 미확인, g_min=-inf)를 반영한다.
+
+  **개념적 차이**: Tupperware의 falsify처럼 D·현금을 후속 공시에서 다시
+  조회하는 "후속 시점 전체 재산출" 패턴. RRX(같은 자원만 재확인)와는
+  범위가 다르다는 점은 Tupperware 케이스와 동일.

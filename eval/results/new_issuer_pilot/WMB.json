@@ -1,0 +1,327 @@
+{
+  "state": {
+    "ticker": "WMB",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "9f55322e-15be-4da9-a8f2-d5c443b8eccb",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0000107263",
+    "filing_accession": "0000107263-26-000006",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-24",
+    "filing_primary_document": "wmb-20251231.htm",
+    "issuer_id": "0000107263",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0000107263-26-000006",
+      "form_label": "10-K",
+      "filed_at": "2026-02-24",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "wmb-20251231.htm",
+        "cik": "0000107263"
+      }
+    },
+    "d_value": 1345.0,
+    "cash_value": 63.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": 1345000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "williams_credit_agreement_0",
+        "label": "Williams Credit Agreement",
+        "resource_type": "revolving",
+        "description": "Williams Credit Agreement(revolving) 가용(미인출) 금액 미확인",
+        "query": "Williams Credit Agreement available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Williams Credit Agreement' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Revolving",
+          "Williams",
+          "Credit"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "확인 안 됨",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 기말 총부채(= LongTermDebtNoncurrent + LongTermDebtCurrent) 태그 둘 다 없음",
+        "[XBRL] 기말 기준일을 확정할 수 없어 기초 잔액 조회 불가",
+        "[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 발행: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 상환: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)",
+        "[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "발행",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기타 조정",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.008614
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "7c096d12-f63a-41f7-83c4-9cd39c31af7a",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0000107263-26-000006",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "4d6740b9-936c-4855-9bcf-585899d3eddb",
+        "description": "현금성 자산",
+        "accession": "0000107263-26-000006",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "b857e237-399b-45cd-9c31-cfb7395a50a3",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000107263-26-000006",
+        "source": "full_text"
+      },
+      {
+        "span_id": "43b72b83-e5da-4b2e-997e-db3cc9bb4695",
+        "description": "Williams Credit Agreement 가용액 (원문)",
+        "accession": "0000107263-26-000006",
+        "source": "full_text"
+      },
+      {
+        "span_id": "2d5b5ac3-bfc9-4da7-a1d0-847b6d096627",
+        "description": "Williams Credit Agreement 가용액 (원문)",
+        "accession": "0000107263-26-000006",
+        "source": "full_text"
+      },
+      {
+        "span_id": "d43f6375-6aef-43dd-8507-70413b3bc251",
+        "description": "Williams Credit Agreement 가용액 (원문)",
+        "accession": "0000107263-26-000006",
+        "source": "full_text"
+      },
+      {
+        "span_id": "5cae296c-c7cf-4400-9d7e-b93b92f8d735",
+        "description": "반증 탐색: 10-Q 2026-11-02 신용시설 가용액 재확인",
+        "accession": "0000107263-26-000036",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=1,345.0, 현금=63.0 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 1건 발견: 'Williams Credit Agreement'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "b857e237-399b-45cd-9c31-cfb7395a50a3"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 확인 안 됨",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 1건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 1282.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] 'Williams Credit Agreement' 선택 — 현재 부족액 범위는 [-inf, 1282.0]로 상한이 임계값 0을 크게 초과하여 판정이 미결 상태입니다. 미확인 변수인 Williams Credit Agreement(revolving)의 가용(미인출) 금액은 확인되면 현금성 가용 유동성에 직접 가산되어 부족액 범위를 즉시 좁히거나 반전시킬 수 있는 핵심 변수입니다. 특히 이 유형('revolving') 자원은 과거 125건의 조사 중 114건(91%)에서 판정을 뒤집었고, 평균 조사 비용은 $0.0046로 매우 낮으며, 평균 호출 횟수도 2.9회에 불과해 효율性 지표 π(뒤집은 비율/비용)=196.7로 극히 높습니다. 반면 발행사 아키타입('단일시설형')의 과거 조사 이력은 0%의 반전율로, 추가 조사의 가치가 낮음을 시사합니다. 따라서 비용 대비 반전 가능성이 압도적으로 높은 williams_credit_agreement_0을 최우선으로 조사하는 것이 합리적입니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[근거검증 통과] 'Williams Credit Agreement' 원문 근거로 가용액 3,050.0 확인 (신뢰도 0.95)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "43b72b83-e5da-4b2e-997e-db3cc9bb4695",
+          "2d5b5ac3-bfc9-4da7-a1d0-847b6d096627",
+          "d43f6375-6aef-43dd-8507-70413b3bc251"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "recompute",
+        "description": "1/1개 자원 반영 후 재계산 — 더 이상 미확인 변수 없음",
+        "g_min": -1768.0,
+        "g_max": -1768.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "falsify_conclusion",
+        "description": "'10-Q 2026-11-02' 확인 — 가용액 3,750.0 (원래 3,050.0), 감소 근거 없음 — 판정 유지",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "5cae296c-c7cf-4400-9d7e-b93b92f8d735"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": -1768.0,
+        "g_max": -1768.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 13,
+    "llm_calls_used": 5,
+    "cost_usd_used": 0.04885,
+    "pre_g_min": null,
+    "pre_g_max": 1282.0,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [],
+    "investigated_names": [
+      "williams_credit_agreement_0"
+    ],
+    "resolved_resources": {
+      "williams_credit_agreement_0": 3050.0
+    },
+    "resolved_spans": {
+      "williams_credit_agreement_0": "43b72b83-e5da-4b2e-997e-db3cc9bb4695"
+    },
+    "resolved_resource_sources": {
+      "williams_credit_agreement_0": {
+        "accession": "0000107263-26-000006",
+        "as_of": "2026-02-24",
+        "period_end": "2025-12-31",
+        "primary_document": "wmb-20251231.htm"
+      }
+    },
+    "rank_round": 1,
+    "current_unknown_name": "williams_credit_agreement_0",
+    "current_unknown_reason": "현재 부족액 범위는 [-inf, 1282.0]로 상한이 임계값 0을 크게 초과하여 판정이 미결 상태입니다. 미확인 변수인 Williams Credit Agreement(revolving)의 가용(미인출) 금액은 확인되면 현금성 가용 유동성에 직접 가산되어 부족액 범위를 즉시 좁히거나 반전시킬 수 있는 핵심 변수입니다. 특히 이 유형('revolving') 자원은 과거 125건의 조사 중 114건(91%)에서 판정을 뒤집었고, 평균 조사 비용은 $0.0046로 매우 낮으며, 평균 호출 횟수도 2.9회에 불과해 효율性 지표 π(뒤집은 비율/비용)=196.7로 극히 높습니다. 반면 발행사 아키타입('단일시설형')의 과거 조사 이력은 0%의 반전율로, 추가 조사의 가치가 낮음을 시사합니다. 따라서 비용 대비 반전 가능성이 압도적으로 높은 williams_credit_agreement_0을 최우선으로 조사하는 것이 합리적입니다.",
+    "round_start_tool_calls_used": 8,
+    "round_start_llm_calls_used": 1,
+    "round_start_cost_usd_used": 0.00224,
+    "ready_for_recompute": true,
+    "final_g_min": -1768.0,
+    "final_g_max": -1768.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 10630,
+    "output_tokens": 975,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": false,
+    "final_g_min_label": null,
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T15:55:42.950328+00:00",
+    "commit": "c4049ec",
+    "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+  },
+  "company": "WILLIAMS COMPANIES, INC."
+}

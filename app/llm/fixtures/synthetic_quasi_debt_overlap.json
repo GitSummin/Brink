@@ -1,0 +1,17 @@
+{
+  "_comment": "합성(가상) 테스트 응답 — 중복 제외 경로 검증용. 발췌문 자체가 '이 금액은 이미 보고된 장기부채 만기 스케줄에 포함되어 있다'는 취지라고 가정한 경우. 실제 RRX 사례가 아님 — overlaps_with_reported_debt=true면 sweep_debt_like가 D에 더하지 않고 제외해야 한다.",
+  "parsed": {
+    "program_name": "Supplier Finance Program (synthetic overlap test)",
+    "outstanding_balance": 42.0,
+    "currency": "USD",
+    "balance_sheet_classification": "short_term_debt",
+    "due_within_12_months": true,
+    "overlaps_with_reported_debt": true,
+    "value_status": "disclosed",
+    "confidence": 0.8,
+    "ambiguity": {
+      "is_ambiguous": false,
+      "branches": []
+    }
+  }
+}

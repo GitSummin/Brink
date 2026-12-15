@@ -1,0 +1,8 @@
+{
+  "_comment": "합성(가상) 테스트 응답 — 고도화 3단계 verify_extraction의 '합의' 경로 검증용. 실제 Claude 호출 결과가 아님.",
+  "parsed": {
+    "agrees_with_candidate": true,
+    "corrected_value": null,
+    "reason": "발췌문에 명시된 가용 금액과 후보 수치가 정확히 일치함"
+  }
+}

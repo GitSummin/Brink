@@ -1,0 +1,322 @@
+{
+  "state": {
+    "ticker": "ROP",
+    "as_of": "2026-12-03",
+    "tau": 0.0,
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "cik": "0000882835",
+    "filing_accession": "0000882835-26-000009",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-24",
+    "filing_primary_document": "rop-20251231.htm",
+    "d_value": 705.8,
+    "cash_value": 297.4,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": 705200000.0,
+    "_maturity_value": 705800000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "unsecured_credit_facility_0",
+        "label": "Unsecured Credit Facility",
+        "description": "Unsecured Credit Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "Unsecured Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Unsecured Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Revolving",
+          "Credit Facility",
+          "SOFR"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "확인 안 됨",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 발행 태그(ProceedsFromIssuanceOfLongTermDebt, ProceedsFromLongTermLinesOfCredit, ProceedsFromOtherLongTermDebt) 중 같은 기말일(2025-12-31)·~1년 구간의 사실 없음",
+        "[XBRL] 상환 태그(RepaymentsOfLongTermDebt, RepaymentsOfLongTermLinesOfCredit, RepaymentsOfOtherLongTermDebt) 중 같은 기말일(2025-12-31)·~1년 구간의 사실 없음",
+        "[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 발행: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 상환: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)",
+        "[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "발행",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기타 조정",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.006088
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "d92f6672-250c-4e75-b633-e99962bdfa6c",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0000882835-26-000009",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "6f2d1d4e-6b3c-4822-bc96-d475742796ec",
+        "description": "현금성 자산",
+        "accession": "0000882835-26-000009",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "ee0dc4c6-29ca-4392-908d-beebc5e73e23",
+        "description": "대차대조표 유동성 분류 태그 (비교용)",
+        "accession": "0000882835-26-000009",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "d229513e-f9ea-4f66-b574-406a3fe5429f",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000882835-26-000009",
+        "source": "full_text"
+      },
+      {
+        "span_id": "eee2a4f7-1f79-40ce-8efa-64d9c865bb5e",
+        "description": "Unsecured Credit Facility 가용액 (원문)",
+        "accession": "0000882835-26-000009",
+        "source": "full_text"
+      },
+      {
+        "span_id": "3979401e-d3a6-4e43-9b09-9d6c9b5dfe15",
+        "description": "Unsecured Credit Facility 가용액 (원문)",
+        "accession": "0000882835-26-000009",
+        "source": "full_text"
+      },
+      {
+        "span_id": "e664d710-55a1-4748-9ee8-5abeb4010a62",
+        "description": "Unsecured Credit Facility 가용액 (원문)",
+        "accession": "0000882835-26-000009",
+        "source": "full_text"
+      },
+      {
+        "span_id": "90580253-1619-4edb-9206-08512079c4b2",
+        "description": "Unsecured Credit Facility 가용액 (원문)",
+        "accession": "0000882835-26-000009",
+        "source": "full_text"
+      },
+      {
+        "span_id": "19f0d332-6e44-4fdd-93f3-8af38e817e93",
+        "description": "반증 탐색: 10-Q 2026-11-02 신용시설 가용액 재확인",
+        "accession": "0000882835-26-000047",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=705.8, 현금=297.4 — 신용시설 가용액 아직 미확인",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 1건 발견: 'Unsecured Credit Facility'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "d229513e-f9ea-4f66-b574-406a3fe5429f"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 확인 안 됨",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 1건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 408.4,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] 'Unsecured Credit Facility' 선택 — 현재 부족액 추정 범위는 [-inf, 408.4]로, 상한값(408.4백만 달러)이 임계값 τ=0.0을 초과하므로 부족 여부가 미결 상태입니다. 이 부족액은 12개월 내 상환 의무(705.8백만 달러)에서 현금(297.4백만 달러)을 차감한 값으로, 만약 회사가 Unsecured Credit Facility의 미인출 가용 한도를 보유하고 있다면 이를 추가 유동성으로 활용해 부족액을 상쇄할 수 있습니다. 즉, 가용 한도가 408.4백만 달러 이상이면 부족액 상한이 0 이하로 떨어져 '부족 없음'으로 판정이 반전될 수 있는 핵심 변수입니다.\n\n또한 이 정보는 일반적으로 기업의 정기 공시(10-K/10-Q)나 유동성 관련 주석에서 신용한도 총액, 차입금, 가용(미인출) 잔액이 명시적으로 기재되는 항목이므로, 별도의 추정이나 복잡한 계산 없이 공시 문서에서 직접 수치를 확인할 수 있어 조사 비용이 낮습니다.\n\n따라서 판정 반전 가능성이 가장 크면서 확인 비용이 가장 낮은 이 변수를 최우선으로 조사해야 합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[근거검증 통과] 'Unsecured Credit Facility' 원문 근거로 가용액 2,644.0 확인 (신뢰도 0.95)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "eee2a4f7-1f79-40ce-8efa-64d9c865bb5e",
+          "3979401e-d3a6-4e43-9b09-9d6c9b5dfe15",
+          "e664d710-55a1-4748-9ee8-5abeb4010a62",
+          "90580253-1619-4edb-9206-08512079c4b2"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "recompute",
+        "description": "1/1개 자원 반영 후 재계산 — 더 이상 미확인 변수 없음",
+        "g_min": -2235.6000000000004,
+        "g_max": -2235.6000000000004,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "falsify_conclusion",
+        "description": "'10-Q 2026-11-02' 확인 — 가용액 미확인 (원래 2,644.0), 감소 근거 없음 — 판정 유지",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "19f0d332-6e44-4fdd-93f3-8af38e817e93"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": -2235.6000000000004,
+        "g_max": -2235.6000000000004,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 12,
+    "llm_calls_used": 4,
+    "cost_usd_used": 0.024099000000000002,
+    "pre_g_min": null,
+    "pre_g_max": 408.4,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [],
+    "investigated_names": [
+      "unsecured_credit_facility_0"
+    ],
+    "resolved_resources": {
+      "unsecured_credit_facility_0": 2644.0
+    },
+    "resolved_spans": {
+      "unsecured_credit_facility_0": "eee2a4f7-1f79-40ce-8efa-64d9c865bb5e"
+    },
+    "resolved_resource_sources": {
+      "unsecured_credit_facility_0": {
+        "accession": "0000882835-26-000009",
+        "as_of": "2026-02-24",
+        "period_end": "2025-12-31",
+        "primary_document": "rop-20251231.htm"
+      }
+    },
+    "rank_round": 1,
+    "current_unknown_name": "unsecured_credit_facility_0",
+    "current_unknown_reason": "현재 부족액 추정 범위는 [-inf, 408.4]로, 상한값(408.4백만 달러)이 임계값 τ=0.0을 초과하므로 부족 여부가 미결 상태입니다. 이 부족액은 12개월 내 상환 의무(705.8백만 달러)에서 현금(297.4백만 달러)을 차감한 값으로, 만약 회사가 Unsecured Credit Facility의 미인출 가용 한도를 보유하고 있다면 이를 추가 유동성으로 활용해 부족액을 상쇄할 수 있습니다. 즉, 가용 한도가 408.4백만 달러 이상이면 부족액 상한이 0 이하로 떨어져 '부족 없음'으로 판정이 반전될 수 있는 핵심 변수입니다.\n\n또한 이 정보는 일반적으로 기업의 정기 공시(10-K/10-Q)나 유동성 관련 주석에서 신용한도 총액, 차입금, 가용(미인출) 잔액이 명시적으로 기재되는 항목이므로, 별도의 추정이나 복잡한 계산 없이 공시 문서에서 직접 수치를 확인할 수 있어 조사 비용이 낮습니다.\n\n따라서 판정 반전 가능성이 가장 크면서 확인 비용이 가장 낮은 이 변수를 최우선으로 조사해야 합니다.",
+    "ready_for_recompute": true,
+    "final_g_min": -2235.6000000000004,
+    "final_g_max": -2235.6000000000004,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 11047,
+    "output_tokens": 1078,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": false,
+    "final_g_min_label": null,
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-03",
+    "tau": 0.0,
+    "generated_at": "2026-12-06T13:09:17.451788+00:00",
+    "commit": "49a4228",
+    "source": "common_pilot_rerun"
+  },
+  "company": "ROPER TECHNOLOGIES INC"
+}

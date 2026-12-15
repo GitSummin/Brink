@@ -1,0 +1,337 @@
+{
+  "state": {
+    "ticker": "DIS",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "4ee73c8c-5d8f-418f-a742-5d785d8d26be",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "0001744489",
+    "filing_accession": "0001744489-26-000066",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-11-17",
+    "filing_primary_document": "dis-20261003.htm",
+    "issuer_id": "0001744489",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0001744489-26-000066",
+      "form_label": "10-K",
+      "filed_at": "2026-11-17",
+      "report_date": "2026-10-03",
+      "raw": {
+        "primary_document": "dis-20261003.htm",
+        "cik": "0001744489"
+      }
+    },
+    "d_value": 7399.0,
+    "cash_value": 6679.0,
+    "d_tag": "LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths",
+    "d_value_anchor": 7399.0,
+    "cash_period_end": "2026-10-03",
+    "_balance_sheet_value": 7331000000.0,
+    "_maturity_value": 7399000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "letters_of_credit_facility_expiring_in_february_2031_0",
+        "label": "letters of credit facility expiring in February 2031",
+        "resource_type": "letter_of_credit",
+        "description": "letters of credit facility expiring in February 2031(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "letters of credit facility expiring in February 2031 available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'letters of credit facility expiring in February 2031' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "letters of credit",
+          "February 2031"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "mismatch",
+      "epsilon": 2233000000.0,
+      "pct_of_beginning": 0.053133774330176554,
+      "debt_scope": "장기부채 합계(유동성 대체분 포함)",
+      "source": "xbrl",
+      "reasons": [],
+      "basis": [
+        {
+          "label": "LongTermDebtNoncurrent",
+          "value": 37142000000.0,
+          "period_end": "2026-10-03"
+        },
+        {
+          "label": "LongTermDebtCurrent",
+          "value": 7331000000.0,
+          "period_end": "2026-10-03"
+        },
+        {
+          "label": "LongTermDebtNoncurrent(기초)",
+          "value": 35315000000.0,
+          "period_end": "2025-09-27"
+        },
+        {
+          "label": "LongTermDebtCurrent(기초)",
+          "value": 6711000000.0,
+          "period_end": "2025-09-27"
+        },
+        {
+          "label": "ProceedsFromIssuanceOfLongTermDebt",
+          "value": 5075000000.0,
+          "period_end": "2026-10-03"
+        },
+        {
+          "label": "RepaymentsOfLongTermDebt",
+          "value": 4861000000.0,
+          "period_end": "2026-10-03"
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "ce4a8091-fc82-4b7d-bb88-fab16959cdf5",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0001744489-26-000066",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "afcf2da1-7397-46d1-beba-099176956be3",
+        "description": "현금성 자산",
+        "accession": "0001744489-26-000066",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "04d83610-e05d-4196-8074-1da52b995664",
+        "description": "대차대조표 유동성 분류 태그 (비교용)",
+        "accession": "0001744489-26-000066",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "4b57012b-b87c-4f97-a0d1-8db60fd12d75",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001744489-26-000066",
+        "source": "full_text"
+      },
+      {
+        "span_id": "fe7b466d-a2f7-441a-a156-81bfd4e79a10",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001744489-26-000066",
+        "source": "full_text"
+      },
+      {
+        "span_id": "ac93a37c-6e6c-4c6f-924d-6c7d9daca445",
+        "description": "letters of credit facility expiring in February 2031 가용액 (원문)",
+        "accession": "0001744489-26-000066",
+        "source": "full_text"
+      },
+      {
+        "span_id": "faaa4a6d-b41d-40ba-96d4-3f92df01d107",
+        "description": "letters of credit facility expiring in February 2031 가용액 (원문)",
+        "accession": "0001744489-26-000066",
+        "source": "full_text"
+      },
+      {
+        "span_id": "25d41c59-8ddf-4f1b-ac01-1e86a16207f3",
+        "description": "letters of credit facility expiring in February 2031 가용액 (원문)",
+        "accession": "0001744489-26-000066",
+        "source": "full_text"
+      },
+      {
+        "span_id": "8f382678-59e8-4ca4-83ae-a6bd62fb59d0",
+        "description": "letters of credit facility expiring in February 2031 가용액 (원문)",
+        "accession": "0001744489-26-000066",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=7,399.0, 현금=6,679.0 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 1건 발견: 'letters of credit facility expiring in February 2031'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "4b57012b-b87c-4f97-a0d1-8db60fd12d75",
+          "fe7b466d-a2f7-441a-a156-81bfd4e79a10"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[불일치] 비교 범위: 장기부채 합계(유동성 대체분 포함) (잔차 ε=2,233,000,000.0, 기초 대비 5.3%)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 1건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 720.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] 'letters of credit facility expiring in February 2031' 선택 — 현재 미확인 후보가 이 하나뿐이므로 선택의 여지가 없습니다. 다만 이력을 보면 이 유형(letter_of_credit)은 과거 32건 조사 중 판정을 뒤집은 사례가 0건(0%)으로 π=0.0이며, 평균 비용($0.0431)도 발행사 아키타입의 평균 비용($0.0329)보다 다소 높아 조사 효율성이 낮아 보입니다. 그럼에도 불구하고 현재 부족액 범위가 [-inf, 720.0]으로 광범위하게 열려 있고, 이 LC facility의 가용(미인출) 금액이 확인되지 않으면 유동성 버퍼 계산에서 중요한 미지수로 남아있어 판정의 불확실성을 줄이기 위해 반드시 확인이 필요합니다. 과거 이력상 반전 가능성은 낮지만, 공시 자료(신용시설 약정서나 각주)에서 가용 금액을 직접 확인하기 쉬워 조사 비용 대비 정보 획득 효율이 양호하며, 다른 대안이 없는 상황에서 부족액 상한(720.0)을 실제로 좁히거나 반증하는 데 필요한 유일한 변수이므로 우선 조사 대상으로 선정합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 교차검증 불일치] 'letters of credit facility expiring in February 2031' 추출값 0.1에 대한 독립 재검증 불일치 — 발췌문에는 \"letters of credit facility expiring in February 2031\"에 대한 가용(미인출) 금액이 직접 명시되어 있지 않습니다. 본문에 언급된 수치는: (1) 해당 facility 하에서 발행 가능한 letters of credit 한도가 최대 $0.5 billion이라는 점, (2) 2026년 10월 3일 기준 전체 outstanding letters of credit가 $0.4 billion이며 이 중 이 facility에서 발행된 것은 없다는 점뿐입니다. 즉 이 facility의 letter of credit 한도($0.5 billion)에서 사용된 금액이 0이므로 가용 금액은 전체 한도와 동일한 $0.5 billion이 되어야 할 가능성이 높지만, 발췌문에서 '0.1'이라는 수치는 전혀 등장하지 않습니다. 후보 수치 0.1은 본문의 어떤 숫자와도 직접 대응되지 않아 뒷받침되지 않습니다. 가장 근접한 해석은 $0.5 billion(한도) 전체가 미사용 상태라는 것이지만, 이는 '가용 금액'이라는 항목의 정의에 따라 달라질 수 있어 확신하기 어렵습니다. — 미확인으로 유지 — 남은 후보 없음(모두 확인), 근거 부족으로 미결 종료",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "ac93a37c-6e6c-4c6f-924d-6c7d9daca445",
+          "faaa4a6d-b41d-40ba-96d4-3f92df01d107",
+          "25d41c59-8ddf-4f1b-ac01-1e86a16207f3",
+          "8f382678-59e8-4ca4-83ae-a6bd62fb59d0"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "draft_dd_question",
+        "description": "'letters of credit facility expiring in February 2031' 손익분기값 720.0 산출 — 실사 질의 1건 작성: 2031년 2월 만기인 신용장(letter of credit) 한도와 관련하여, 현재 가용(미인출) 금액이 720.0 USD 이상입니까?",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "terminal",
+        "description": "최종 판정: undetermined (종료 사유: evidence_exhausted, 반증탐색: not_run)",
+        "g_min": null,
+        "g_max": 720.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 10,
+    "llm_calls_used": 5,
+    "cost_usd_used": 0.06412799999999999,
+    "pre_g_min": null,
+    "pre_g_max": 720.0,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [],
+    "investigated_names": [
+      "letters_of_credit_facility_expiring_in_february_2031_0"
+    ],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 1,
+    "current_unknown_name": "letters_of_credit_facility_expiring_in_february_2031_0",
+    "current_unknown_reason": "현재 미확인 후보가 이 하나뿐이므로 선택의 여지가 없습니다. 다만 이력을 보면 이 유형(letter_of_credit)은 과거 32건 조사 중 판정을 뒤집은 사례가 0건(0%)으로 π=0.0이며, 평균 비용($0.0431)도 발행사 아키타입의 평균 비용($0.0329)보다 다소 높아 조사 효율성이 낮아 보입니다. 그럼에도 불구하고 현재 부족액 범위가 [-inf, 720.0]으로 광범위하게 열려 있고, 이 LC facility의 가용(미인출) 금액이 확인되지 않으면 유동성 버퍼 계산에서 중요한 미지수로 남아있어 판정의 불확실성을 줄이기 위해 반드시 확인이 필요합니다. 과거 이력상 반전 가능성은 낮지만, 공시 자료(신용시설 약정서나 각주)에서 가용 금액을 직접 확인하기 쉬워 조사 비용 대비 정보 획득 효율이 양호하며, 다른 대안이 없는 상황에서 부족액 상한(720.0)을 실제로 좁히거나 반증하는 데 필요한 유일한 변수이므로 우선 조사 대상으로 선정합니다.",
+    "round_start_tool_calls_used": 7,
+    "round_start_llm_calls_used": 1,
+    "round_start_cost_usd_used": 0.003447,
+    "ready_for_recompute": false,
+    "_route_after_investigate": "draft_dd_question",
+    "dd_question": {
+      "computable": true,
+      "decisive_variable": "letters_of_credit_facility_expiring_in_february_2031_0",
+      "decisive_variable_label": "letters of credit facility expiring in February 2031",
+      "question_text": "2031년 2월 만기인 신용장(letter of credit) 한도와 관련하여, 현재 가용(미인출) 금액이 720.0 USD 이상입니까?",
+      "breakeven_value": 720.0,
+      "if_yes": "가용(미인출) 금액이 손익분기 수치인 720.0 USD 이상인 것으로 확인되어, 해당 항목은 충족 방향으로 판정을 확정할 수 있습니다.",
+      "if_no": "가용(미인출) 금액이 손익분기 수치인 720.0 USD에 미달하는 것으로 확인되어, 해당 항목은 충족 방향으로 판정할 수 없으며 추가 검토가 필요합니다.",
+      "required_data": [
+        "최신 10-Q 'letters of credit facility expiring in February 2031' 가용액 공시, 또는 발행사 IR 확인 회신"
+      ],
+      "basis": [
+        {
+          "figure": "D (12개월 내 상환 의무)",
+          "value": 7399.0,
+          "as_of": "2026-11-17",
+          "accession": "0001744489-26-000066"
+        },
+        {
+          "figure": "현금성 자산",
+          "value": 6679.0,
+          "as_of": "2026-11-17",
+          "accession": "0001744489-26-000066"
+        }
+      ]
+    },
+    "final_g_min": null,
+    "final_g_max": 720.0,
+    "final_verdict": "undetermined",
+    "terminal_reason": "evidence_exhausted",
+    "model_id": "claude-sonnet-5",
+    "input_tokens": 12277,
+    "output_tokens": 1147,
+    "falsification_status": "not_run",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-10T07:17:16.138351+00:00",
+    "commit": "a3b8c1f",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0641)"
+  },
+  "company": "Walt Disney Co"
+}

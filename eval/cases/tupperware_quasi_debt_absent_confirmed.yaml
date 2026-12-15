@@ -1,0 +1,66 @@
+case_id: tupperware_quasi_debt_absent_confirmed
+issuer: "Tupperware Brands Corp (TUP)"
+market: US
+as_of: "2023-10-16"  # tupperware_fy2022_shortfall_confirmed와 동일 10-K, 동일 시점
+tau: 0.0
+task: sweep_debt_like  # RRX의 rrx_quasi_debt_included(반영됨)와 짝을 이루는
+  # "근거를 검토한 뒤 올바르게 미반영" 사례 — graph.py의 sweep_debt_like는
+  # 발행사 비특정(generic) 함수라 Tupperware에도 그대로 재사용 가능(공통 함수 재사용)
+has_quasi_debt: false  # 실제로 준부채가 존재하지 않음(ASU 2022-04 소개 문단뿐, 운영 중인 프로그램·금액 없음) — rrx_quasi_debt_included(존재하는 짝 사례)와 구분
+variant_of: tupperware_fy2022_shortfall_confirmed
+label_status: confirmed
+verified_via: real_call  # 실제 EDGAR 원문 + 실제 Claude(haiku-4.5) 호출로 검증(2026-12-05)
+expected_verdict: shortfall_confirmed  # D 변경 없음 — 기본 사례(585.9) 그대로 유지
+expected_g_min: 585.9
+expected_g_max: 585.9
+inputs:
+  d_value_pre_quasi_debt: 709.8
+  d_value: 709.8  # 준부채 반영 없음 — 아래 참고
+  cash_value: 110.1
+  resolved:
+    credit_line_availability: 13.8  # 기본 사례와 동일(이 과제 자체는 건드리지 않음)
+  unresolved: []
+currency: USD
+unit: 백만 달러
+evidence:
+  - accession: "0001008654-23-000079"
+    form: 10-K
+    filed_at: "2023-10-13"
+    period_end: "2022-12-31"
+    claim: >
+      Note 1(신규 회계기준 문단): "In September 2022, the FASB issued ASU No.
+      2022-04, 'Liabilities – Supplier Finance Programs'... The Company does
+      not expect the adoption to have a material impact on the Consolidated
+      Financial Statements." 금액·잔액·롤포워드 전혀 공시되지 않음 — RRX의
+      실제 공급망금융 프로그램(Bank of America, 기말 $42.0M)과 달리, 이
+      문단은 "앞으로 적용될 새 공시 기준을 소개"하는 것뿐이고 실제 운영 중인
+      프로그램 자체가 없다.
+notes: >
+  **RRX의 짝 사례(rrx_quasi_debt_included)와의 차이**: RRX는 실제 공급망금융
+  프로그램이 있고 금액(기말 $42.0M)까지 공시돼 "반영됨"으로 끝난다.
+  Tupperware의 FY2022 10-K는 ASU 2022-04 자체를 소개하는 문단만 있고 "채택이
+  중요한 영향을 미칠 것으로 예상하지 않는다"고 명시할 뿐, 실제 프로그램·
+  금액을 전혀 공시하지 않는다 — "준부채 과제를 실행했고, 근거를 검토한
+  뒤 올바르게 미반영했다"는 것 자체가 검증 대상이다(사용자 요청:
+  "준부채 과제에는 근거를 검토한 뒤 올바르게 미반영하는 사례도 넣을 수
+  있는지 확인해주세요").
+
+  실제 파이프라인 결과: `extract_quasi_debt`가 program_name="Supplier
+  Finance Program (ASU 2022-04)"까지는 정확히 식별하지만
+  outstanding_balance가 None(=금액 자체가 원문에 없음) → `value_status`
+  "unknown" 게이트에서 거절되어 `quasi_debt_status="excluded_unknown_value"`,
+  D 변경 없음. 기본 사례(G=585.9, 부족확정)가 그대로 유지된다. 실제 호출:
+  claude-haiku-4-5, cost_usd≈0.003678, elapsed≈5.3s.
+
+  **실행 중 발견·수정한 버그**: `sweep_debt_like`(app/orchestration/graph.py)
+  의 BM25 검색이 기존엔 top_k=1이라 RRX에서는 우연히 실제 공시 문단이
+  1위였지만, Tupperware의 같은 10-K에서는 무관한 "General Risk Factors"
+  서술(공급망 원재료 리스크 일반론)이 근소하게 1위를 차지하고 실제 ASU
+  2022-04 문단은 2위로 밀렸다(두 문단 모두 쿼리어와 일부 겹치는 발행사별
+  BM25 순위 불안정성). top_k=1로는 최종 판정(미반영)은 결과적으로 맞았어도
+  근거로 인용되는 스팬이 무관한 문단이 되는 문제였다 — top_k를 3으로
+  올리고 상위 후보들을 겹치지 않게 이어붙여 한 번의 LLM 호출로 넘기도록
+  수정해, 실제 ASU 2022-04 문단이 항상 근거에 포함되도록 했다(evidence_
+  span_ids가 이제 2개: ASU 2022-04 문단 + 무관한 risk-factor 문단). 기존
+  RRX 테스트(tests/test_quasi_debt.py, test_graph_engine.py 등 26건)는
+  수정 후에도 전부 통과.

@@ -1,0 +1,271 @@
+{
+  "state": {
+    "ticker": "AA",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "aa0b4429-4d64-4c9d-869d-f544de6642a8",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0001675149",
+    "filing_accession": "0001193125-26-077167",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-26",
+    "filing_primary_document": "aa-20251231.htm",
+    "issuer_id": "0001675149",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0001193125-26-077167",
+      "form_label": "10-K",
+      "filed_at": "2026-02-26",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "aa-20251231.htm",
+        "cik": "0001675149"
+      }
+    },
+    "d_value": 1.0,
+    "cash_value": 1597.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": 1000000.0,
+    "_maturity_value": 1000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "alumina_limited_revolving_credit_facility_0",
+        "label": "Alumina Limited revolving credit facility",
+        "resource_type": "revolving",
+        "description": "Alumina Limited revolving credit facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "Alumina Limited revolving credit facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Alumina Limited revolving credit facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Alumina",
+          "revolving",
+          "credit facility"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "Total long-term debt of Alcoa Corporation",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 발행 태그(ProceedsFromIssuanceOfLongTermDebt, ProceedsFromLongTermLinesOfCredit, ProceedsFromOtherLongTermDebt) 중 같은 기말일(2025-12-31)·~1년 구간의 사실 없음",
+        "[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 발행: LLM이 인용한 구절이 원문에서 확인되지 않아 거부(환각 의심)",
+        "[원문] 상환: LLM이 인용한 구절이 원문에서 확인되지 않아 거부(환각 의심)",
+        "[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "발행",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기타 조정",
+          "value": 31.0,
+          "period_end": null
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.008206
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "454882d9-612e-4e69-8f6e-7f1434f5a1d3",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0001193125-26-077167",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "278f4c40-375f-45e3-bae0-de5dc3867214",
+        "description": "현금성 자산",
+        "accession": "0001193125-26-077167",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "45aa5436-025e-48c2-8893-6830bd8bfefa",
+        "description": "대차대조표 유동성 분류 태그 (비교용)",
+        "accession": "0001193125-26-077167",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "5262fc3b-22d1-4fa9-948e-c149af51e429",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001193125-26-077167",
+        "source": "full_text"
+      },
+      {
+        "span_id": "55e1fb28-84bf-46b9-8cee-92f9726e18ab",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001193125-26-077167",
+        "source": "full_text"
+      },
+      {
+        "span_id": "d402c684-e571-4bff-930c-44ba578f1387",
+        "description": "반증 탐색: 10-Q 2026-10-29 신용시설 가용액 재확인",
+        "accession": "0001193125-26-437885",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=1.0, 현금=1,597.0 — 신용시설 가용액 아직 미확인 (아키타입: 현금풍부형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 1건 발견: 'Alumina Limited revolving credit facility'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "5262fc3b-22d1-4fa9-948e-c149af51e429",
+          "55e1fb28-84bf-46b9-8cee-92f9726e18ab"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: Total long-term debt of Alcoa Corporation",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 1건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -1596.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "recompute",
+        "description": "0/1개 자원 반영 후 재계산 — 남은 미확인(Alumina Limited revolving credit facility)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -1596.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "falsify_conclusion",
+        "description": "[비교 불가] '10-Q 2026-10-29' 확인 — 단위 선언을 찾지 못했고 추출값(200.0)이 기존 확정값과 스케일이 맞지 않아 비교 불가 — 금액 크기로 단위를 추정하지 않음 (기존 잠정 판정 유지, 미검증 표시)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "d402c684-e571-4bff-930c-44ba578f1387"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: incomplete_evidence_error)",
+        "g_min": null,
+        "g_max": -1596.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 10,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.005534,
+    "pre_g_min": null,
+    "pre_g_max": -1596.0,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "alumina_limited_revolving_credit_facility_0"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -1596.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 4049,
+    "output_tokens": 297,
+    "falsification_status": "incomplete_evidence_error",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T16:05:21.430036+00:00",
+    "commit": "c4049ec",
+    "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+  },
+  "company": "Alcoa Corp"
+}

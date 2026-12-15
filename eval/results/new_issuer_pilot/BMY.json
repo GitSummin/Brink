@@ -1,0 +1,269 @@
+{
+  "state": {
+    "ticker": "BMY",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "fd8b62e6-d284-4d74-bc17-cdbc78eac303",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0000014272",
+    "filing_accession": "0000014272-26-000004",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-11",
+    "filing_primary_document": "bmy-20251231.htm",
+    "issuer_id": "0000014272",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0000014272-26-000004",
+      "form_label": "10-K",
+      "filed_at": "2026-02-11",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "bmy-20251231.htm",
+        "cik": "0000014272"
+      }
+    },
+    "d_value": 2000.0,
+    "cash_value": 10209.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": 1977000000.0,
+    "_maturity_value": 2000000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "five_year_5_0_billion_revolving_credit_facility_expiring_january_2030_extended_to_january_2031_0",
+        "label": "Five-year $5.0 billion revolving credit facility expiring January 2030 (extended to January 2031)",
+        "resource_type": "revolving",
+        "description": "Five-year $5.0 billion revolving credit facility expiring January 2030 (extended to January 2031)(revolving) 가용(미인출) 금액 미확인",
+        "query": "Five-year $5.0 billion revolving credit facility expiring January 2030 (extended to January 2031) available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Five-year $5.0 billion revolving credit facility expiring January 2030 (extended to January 2031)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Revolving",
+          "Five-year",
+          "$5.0 billion"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "match",
+      "epsilon": 596000000.0,
+      "pct_of_beginning": 0.012057211061884242,
+      "debt_scope": "장기부채 합계(유동성 대체분 포함)",
+      "source": "xbrl",
+      "reasons": [],
+      "basis": [
+        {
+          "label": "LongTermDebtNoncurrent",
+          "value": 42850000000.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "LongTermDebtCurrent",
+          "value": 1977000000.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "LongTermDebtNoncurrent(기초)",
+          "value": 47603000000.0,
+          "period_end": "2024-12-31"
+        },
+        {
+          "label": "LongTermDebtCurrent(기초)",
+          "value": 1828000000.0,
+          "period_end": "2024-12-31"
+        },
+        {
+          "label": "ProceedsFromIssuanceOfLongTermDebt",
+          "value": 5740000000.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "RepaymentsOfLongTermDebt",
+          "value": 10940000000.0,
+          "period_end": "2025-12-31"
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "9febd131-1b01-45dd-b1c5-3c5916586315",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0000014272-26-000004",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "3968306a-3e05-474c-af7b-220b42fd1ad6",
+        "description": "현금성 자산",
+        "accession": "0000014272-26-000004",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "7059802b-d0e2-42bd-b801-88424f65ae42",
+        "description": "대차대조표 유동성 분류 태그 (비교용)",
+        "accession": "0000014272-26-000004",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "67dce5d0-793b-4df0-992e-f1e0eda43aaf",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000014272-26-000004",
+        "source": "full_text"
+      },
+      {
+        "span_id": "38c6f54f-2a08-4221-b487-c932f064ad26",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000014272-26-000004",
+        "source": "full_text"
+      },
+      {
+        "span_id": "78f6b10a-0e8b-4348-b19f-5211747824f4",
+        "description": "반증 탐색: 10-Q 2026-10-29 신용시설 가용액 재확인",
+        "accession": "0000014272-26-000024",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=2,000.0, 현금=10,209.0 — 신용시설 가용액 아직 미확인 (아키타입: 현금풍부형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 1건 발견: 'Five-year $5.0 billion revolving credit facility expiring January 2030 (extended to January 2031)'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "67dce5d0-793b-4df0-992e-f1e0eda43aaf",
+          "38c6f54f-2a08-4221-b487-c932f064ad26"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[일치] 비교 범위: 장기부채 합계(유동성 대체분 포함) (잔차 ε=596,000,000.0, 기초 대비 1.2%)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 1건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -8209.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "recompute",
+        "description": "0/1개 자원 반영 후 재계산 — 남은 미확인(Five-year $5.0 billion revolving credit facility expiring January 2030 (extended to January 2031))을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -8209.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "falsify_conclusion",
+        "description": "'10-Q 2026-10-29' 확인 — 가용액 미확인 (원래 미확인), 감소 근거 없음 — 판정 유지",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "78f6b10a-0e8b-4348-b19f-5211747824f4"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": null,
+        "g_max": -8209.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 10,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.005941999999999999,
+    "pre_g_min": null,
+    "pre_g_max": -8209.0,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "five_year_5_0_billion_revolving_credit_facility_expiring_january_2030_extended_to_january_2031_0"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -8209.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 4367,
+    "output_tokens": 315,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T15:52:25.961691+00:00",
+    "commit": "c4049ec",
+    "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+  },
+  "company": "BRISTOL MYERS SQUIBB CO"
+}

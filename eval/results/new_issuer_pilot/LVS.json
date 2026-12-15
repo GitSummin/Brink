@@ -1,0 +1,326 @@
+{
+  "state": {
+    "ticker": "LVS",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "e27f0b97-be7c-4f6e-a517-64c3f8eaa41e",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0001300514",
+    "filing_accession": "0001300514-26-000013",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-06",
+    "filing_primary_document": "lvs-20251231.htm",
+    "issuer_id": "0001300514",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0001300514-26-000013",
+      "form_label": "10-K",
+      "filed_at": "2026-02-06",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "lvs-20251231.htm",
+        "cik": "0001300514"
+      }
+    },
+    "d_value": 1907.0,
+    "cash_value": 3841.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": 1907000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "2025_singapore_term_loan_facility_0",
+        "label": "2025 Singapore Term Loan Facility",
+        "resource_type": "term_loan",
+        "description": "2025 Singapore Term Loan Facility(term_loan) 가용(미인출) 금액 미확인",
+        "query": "2025 Singapore Term Loan Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K '2025 Singapore Term Loan Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "2025 Singapore",
+          "Term Loan"
+        ]
+      },
+      {
+        "name": "2025_singapore_revolving_facility_1",
+        "label": "2025 Singapore Revolving Facility",
+        "resource_type": "revolving",
+        "description": "2025 Singapore Revolving Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "2025 Singapore Revolving Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K '2025 Singapore Revolving Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "2025 Singapore",
+          "Revolving"
+        ]
+      },
+      {
+        "name": "2025_singapore_delayed_draw_term_loan_facility_2",
+        "label": "2025 Singapore Delayed Draw Term Loan Facility",
+        "resource_type": "delayed_draw_term_loan",
+        "description": "2025 Singapore Delayed Draw Term Loan Facility(delayed_draw_term_loan) 가용(미인출) 금액 미확인",
+        "query": "2025 Singapore Delayed Draw Term Loan Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K '2025 Singapore Delayed Draw Term Loan Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "2025 Singapore",
+          "Delayed Draw"
+        ]
+      },
+      {
+        "name": "2024_lvsc_revolving_facility_3",
+        "label": "2024 LVSC Revolving Facility",
+        "resource_type": "revolving",
+        "description": "2024 LVSC Revolving Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "2024 LVSC Revolving Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K '2024 LVSC Revolving Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "2024 LVSC",
+          "Revolving"
+        ]
+      },
+      {
+        "name": "2024_scl_credit_facility_4",
+        "label": "2024 SCL Credit Facility",
+        "resource_type": "other",
+        "description": "2024 SCL Credit Facility(other) 가용(미인출) 금액 미확인",
+        "query": "2024 SCL Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K '2024 SCL Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "2024 SCL",
+          "Credit Facility"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "확인 안 됨",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 기말 총부채(= LongTermDebtNoncurrent + LongTermDebtCurrent) 태그 둘 다 없음",
+        "[XBRL] 기말 기준일을 확정할 수 없어 기초 잔액 조회 불가",
+        "[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 발행: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 상환: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)",
+        "[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "발행",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기타 조정",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.008434
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "347483f8-5c5f-4b00-87ae-bae3e893dd4c",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0001300514-26-000013",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "4d87308d-bee8-4273-99a2-fc2838907d15",
+        "description": "현금성 자산",
+        "accession": "0001300514-26-000013",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "7740d0c3-0e11-4998-a7bb-8774162a2910",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001300514-26-000013",
+        "source": "full_text"
+      },
+      {
+        "span_id": "3f3ef4e4-8689-46fb-be1a-ebb484b50941",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001300514-26-000013",
+        "source": "full_text"
+      },
+      {
+        "span_id": "35eb4750-f090-434b-a737-94ae74e28151",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001300514-26-000013",
+        "source": "full_text"
+      },
+      {
+        "span_id": "677fc422-f489-4a5a-b240-9209c1eeba92",
+        "description": "반증 탐색: 10-Q 2026-10-23 신용시설 가용액 재확인",
+        "accession": "0001300514-26-000103",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=1,907.0, 현금=3,841.0 — 신용시설 가용액 아직 미확인 (아키타입: 현금풍부형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 5건 발견: '2025 Singapore Term Loan Facility', '2025 Singapore Revolving Facility', '2025 Singapore Delayed Draw Term Loan Facility', '2024 LVSC Revolving Facility', '2024 SCL Credit Facility'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "7740d0c3-0e11-4998-a7bb-8774162a2910",
+          "3f3ef4e4-8689-46fb-be1a-ebb484b50941",
+          "35eb4750-f090-434b-a737-94ae74e28151"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 확인 안 됨",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 5건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -1934.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "recompute",
+        "description": "0/5개 자원 반영 후 재계산 — 남은 미확인(2025 Singapore Term Loan Facility, 2025 Singapore Revolving Facility, 2025 Singapore Delayed Draw Term Loan Facility, 2024 LVSC Revolving Facility, 2024 SCL Credit Facility)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -1934.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "falsify_conclusion",
+        "description": "[비교 불가] '10-Q 2026-10-23' 확인 — 추출값(1,500.0)이 원문 리터럴 근거 검증(프롬프트 주입 방어)을 통과하지 못해 비교 불가 (기존 잠정 판정 유지, 미검증 표시)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "677fc422-f489-4a5a-b240-9209c1eeba92"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: incomplete_evidence_error)",
+        "g_min": null,
+        "g_max": -1934.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 10,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.007195,
+    "pre_g_min": null,
+    "pre_g_max": -1934.0,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "2025_singapore_term_loan_facility_0",
+      "2025_singapore_revolving_facility_1",
+      "2025_singapore_delayed_draw_term_loan_facility_2",
+      "2024_lvsc_revolving_facility_3",
+      "2024_scl_credit_facility_4"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -1934.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 4690,
+    "output_tokens": 501,
+    "falsification_status": "incomplete_evidence_error",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T16:20:23.744335+00:00",
+    "commit": "2db7c7b",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0072)"
+  },
+  "company": "LAS VEGAS SANDS CORP"
+}

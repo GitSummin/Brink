@@ -1,0 +1,291 @@
+{
+  "state": {
+    "ticker": "VZ",
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "case_id": "f3b89dd8-f498-4440-87fc-f9b606b96180",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0000732712",
+    "filing_accession": "0000732712-26-000007",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-17",
+    "filing_primary_document": "vz-20251231.htm",
+    "issuer_id": "0000732712",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0000732712-26-000007",
+      "form_label": "10-K",
+      "filed_at": "2026-02-17",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "vz-20251231.htm",
+        "cik": "0000732712"
+      }
+    },
+    "d_value": 17267.0,
+    "cash_value": 19048.0,
+    "d_tag": "LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths",
+    "d_value_anchor": 17267.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": 18618000000.0,
+    "_maturity_value": 17267000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "verizon_revolving_credit_facility_0",
+        "label": "Verizon revolving credit facility",
+        "resource_type": "revolving",
+        "description": "Verizon revolving credit facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "Verizon revolving credit facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'Verizon revolving credit facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Verizon",
+          "revolving",
+          "credit facility"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "Total long-term debt, including current maturities (Verizon Communications Inc., the registrant)",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 참고: ['LongTermDebtCurrent']만으로 비교(두 해 모두 동일) — ['LongTermDebtNoncurrent'] 미보고, 총부채 중 일부만 포함할 수 있음",
+        "[XBRL] 상환 태그(RepaymentsOfLongTermDebt, RepaymentsOfLongTermLinesOfCredit, RepaymentsOfOtherLongTermDebt) 중 같은 기말일(2025-12-31)·~1년 구간의 사실 없음",
+        "[원문] 보고 실체 불일치 — 대차대조표 쪽은 'Total long-term debt, including current maturities (Verizon Communications Inc., the registrant)', 현금흐름표 쪽은 'total debt of Verizon Communications Inc. and Subsidiaries'로 서로 다른 실체(모회사/연결 vs 자회사)를 가리켜 합산 검증 불가",
+        "[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": 143949.0,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0000732712-26-000007"
+        },
+        {
+          "label": "발행",
+          "value": 27.6,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0000732712-26-000007"
+        },
+        {
+          "label": "상환",
+          "value": 19.8,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0000732712-26-000007"
+        },
+        {
+          "label": "기타 조정",
+          "value": 0.0,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0000732712-26-000007"
+        },
+        {
+          "label": "기말 잔액",
+          "value": 157709.0,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0000732712-26-000007"
+        }
+      ],
+      "materiality_applied": false,
+      "flag": null,
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.01458
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [
+      "만기 스케줄 태그(1년 내 계약상 상환 원금)=17,267,000,000.0와 대차대조표 유동성 분류 태그=18,618,000,000.0가 7.3% 차이 — 두 수치는 서로 다른 측정 대상(계약 만기 vs GAAP 유동부채 분류)이므로 만기 스케줄 태그를 D(12개월 상환 의무)로 채택하고 이 불일치를 근거에 남긴다."
+    ],
+    "provenance": [
+      {
+        "span_id": "ef95b6f9-afcc-40b5-9192-fde37d1f54a6",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0000732712-26-000007",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "dfb1a65b-7dfd-468b-9b4a-85abf87ffc6d",
+        "description": "현금성 자산",
+        "accession": "0000732712-26-000007",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "cb9f85e5-ecb3-469c-93af-915326327c09",
+        "description": "대차대조표 유동성 분류 태그 (비교용)",
+        "accession": "0000732712-26-000007",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "73f7e06f-9693-4a63-81c5-b9355cb0aeba",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000732712-26-000007",
+        "source": "full_text"
+      },
+      {
+        "span_id": "59dd3918-80a9-4bee-8311-1a8acf83ad82",
+        "description": "반증 탐색: 10-Q 2026-10-29 신용시설 가용액 재확인",
+        "accession": "0000732712-26-000052",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=17,267.0, 현금=19,048.0 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 1건 발견: 'Verizon revolving credit facility'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "73f7e06f-9693-4a63-81c5-b9355cb0aeba"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: Total long-term debt, including current maturities (Verizon Communications Inc., the registrant)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "check_constraints",
+        "description": "만기 스케줄 태그(1년 내 계약상 상환 원금)=17,267,000,000.0와 대차대조표 유동성 분류 태그=18,618,000,000.0가 7.3% 차이 — 두 수치는 서로 다른 측정 대상(계약 만기 vs GAAP 유동부채 분류)이므로 만기 스케줄 태그를 D(12개월 상환 의무)로 채택하고 이 불일치를 근거에 남긴다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "initial_solve",
+        "description": "미확인 자원 1건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -1781.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "recompute",
+        "description": "0/1개 자원 반영 후 재계산 — 남은 미확인(Verizon revolving credit facility)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -1781.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "falsify_conclusion",
+        "description": "[비교 불가] '10-Q 2026-10-29' 확인 — 추출값(11,929.0)이 기존 확정값(미확인)과 스케일이 맞지 않아 비교 불가 — 금액 크기로 단위를 추정하지 않음 (기존 잠정 판정 유지, 미검증 표시)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "59dd3918-80a9-4bee-8311-1a8acf83ad82"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: incomplete_evidence_error)",
+        "g_min": null,
+        "g_max": -1781.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 10,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.005622,
+    "pre_g_min": null,
+    "pre_g_max": -1781.0,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "verizon_revolving_credit_facility_0"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -1781.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 4167,
+    "output_tokens": 291,
+    "falsification_status": "incomplete_evidence_error",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "generated_at": "2026-12-11T02:29:21.300501+00:00",
+    "commit": "40b5f82",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0056)"
+  },
+  "company": "VERIZON COMMUNICATIONS INC"
+}

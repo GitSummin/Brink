@@ -1,0 +1,71 @@
+case_id: tupperware_falsify_worsening_confirmed
+issuer: "Tupperware Brands Corp (TUP)"
+market: US
+as_of: "2026-12-05"  # falsify 탐색 시점(원 10-K 접수 이후 충분히 뒤의 "현재")
+tau: 0.0
+task: falsify_conclusion  # RRX의 graph.py와 같은 공통 함수(find_latest_subsequent_filing) 재사용 — 그리드의 Tupperware×falsify_conclusion 칸
+variant_of: tupperware_fy2022_shortfall_confirmed
+label_status: confirmed
+verified_via: real_call  # 실제 EDGAR 조회 + 실제 Q3 2023 10-Q 원문(2026-12-05 작성)
+expected_verdict: shortfall_confirmed  # 반증 탐색이 "반전"이 아니라 "악화 재확인"으로 끝난 real 사례
+expected_g_min: 636.1  # 773.4 - 122.7 - 14.6 (2026-12-06 수정 — 아래 notes 참고. 기존 649.7은 약정분 13.6을 과대 제외한 결과였음)
+expected_g_max: 636.1
+inputs:
+  d_value: 773.4  # XBRL DebtCurrent, 2023-09-30 기준(원 사례 709.8에서 악화)
+  cash_value: 122.7  # XBRL CashAndCashEquivalentsAtCarryingValue
+  resolved:
+    credit_line_availability: 14.6  # 전액(약정 13.6 + 비약정 1.0) — 2026-12-06 수정, 아래 notes 참고
+  unresolved: []
+currency: USD
+unit: 백만 달러
+evidence:
+  - accession: "0001008654-24-000035"
+    form: 10-Q
+    filed_at: "2024-03-29"
+    period_end: "2023-09-30"
+    claim: >
+      같은 날(2024-03-29) Q1/Q2/Q3 2023 10-Q 세 건이 한꺼번에 지연 접수됨
+      (또 다른 distress 신호). 원문: "Current debt and finance lease
+      obligations $773.4 $709.8"(전년 대비 악화). "At September 30, 2023,
+      the Company had $14.6 million of unused lines of credit, including
+      $13.6 million under the committed, secured Amended Credit Agreement,
+      and $1.0 million available under various uncommitted lines around the
+      world." 같은 문서에 "Between May and August 2023, the Company had no
+      availability to borrow further under its Revolver Facility until it
+      entered into the DRA" 명시 — 단, 이 제약 서술 자체는 2023-09-30
+      이전(5~8월) 기간을 가리킨다(아래 notes의 판단 근거 참고).
+notes: >
+  **공통 기능 재사용**: `app.orchestration.falsify.find_latest_subsequent_filing`
+  (RRX의 graph.py가 쓰는 것과 **완전히 동일한 함수**, 발행사별 수정 전혀
+  없음)으로 이 후속 10-Q를 찾았다. `app/orchestration/case_pipeline_tup.py`에
+  `run_tupperware_falsify()`를 추가해 신규 함수 없이 기존
+  `_investigate_credit_line()`(원 사례와 공유)을 그대로 재사용했다.
+
+  **반전이 아니라 악화 재확인**: RRX의 real falsify 사례(판정 유지,
+  범위만 좁아짐)와도, synthetic 반전 사례와도 다른 세 번째 패턴 — 이미
+  부족확정이던 판정이 반증 탐색 후에도 그대로 유지되지만 수치는 더
+  나빠진다(585.9 → 636.1). going-concern 발행사의 real 데이터이기 때문에
+  나온, 이 정답셋에서 가장 현실적인 "반증=확인" 사례다.
+
+  **✅ 수정 완료(2026-12-06) — 과거 notes의 "이후 턴에서 정교화" 지점**:
+  이전 버전은 "no availability to borrow further" 서술을 문서 전체에서
+  날짜 무관하게 찾아 약정분(13.6)을 과대 제외했었다(G=649.7). 그런데 그
+  서술 자체는 "Between May and August 2023"로 유효기간이 명시돼 있고,
+  이 사례의 기준일(2023-09-30)은 8월보다 뒤라 그 기간 밖이다 —
+  `app/orchestration/case_pipeline_tup.py`의 `_is_draw_restricted_at`에
+  유효기간을 anchor_date와 직접 비교하는 로직을 추가해, 이제 약정분
+  13.6도 포함한다(G=773.4-122.7-14.6=**636.1**, 판정은 그대로
+  shortfall_confirmed — 바뀌지 않음). 이 수정은 Tupperware의 두 번째 real
+  시점(T2, `tupperware_q1_2023_unused_lines_confirmed`)을 만들면서
+  "Between May and August 2023"가 **2023-04-01(Q1)에는 적용되지 않는다**
+  는 걸 먼저 발견한 뒤, 같은 로직을 이 사례(2023-09-30, Q3)에도 다시
+  적용해 역으로 발견한 기존 라벨 오류다 — tests/test_case_pipeline_tup.py
+  에 `_is_draw_restricted_at` 자체의 단위 테스트와 이 사례의 회귀 테스트를
+  추가했다.
+
+  **⚠ 개념적 차이**: RRX의 falsify_conclusion은 D·현금을 원 필링 값으로
+  고정하고 리볼버 가용액 하나만 재확인한다. 여기서는 D·현금도 후속
+  필링에서 다시 조회한다(Tupperware의 DebtCurrent는 결산일마다 코베넌트
+  상태로 재분류되는 동적 수치라 고정이 의미 없음). 재사용한 공통 함수는
+  같지만 범위는 RRX보다 넓다 — case_pipeline_tup.py의 run_tupperware_falsify
+  docstring 참고.

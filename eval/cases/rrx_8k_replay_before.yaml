@@ -1,0 +1,26 @@
+case_id: rrx_8k_replay_before
+issuer: RRX
+market: US
+as_of: "2025-11-24"  # 8-K 접수 바로 전날(가상의 재생 시점)
+tau: 0.0
+task: replay_8k
+variant_of: rrx_base_revolver_confirmed
+label_status: confirmed
+verified_via: real_call
+expected_verdict: sufficiency_confirmed
+expected_g_min: -.inf
+expected_g_max: -967.6
+inputs:
+  d_value: 1124.1  # 원 케이스(FY2025 10-K)와 동일하게 고정 — 8-K로 변하지 않음
+  cash_value: 521.7
+  resolved:
+    revolving_facility_availability: 1570.0  # 접수 전(10-Q) 공시
+evidence:
+  - accession: "0000082811-25-000215"
+    form: 10-Q
+    filed_at: "2025-10-30"
+    period_end: "2025-09-30"
+    claim: "리볼버 가용액 $1,570.0 million (원문 직접 공시, 'available borrowing capacity')"
+notes: >
+  D·현금은 비교 전체에서 고정(원 케이스와 동일 10-K 기준) — 리볼버 값만
+  이 변형의 변수. rrx_8k_replay_after_honest/scenario와 함께 삼각 비교.

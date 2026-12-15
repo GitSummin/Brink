@@ -1,0 +1,361 @@
+{
+  "state": {
+    "ticker": "CCL",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "0246b59e-53cb-4fbd-8b27-254c6731342b",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0000815097",
+    "filing_accession": "0000815097-26-000007",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-01-27",
+    "filing_primary_document": "ccl-20251130.htm",
+    "issuer_id": "0000815097",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0000815097-26-000007",
+      "form_label": "10-K",
+      "filed_at": "2026-01-27",
+      "report_date": "2025-11-30",
+      "raw": {
+        "primary_document": "ccl-20251130.htm",
+        "cik": "0000815097"
+      }
+    },
+    "d_value": 2615.0,
+    "cash_value": 1928.0,
+    "cash_period_end": "2025-11-30",
+    "_balance_sheet_value": 2603000000.0,
+    "_maturity_value": 2615000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "multicurrency_revolving_credit_facility_0",
+        "label": "multicurrency revolving credit facility",
+        "resource_type": "revolving",
+        "description": "multicurrency revolving credit facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "multicurrency revolving credit facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'multicurrency revolving credit facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "revolving",
+          "multicurrency",
+          "credit facility"
+        ]
+      },
+      {
+        "name": "export_credit_facilities_1",
+        "label": "export credit facilities",
+        "resource_type": "other",
+        "description": "export credit facilities(other) 가용(미인출) 금액 미확인",
+        "query": "export credit facilities available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'export credit facilities' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "export",
+          "credit",
+          "facilities"
+        ]
+      },
+      {
+        "name": "unsecured_term_loan_facilities_maturing_in_2027_2",
+        "label": "unsecured term loan facilities maturing in 2027",
+        "resource_type": "term_loan",
+        "description": "unsecured term loan facilities maturing in 2027(term_loan) 가용(미인출) 금액 미확인",
+        "query": "unsecured term loan facilities maturing in 2027 available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'unsecured term loan facilities maturing in 2027' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "unsecured",
+          "term loan",
+          "2027"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "확인 안 됨",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 발행 태그(ProceedsFromIssuanceOfLongTermDebt, ProceedsFromLongTermLinesOfCredit, ProceedsFromOtherLongTermDebt) 중 같은 기말일(2025-11-30)·~1년 구간의 사실 없음",
+        "[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 발행: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 상환: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)",
+        "[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "발행",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기타 조정",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.0076939999999999995
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "bc787143-a21a-4745-97d2-675070b02248",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0000815097-26-000007",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "67b1dbf3-13a6-4f21-81e8-d9b0ce66f76e",
+        "description": "현금성 자산",
+        "accession": "0000815097-26-000007",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "4d771d30-de60-48e1-b990-a7240978520c",
+        "description": "대차대조표 유동성 분류 태그 (비교용)",
+        "accession": "0000815097-26-000007",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "22242b5d-5348-4e6d-9a27-448138774dff",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000815097-26-000007",
+        "source": "full_text"
+      },
+      {
+        "span_id": "a1edf3ff-ac19-4d32-9638-3419449953b6",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000815097-26-000007",
+        "source": "full_text"
+      },
+      {
+        "span_id": "b22f2912-4d6c-47ee-bb71-0546a8253d14",
+        "description": "multicurrency revolving credit facility 가용액 (원문)",
+        "accession": "0000815097-26-000007",
+        "source": "full_text"
+      },
+      {
+        "span_id": "2e9df60c-9d03-478b-ad3a-951785ecc6d2",
+        "description": "multicurrency revolving credit facility 가용액 (원문)",
+        "accession": "0000815097-26-000007",
+        "source": "full_text"
+      },
+      {
+        "span_id": "1ca84482-9afe-465a-9d6b-3b560cc64d0e",
+        "description": "반증 탐색: 10-Q 2026-09-29 신용시설 가용액 재확인",
+        "accession": "0000815097-26-000107",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=2,615.0, 현금=1,928.0 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 3건 발견: 'multicurrency revolving credit facility', 'export credit facilities', 'unsecured term loan facilities maturing in 2027'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "22242b5d-5348-4e6d-9a27-448138774dff",
+          "a1edf3ff-ac19-4d32-9638-3419449953b6"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 확인 안 됨",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 3건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 687.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] 'multicurrency revolving credit facility' 선택 — 세 후보 중 과거 이력상 판정을 뒤집을 확률이 가장 높고(91%, 126건 중 115건) 평균 조사 비용도 가장 낮은($0.0049) revolving 유형입니다. 참고 지표 π(뒤집음 비율/비용)=184.4로 다른 후보(export_credit_facilities_1: π=0.0, unsecured_term_loan...2: π=0.0)보다 압도적으로 높아 비용 대비 판정 반전 가능성이 가장 큽니다. 또한 해당 발행사의 아키타입('다중시설혼재형')도 92%의 높은 반전율을 보이는데, revolving facility의 가용(미인출) 금액은 현재 미결 상태인 부족액 범위([-inf, 687.0])를 직접적으로 줄이거나 확정시킬 수 있는 핵심 유동성 변수이므로 우선 조사할 가치가 가장 큽니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[근거검증 통과] 'multicurrency revolving credit facility' 원문 근거로 가용액 4,500.0 (원문 '$4.5 billion' 리터럴을 추출값이 10억 단위 그대로 반환한 것으로 판단해 ×1000 보정, 보정 전 4.5) 확인 (신뢰도 0.95)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "b22f2912-4d6c-47ee-bb71-0546a8253d14",
+          "2e9df60c-9d03-478b-ad3a-951785ecc6d2"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "recompute",
+        "description": "1/3개 자원 반영 후 재계산 — 남은 미확인(export credit facilities, unsecured term loan facilities maturing in 2027)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -3813.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "falsify_conclusion",
+        "description": "[참고] '10-Q 2026-09-29'에 신규 차입·코베넌트 관련 서술이 있음 — 금액은 자동 산출하지 않으며 판정에도 반영하지 않음(검토 힌트)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "32c3f5dc-f157-4a89-83ab-cfdc076f0e1f"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": null,
+        "g_max": -3813.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 14,
+    "llm_calls_used": 5,
+    "cost_usd_used": 0.045755,
+    "pre_g_min": null,
+    "pre_g_max": 687.0,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [
+      "export_credit_facilities_1",
+      "unsecured_term_loan_facilities_maturing_in_2027_2"
+    ],
+    "investigated_names": [
+      "multicurrency_revolving_credit_facility_0"
+    ],
+    "resolved_resources": {
+      "multicurrency_revolving_credit_facility_0": 4500.0
+    },
+    "resolved_spans": {
+      "multicurrency_revolving_credit_facility_0": "b22f2912-4d6c-47ee-bb71-0546a8253d14"
+    },
+    "resolved_resource_sources": {
+      "multicurrency_revolving_credit_facility_0": {
+        "accession": "0000815097-26-000007",
+        "as_of": "2026-01-27",
+        "period_end": "2025-11-30",
+        "primary_document": "ccl-20251130.htm"
+      }
+    },
+    "rank_round": 1,
+    "current_unknown_name": "multicurrency_revolving_credit_facility_0",
+    "current_unknown_reason": "세 후보 중 과거 이력상 판정을 뒤집을 확률이 가장 높고(91%, 126건 중 115건) 평균 조사 비용도 가장 낮은($0.0049) revolving 유형입니다. 참고 지표 π(뒤집음 비율/비용)=184.4로 다른 후보(export_credit_facilities_1: π=0.0, unsecured_term_loan...2: π=0.0)보다 압도적으로 높아 비용 대비 판정 반전 가능성이 가장 큽니다. 또한 해당 발행사의 아키타입('다중시설혼재형')도 92%의 높은 반전율을 보이는데, revolving facility의 가용(미인출) 금액은 현재 미결 상태인 부족액 범위([-inf, 687.0])를 직접적으로 줄이거나 확정시킬 수 있는 핵심 유동성 변수이므로 우선 조사할 가치가 가장 큽니다.",
+    "round_start_tool_calls_used": 7,
+    "round_start_llm_calls_used": 1,
+    "round_start_cost_usd_used": 0.003626,
+    "ready_for_recompute": true,
+    "final_g_min": null,
+    "final_g_max": -3813.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 11005,
+    "output_tokens": 1001,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T15:58:51.605868+00:00",
+    "commit": "c4049ec",
+    "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+  },
+  "company": "Carnival Corp Ltd."
+}

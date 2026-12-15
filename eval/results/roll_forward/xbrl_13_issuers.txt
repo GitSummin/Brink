@@ -1,0 +1,102 @@
+=== RRX ===
+classification=match epsilon=40400000.0 pct=0.007402385620316251
+reasons=[]
+  LongTermDebtNoncurrent: value=4764600000.0 period_end=2025-12-31 period_start=None accession=0000082811-26-000054
+  LongTermDebtCurrent: value=24100000.0 period_end=2025-12-31 period_start=None accession=0000082811-26-000054
+  LongTermDebtNoncurrent(기초): value=5452700000.0 period_end=2024-12-31 period_start=None accession=0000082811-26-000054
+  LongTermDebtCurrent(기초): value=5000000.0 period_end=2024-12-31 period_start=None accession=0000082811-26-000054
+  ProceedsFromLongTermLinesOfCredit: value=1514500000.0 period_end=2025-12-31 period_start=2025-01-01 accession=0000082811-26-000054
+  RepaymentsOfLongTermLinesOfCredit: value=1554500000.0 period_end=2025-12-31 period_start=2025-01-01 accession=0000082811-26-000054
+  RepaymentsOfOtherLongTermDebt: value=669400000.0 period_end=2025-12-31 period_start=2025-01-01 accession=0000082811-26-000054
+=== DUK ===
+classification=match epsilon=284000000.0 pct=0.0035196866983107982
+reasons=[]
+  LongTermDebtNoncurrent: value=80108000000.0 period_end=2025-12-31 period_start=None accession=0001326160-26-000014
+  LongTermDebtCurrent: value=7104000000.0 period_end=2025-12-31 period_start=None accession=0001326160-26-000014
+  LongTermDebtNoncurrent(기초): value=76340000000.0 period_end=2024-12-31 period_start=None accession=0001326160-26-000014
+  LongTermDebtCurrent(기초): value=4349000000.0 period_end=2024-12-31 period_start=None accession=0001326160-26-000014
+  ProceedsFromIssuanceOfLongTermDebt: value=11891000000.0 period_end=2025-12-31 period_start=2025-01-01 accession=0001326160-26-000014
+  RepaymentsOfLongTermDebt: value=5652000000.0 period_end=2025-12-31 period_start=2025-01-01 accession=0001326160-26-000014
+=== CHTR ===
+classification=match epsilon=135000000.0 pct=0.0014371945961483186
+reasons=[]
+  LongTermDebtNoncurrent: value=94006000000.0 period_end=2025-12-31 period_start=None accession=0001091667-26-000017
+  LongTermDebtCurrent: value=750000000.0 period_end=2025-12-31 period_start=None accession=0001091667-26-000017
+  LongTermDebtNoncurrent(기초): value=92134000000.0 period_end=2024-12-31 period_start=None accession=0001091667-26-000017
+  LongTermDebtCurrent(기초): value=1799000000.0 period_end=2024-12-31 period_start=None accession=0001091667-26-000017
+  ProceedsFromIssuanceOfLongTermDebt: value=15485000000.0 period_end=2025-12-31 period_start=2025-01-01 accession=0001091667-26-000017
+  RepaymentsOfLongTermDebt: value=14797000000.0 period_end=2025-12-31 period_start=2025-01-01 accession=0001091667-26-000017
+=== PFE ===
+classification=match epsilon=565000000.0 pct=0.009239272632129775
+reasons=[]
+  LongTermDebtNoncurrent: value=61641000000.0 period_end=2025-12-31 period_start=None accession=0000078003-26-000026
+  LongTermDebtCurrent: value=2997000000.0 period_end=2025-12-31 period_start=None accession=0000078003-26-000026
+  LongTermDebtNoncurrent(기초): value=57405000000.0 period_end=2024-12-31 period_start=None accession=0000078003-26-000026
+  LongTermDebtCurrent(기초): value=3747000000.0 period_end=2024-12-31 period_start=None accession=0000078003-26-000026
+  ProceedsFromIssuanceOfLongTermDebt: value=9678000000.0 period_end=2025-12-31 period_start=2025-01-01 accession=0000078003-26-000026
+  RepaymentsOfLongTermDebt: value=6757000000.0 period_end=2025-12-31 period_start=2025-01-01 accession=0000078003-26-000026
+=== WMB ===
+classification=verification_impossible epsilon=None pct=None
+reasons=['기말 총부채(= LongTermDebtNoncurrent + LongTermDebtCurrent) 태그 둘 다 없음', '기말 기준일을 확정할 수 없어 기초 잔액 조회 불가']
+  LongTermDebtNoncurrent: value=None period_end=None period_start=None accession=None
+  LongTermDebtCurrent: value=None period_end=None period_start=None accession=None
+=== NEE ===
+classification=match epsilon=-437000000.0 pct=0.00543221539914974
+reasons=[]
+  LongTermDebtNoncurrent: value=89556000000.0 period_end=2025-12-31 period_start=None accession=0000753308-26-000015
+  LongTermDebtCurrent: value=3500000000.0 period_end=2025-12-31 period_start=None accession=0000753308-26-000015
+  LongTermDebtNoncurrent(기초): value=72385000000.0 period_end=2024-12-31 period_start=None accession=0000753308-26-000015
+  LongTermDebtCurrent(기초): value=8061000000.0 period_end=2024-12-31 period_start=None accession=0000753308-26-000015
+  ProceedsFromIssuanceOfLongTermDebt: value=23394000000.0 period_end=2025-12-31 period_start=2025-01-01 accession=0000753308-26-000015
+  RepaymentsOfLongTermDebt: value=10347000000.0 period_end=2025-12-31 period_start=2025-01-01 accession=0000753308-26-000015
+=== NDSN ===
+classification=match epsilon=15270000.0 pct=0.006924777506944051
+reasons=[]
+  LongTermDebtNoncurrent: value=1681254000.0 period_end=2025-10-31 period_start=None accession=0000072331-25-000144
+  LongTermDebtCurrent: value=315000000.0 period_end=2025-10-31 period_start=None accession=0000072331-25-000144
+  LongTermDebtNoncurrent(기초): value=2101197000.0 period_end=2024-10-31 period_start=None accession=0000072331-25-000144
+  LongTermDebtCurrent(기초): value=103928000.0 period_end=2024-10-31 period_start=None accession=0000072331-25-000144
+  ProceedsFromIssuanceOfLongTermDebt: value=25615000.0 period_end=2025-10-31 period_start=2024-11-01 accession=0000072331-25-000144
+  RepaymentsOfLongTermDebt: value=249756000.0 period_end=2025-10-31 period_start=2024-11-01 accession=0000072331-25-000144
+=== ROP ===
+classification=verification_impossible epsilon=None pct=None
+reasons=['발행 태그(ProceedsFromIssuanceOfLongTermDebt, ProceedsFromLongTermLinesOfCredit, ProceedsFromOtherLongTermDebt) 중 같은 기말일(2025-12-31)·~1년 구간의 사실 없음', '상환 태그(RepaymentsOfLongTermDebt, RepaymentsOfLongTermLinesOfCredit, RepaymentsOfOtherLongTermDebt) 중 같은 기말일(2025-12-31)·~1년 구간의 사실 없음']
+  LongTermDebtNoncurrent: value=8595800000.0 period_end=2025-12-31 period_start=None
+  LongTermDebtCurrent: value=705200000.0 period_end=2025-12-31 period_start=None
+  LongTermDebtNoncurrent(기초): value=6579900000.0 period_end=2024-12-31 period_start=None
+  LongTermDebtCurrent(기초): value=1043100000.0 period_end=2024-12-31 period_start=None
+=== HCA ===
+classification=mismatch epsilon=2185000000.0 pct=0.05700049565648397
+reasons=["참고: ['LongTermDebtNoncurrent']만으로 비교(두 해 모두 동일) — ['LongTermDebtCurrent'] 미보고, 총부채 중 일부만 포함할 수 있음"]
+  LongTermDebtNoncurrent: value=41603000000.0 period_end=2025-12-31 period_start=None
+  LongTermDebtCurrent: value=None period_end=None period_start=None
+  LongTermDebtNoncurrent(기초): value=38333000000.0 period_end=2024-12-31 period_start=None
+  LongTermDebtCurrent(기초): value=None period_end=None period_start=None
+  ProceedsFromIssuanceOfLongTermDebt: value=8474000000.0 period_end=2025-12-31 period_start=2025-01-01
+  RepaymentsOfLongTermDebt: value=7389000000.0 period_end=2025-12-31 period_start=2025-01-01
+=== CCL ===
+classification=verification_impossible epsilon=None pct=None
+reasons=['발행 태그(ProceedsFromIssuanceOfLongTermDebt, ProceedsFromLongTermLinesOfCredit, ProceedsFromOtherLongTermDebt) 중 같은 기말일(2025-11-30)·~1년 구간의 사실 없음']
+  LongTermDebtNoncurrent: value=24037000000.0 period_end=2025-11-30 period_start=None
+  LongTermDebtCurrent: value=2603000000.0 period_end=2025-11-30 period_start=None
+  LongTermDebtNoncurrent(기초): value=25936000000.0 period_end=2024-11-30 period_start=None
+  LongTermDebtCurrent(기초): value=1538000000.0 period_end=2024-11-30 period_start=None
+  RepaymentsOfOtherLongTermDebt: value=12936000000.0 period_end=2025-11-30 period_start=2024-12-01
+=== RCL ===
+classification=verification_impossible epsilon=None pct=None
+reasons=['기말 총부채(= LongTermDebtNoncurrent + LongTermDebtCurrent) 태그 둘 다 없음', '기말 기준일을 확정할 수 없어 기초 잔액 조회 불가']
+  LongTermDebtNoncurrent: value=None period_end=None period_start=None
+  LongTermDebtCurrent: value=None period_end=None period_start=None
+=== NCLH ===
+classification=verification_impossible epsilon=None pct=None
+reasons=['기말 총부채(= LongTermDebtNoncurrent + LongTermDebtCurrent) 태그 둘 다 없음', '기말 기준일을 확정할 수 없어 기초 잔액 조회 불가']
+  LongTermDebtNoncurrent: value=None period_end=None period_start=None
+  LongTermDebtCurrent: value=None period_end=None period_start=None
+=== AAL ===
+classification=verification_impossible epsilon=None pct=None
+reasons=["참고: ['LongTermDebtCurrent']만으로 비교(두 해 모두 동일) — ['LongTermDebtNoncurrent'] 미보고, 총부채 중 일부만 포함할 수 있음", '상환 태그(RepaymentsOfLongTermDebt, RepaymentsOfLongTermLinesOfCredit, RepaymentsOfOtherLongTermDebt) 중 같은 기말일(2025-12-31)·~1년 구간의 사실 없음']
+  LongTermDebtNoncurrent: value=None period_end=None period_start=None
+  LongTermDebtCurrent: value=3641000000.0 period_end=2025-12-31 period_start=None
+  LongTermDebtNoncurrent(기초): value=None period_end=None period_start=None
+  LongTermDebtCurrent(기초): value=5196000000.0 period_end=2024-12-31 period_start=None
+  ProceedsFromIssuanceOfLongTermDebt: value=3773000000.0 period_end=2025-12-31 period_start=2025-01-01

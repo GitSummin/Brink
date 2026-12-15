@@ -1,0 +1,17 @@
+{
+  "_comment": "고정 테스트 응답 — 반증 탐색(판정 유지 경로). Regal Rexnord Q3 2026 10-Q(accession 0000082811-26-000238, filed 2026-11-03) 실제 원문: 'As of September 30, 2026 the Company had no standby letters of credit issued under the 2025 Revolving Facility and $1,231.2 million of available borrowing capacity.' 원래 가용액 1,500.0에서 1,231.2로 감소했지만(실제 인출 발생), 재계산해도 G=1124.1-(521.7+1231.2)=-628.8 <= 0이라 판정은 유지되고 범위만 좁아진다.",
+  "parsed": {
+    "facility_name": "2025 Revolving Facility",
+    "committed_amount": null,
+    "drawn_amount": null,
+    "available_amount": 1231.2,
+    "maturity_date": null,
+    "currency": "USD",
+    "value_status": "disclosed",
+    "confidence": 0.9,
+    "ambiguity": {
+      "is_ambiguous": false,
+      "branches": []
+    }
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "state": {
+    "ticker": "ABBV",
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "case_id": "5faba0f7-465c-4269-8f69-f84c03728400",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0001551152",
+    "filing_accession": "0001551152-26-000008",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-20",
+    "filing_primary_document": "abbv-20251231.htm",
+    "issuer_id": "0001551152",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0001551152-26-000008",
+      "form_label": "10-K",
+      "filed_at": "2026-02-20",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "abbv-20251231.htm",
+        "cik": "0001551152"
+      }
+    },
+    "d_value": 6000.0,
+    "cash_value": 5229.0,
+    "d_tag": "LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths",
+    "d_value_anchor": 6000.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": 6000000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "3_0_billion_five_year_revolving_credit_facility_maturity_january_2030_0",
+        "label": "$3.0 billion five-year revolving credit facility (maturity January 2030)",
+        "resource_type": "revolving",
+        "description": "$3.0 billion five-year revolving credit facility (maturity January 2030)(revolving) 가용(미인출) 금액 미확인",
+        "query": "$3.0 billion five-year revolving credit facility (maturity January 2030) available borrowing capacity undrawn",
+        "required_data": "최신 10-Q '$3.0 billion five-year revolving credit facility (maturity January 2030)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "revolving",
+          "credit facility",
+          "2030"
+        ]
+      },
+      {
+        "name": "5_0_billion_five_year_revolving_credit_facility_maturity_march_2028_1",
+        "label": "$5.0 billion five-year revolving credit facility (maturity March 2028)",
+        "resource_type": "revolving",
+        "description": "$5.0 billion five-year revolving credit facility (maturity March 2028)(revolving) 가용(미인출) 금액 미확인",
+        "query": "$5.0 billion five-year revolving credit facility (maturity March 2028) available borrowing capacity undrawn",
+        "required_data": "최신 10-Q '$5.0 billion five-year revolving credit facility (maturity March 2028)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "revolving",
+          "credit facility",
+          "2028"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "확인 안 됨",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 기말 총부채(= LongTermDebtNoncurrent + LongTermDebtCurrent) 태그 둘 다 없음",
+        "[XBRL] 기말 기준일을 확정할 수 없어 기초 잔액 조회 불가",
+        "[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 발행: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 상환: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)",
+        "[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0001551152-26-000008"
+        },
+        {
+          "label": "발행",
+          "value": null,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0001551152-26-000008"
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0001551152-26-000008"
+        },
+        {
+          "label": "기타 조정",
+          "value": null,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0001551152-26-000008"
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0001551152-26-000008"
+        }
+      ],
+      "materiality_applied": false,
+      "flag": null,
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.013472000000000001
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "d3437f49-e215-409a-ae1e-96316a622354",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0001551152-26-000008",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "6d80e9e1-8a18-4bce-af8d-8cba5286222b",
+        "description": "현금성 자산",
+        "accession": "0001551152-26-000008",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "344f24a0-6eba-4084-a530-10b97b7a1681",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001551152-26-000008",
+        "source": "full_text"
+      },
+      {
+        "span_id": "5a4e477d-88ff-471c-abf1-e2770d0d49e4",
+        "description": "$5.0 billion five-year revolving credit facility (maturity March 2028) 가용액 (원문)",
+        "accession": "0001551152-26-000008",
+        "source": "full_text"
+      },
+      {
+        "span_id": "dbbde89f-8e3e-4b76-ac23-ebaedd2eddfa",
+        "description": "$5.0 billion five-year revolving credit facility (maturity March 2028) 가용액 (원문)",
+        "accession": "0001551152-26-000008",
+        "source": "full_text"
+      },
+      {
+        "span_id": "62a7d43f-ba90-45e3-a751-3308bb03a7fd",
+        "description": "$5.0 billion five-year revolving credit facility (maturity March 2028) 가용액 (원문)",
+        "accession": "0001551152-26-000008",
+        "source": "full_text"
+      },
+      {
+        "span_id": "5a0e434b-5c47-493b-abd3-48bff9ca7ef8",
+        "description": "$5.0 billion five-year revolving credit facility (maturity March 2028) 가용액 (원문)",
+        "accession": "0001551152-26-000008",
+        "source": "full_text"
+      },
+      {
+        "span_id": "2b57d2a8-13fc-47b3-b793-37ea784603ac",
+        "description": "$3.0 billion five-year revolving credit facility (maturity January 2030) 가용액 (원문)",
+        "accession": "0001551152-26-000008",
+        "source": "full_text"
+      },
+      {
+        "span_id": "d8ee0845-2e4f-4c09-8212-b10f3aa4645d",
+        "description": "$3.0 billion five-year revolving credit facility (maturity January 2030) 가용액 (원문)",
+        "accession": "0001551152-26-000008",
+        "source": "full_text"
+      },
+      {
+        "span_id": "a71b9d62-b991-4129-a9c3-e9316da27354",
+        "description": "$3.0 billion five-year revolving credit facility (maturity January 2030) 가용액 (원문)",
+        "accession": "0001551152-26-000008",
+        "source": "full_text"
+      },
+      {
+        "span_id": "10875d0c-352f-45f6-8ee4-5b8b7b2f38f3",
+        "description": "$3.0 billion five-year revolving credit facility (maturity January 2030) 가용액 (원문)",
+        "accession": "0001551152-26-000008",
+        "source": "full_text"
+      },
+      {
+        "span_id": "f344f88e-0bf6-41d5-913d-7ff05a2fa332",
+        "description": "반증 탐색: 10-Q 2026-11-03 신용시설 가용액 재확인",
+        "accession": "0001551152-26-000037",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=6,000.0, 현금=5,229.0 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 2건 발견: '$3.0 billion five-year revolving credit facility (maturity January 2030)', '$5.0 billion five-year revolving credit facility (maturity March 2028)'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "344f24a0-6eba-4084-a530-10b97b7a1681"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 확인 안 됨",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 2건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 771.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] '$5.0 billion five-year revolving credit facility (maturity March 2028)' 선택 — 두 후보 모두 동일한 'revolving' 유형으로 과거 이력상 뒤집을 확률(64%)과 평균 비용($0.0227)이 동일해 π지표(28.3)로는 우열이 없다. 그러나 두 시설 중 한도가 더 큰 $5.0 billion revolving credit facility가 가용(미인출) 금액의 절대 규모가 클 가능성이 높아, 이 금액이 확인될 경우 현재 부족액 범위([-inf, 771.0])를 임계값 τ=0.0 아래로 밀어내 판정을 반전시킬 잠재력이 더 크다. 즉, 동일한 조사 비용·반전 확률 구조에서는 가용금액의 기대 효과 크기가 더 큰 변수를 우선 조사하는 것이 합리적이므로, $5.0 billion 시설의 가용 금액을 먼저 확인한다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 프롬프트 주입 의심] '$5.0 billion five-year revolving credit facility (maturity March 2028)' 추출값 5,000.0이 원문 스팬에서 확인되지 않아 거부 — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "5a4e477d-88ff-471c-abf1-e2770d0d49e4",
+          "dbbde89f-8e3e-4b76-ac23-ebaedd2eddfa",
+          "62a7d43f-ba90-45e3-a751-3308bb03a7fd",
+          "5a0e434b-5c47-493b-abd3-48bff9ca7ef8"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "rank_unknowns",
+        "description": "[라운드 2] '$3.0 billion five-year revolving credit facility (maturity January 2030)' 선택 — 현재 부족액 범위는 [-inf, 771.0]로 τ=0.0을 포함하고 있어 판정이 미결 상태입니다. 유일한 미확인 후보인 30억 달러 리볼빙 크레딧 시설의 가용(미인출) 금액은, 발행사 아키타입('다중시설혼재형', 반전율 40%, 평균비용 $0.0357)보다 더 우수한 세부 이력을 가지고 있습니다: 같은 유형('revolving') 조사 270건 중 173건에서 판정을 뒤집어 64%의 높은 반전율을 보였고, 평균 조사 비용은 $0.0227로 더 낮으며, π(반전율/비용) 지표도 28.2로 매우 높습니다. 즉, 이 변수는 조사 비용 대비 판정을 뒤집을 가능성이 가장 크다고 판단됩니다. 또한 리볼빙 크레딧의 가용 한도는 통상 공시(10-K/10-Q의 부채 주석 또는 유동성 섹션)에서 직접 확인 가능한 정보로, 확인 난이도도 낮습니다. 가용 금액이 확인되면 이를 유동성 자원에 포함시켜 부족액 범위의 상한(771.0)을 낮추거나 음수로 전환시킬 수 있어, τ=0.0 임계값을 기준으로 한 판정(부족 여부)을 반전시킬 가능성이 높습니다. 따라서 이 변수를 최우선으로 조사해야 합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "investigate",
+        "description": "[근거검증 통과] '$3.0 billion five-year revolving credit facility (maturity January 2030)' 원문 근거로 가용액 3,000.0 확인 (신뢰도 0.95)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "2b57d2a8-13fc-47b3-b793-37ea784603ac",
+          "d8ee0845-2e4f-4c09-8212-b10f3aa4645d",
+          "a71b9d62-b991-4129-a9c3-e9316da27354",
+          "10875d0c-352f-45f6-8ee4-5b8b7b2f38f3"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "recompute",
+        "description": "1/2개 자원 반영 후 재계산 — 더 이상 미확인 변수 없음",
+        "g_min": -2229.0,
+        "g_max": -2229.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 10,
+        "stage": "falsify_conclusion",
+        "description": "'10-Q 2026-11-03'이 D 태그(LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths)를 보고하지 않아 상환의무 증가 방향은 대조 불가 — 다른 태그로 대체 비교하지 않음(측정치가 달라짐)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 11,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": -2229.0,
+        "g_max": -2229.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 14,
+    "llm_calls_used": 7,
+    "cost_usd_used": 0.078525,
+    "pre_g_min": null,
+    "pre_g_max": 771.0,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [],
+    "investigated_names": [
+      "5_0_billion_five_year_revolving_credit_facility_maturity_march_2028_1",
+      "3_0_billion_five_year_revolving_credit_facility_maturity_january_2030_0"
+    ],
+    "resolved_resources": {
+      "3_0_billion_five_year_revolving_credit_facility_maturity_january_2030_0": 3000.0
+    },
+    "resolved_spans": {
+      "3_0_billion_five_year_revolving_credit_facility_maturity_january_2030_0": "2b57d2a8-13fc-47b3-b793-37ea784603ac"
+    },
+    "resolved_resource_sources": {
+      "3_0_billion_five_year_revolving_credit_facility_maturity_january_2030_0": {
+        "accession": "0001551152-26-000008",
+        "as_of": "2026-02-20",
+        "period_end": "2025-12-31",
+        "primary_document": "abbv-20251231.htm"
+      }
+    },
+    "rank_round": 2,
+    "current_unknown_name": "3_0_billion_five_year_revolving_credit_facility_maturity_january_2030_0",
+    "current_unknown_reason": "현재 부족액 범위는 [-inf, 771.0]로 τ=0.0을 포함하고 있어 판정이 미결 상태입니다. 유일한 미확인 후보인 30억 달러 리볼빙 크레딧 시설의 가용(미인출) 금액은, 발행사 아키타입('다중시설혼재형', 반전율 40%, 평균비용 $0.0357)보다 더 우수한 세부 이력을 가지고 있습니다: 같은 유형('revolving') 조사 270건 중 173건에서 판정을 뒤집어 64%의 높은 반전율을 보였고, 평균 조사 비용은 $0.0227로 더 낮으며, π(반전율/비용) 지표도 28.2로 매우 높습니다. 즉, 이 변수는 조사 비용 대비 판정을 뒤집을 가능성이 가장 크다고 판단됩니다. 또한 리볼빙 크레딧의 가용 한도는 통상 공시(10-K/10-Q의 부채 주석 또는 유동성 섹션)에서 직접 확인 가능한 정보로, 확인 난이도도 낮습니다. 가용 금액이 확인되면 이를 유동성 자원에 포함시켜 부족액 범위의 상한(771.0)을 낮추거나 음수로 전환시킬 수 있어, τ=0.0 임계값을 기준으로 한 판정(부족 여부)을 반전시킬 가능성이 높습니다. 따라서 이 변수를 최우선으로 조사해야 합니다.",
+    "round_start_tool_calls_used": 9,
+    "round_start_llm_calls_used": 3,
+    "round_start_cost_usd_used": 0.022076,
+    "ready_for_recompute": true,
+    "_route_after_investigate": "rank_unknowns",
+    "final_g_min": -2229.0,
+    "final_g_max": -2229.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 21286,
+    "output_tokens": 1828,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": false,
+    "final_g_min_label": null,
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "generated_at": "2026-12-11T02:28:53.281134+00:00",
+    "commit": "40b5f82",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0785)"
+  },
+  "company": "AbbVie Inc."
+}

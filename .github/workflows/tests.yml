@@ -1,0 +1,55 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+    branches: [main]
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    env:
+      # fixture JSON 로딩이 로케일 코드페이지로 깨지는 걸 이번 프로젝트에서
+      # 두 번 겪었다(cp949) — CI 러너의 기본 로케일과 무관하게 항상 UTF-8로
+      # 고정한다.
+      PYTHONUTF8: "1"
+    steps:
+      # v4/v5는 Node.js 20에서 돌아 Actions 실행마다 deprecation 경고가
+      # 붙는다(빌드 실패는 아니지만 매 실행 주석으로 남는다) — Node.js 24를
+      # 쓰는 현재 메이저로 올린다. 메이저 태그(@v7)로 고정해 패치 릴리스는
+      # 자동으로 따라가게 둔다.
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          pip install -r requirements-retrieval.txt
+
+      # concept_tag_candidates 시드 — 2026-12-14부터 tests/conftest.py가
+      # 세션마다 자기 임시 DB를 만들고 거기에 직접 시드하므로, 테스트
+      # 통과를 위해 이 단계가 꼭 필요하지는 않다. 그래도 남겨 두는 이유는
+      # 이 스크립트 자체가 깨지지 않았는지 확인하는 스모크 체크이기
+      # 때문이다(운영 배포 시에는 여전히 한 번 돌려야 하는 단계다).
+      - name: Smoke-check the concept-tag seed script (idempotent)
+        run: python -m scripts.seed_concept_tags
+
+      # DEFECT_LOG.md §1의 결함 패턴을 기계적으로 점검한다. 같은 유형의
+      # 결함이 반복해서 나왔고(계산해 놓고 화면에 안 붙인 값, 실측과
+      # 어긋난 숫자, 실패할 수 없는 테스트), "다음엔 체크리스트를
+      # 돌리겠다"는 사람이 기억해야 하는 절차라 번번이 건너뛰어졌다.
+      # 여기 두면 건너뛸 수 없다.
+      - name: Audit recurring defect patterns (P1/P4/P5)
+        run: python -m scripts.audit_patterns
+
+      # real_call(과금) + network(외부 서비스 의존, 무과금) 둘 다 제외한다.
+      # 전자만 빼던 때는 47건이 실제 SEC EDGAR를 조회하다 러너에서 실패했다
+      # — SEC가 클라우드 IP·형식적 User-Agent를 차단·제한하기 때문이고,
+      # 코드 문제가 아니라 CI에서 외부 서비스에 의존한 것이 문제였다.
+      # 여기 남는 건 외부 의존이 전혀 없는 결정적 테스트뿐이다.
+      - name: Run tests (hermetic — no external network, no LLM calls)
+        run: pytest tests/ -m "not real_call and not network" -q

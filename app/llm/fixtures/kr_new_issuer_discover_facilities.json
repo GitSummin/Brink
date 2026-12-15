@@ -1,0 +1,13 @@
+{
+  "_comment": "고도화 5단계(한국 비큐레이션 경로 일반화, 2026-12-13) 테스트 전용 — 합성(실제 발행사 아님) 한국어 원문에서 시설 1개를 발견하는 시나리오. facility_name/currency가 실제 LLM 응답을 흉내낸 합성 값.",
+  "parsed": {
+    "facilities": [
+      {
+        "facility_name": "일반대출한도",
+        "facility_type": "revolving",
+        "currency": "KRW",
+        "distinct_keywords": ["일반대출한도", "한도대출"]
+      }
+    ]
+  }
+}

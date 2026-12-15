@@ -1,0 +1,339 @@
+{
+  "state": {
+    "ticker": "CAG",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "0004cc16-3a23-4253-b139-b790c6e4a8b1",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "0000023217",
+    "filing_accession": "0001104659-26-083905",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-07-15",
+    "filing_primary_document": "tmb-20260531x10k.htm",
+    "issuer_id": "0000023217",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0001104659-26-083905",
+      "form_label": "10-K",
+      "filed_at": "2026-07-15",
+      "report_date": "2026-05-31",
+      "raw": {
+        "primary_document": "tmb-20260531x10k.htm",
+        "cik": "0000023217"
+      }
+    },
+    "d_value": 778.8,
+    "cash_value": 218.0,
+    "d_tag": "LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths",
+    "d_value_anchor": 778.8,
+    "cash_period_end": "2026-05-31",
+    "_balance_sheet_value": 778200000.0,
+    "_maturity_value": 778800000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "third_amended_and_restated_revolving_credit_agreement_amended_revolving_credit_agreement_0",
+        "label": "Third Amended and Restated Revolving Credit Agreement (Amended Revolving Credit Agreement)",
+        "resource_type": "revolving",
+        "description": "Third Amended and Restated Revolving Credit Agreement (Amended Revolving Credit Agreement)(revolving) 가용(미인출) 금액 미확인",
+        "query": "Third Amended and Restated Revolving Credit Agreement (Amended Revolving Credit Agreement) available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'Third Amended and Restated Revolving Credit Agreement (Amended Revolving Credit Agreement)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Revolving Credit",
+          "Amended",
+          "Third Amended"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "확인 안 됨",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 발행 태그(ProceedsFromIssuanceOfLongTermDebt, ProceedsFromLongTermLinesOfCredit, ProceedsFromOtherLongTermDebt) 중 같은 기말일(2026-05-31)·~1년 구간의 사실 없음",
+        "[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 발행: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 상환: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)",
+        "[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "발행",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기타 조정",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.015940000000000003
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "d4cc1873-3d3b-419d-b67b-ddbaedb77521",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0001104659-26-083905",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "6dc76a98-4646-4af5-af54-85b629834b56",
+        "description": "현금성 자산",
+        "accession": "0001104659-26-083905",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "622a2a0b-a25e-440f-8182-5328a3e5cdb3",
+        "description": "대차대조표 유동성 분류 태그 (비교용)",
+        "accession": "0001104659-26-083905",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "ef14f7a3-2ad5-425d-9504-419ecd74333e",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001104659-26-083905",
+        "source": "full_text"
+      },
+      {
+        "span_id": "278e8574-b2dc-4559-bb6e-c5ed3a7a593a",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001104659-26-083905",
+        "source": "full_text"
+      },
+      {
+        "span_id": "287e13fa-1d0a-4b8e-aaa7-bab26eba7a04",
+        "description": "Third Amended and Restated Revolving Credit Agreement (Amended Revolving Credit Agreement) 가용액 (원문)",
+        "accession": "0001104659-26-083905",
+        "source": "full_text"
+      },
+      {
+        "span_id": "d3982464-070c-4fd7-b618-d6156d689189",
+        "description": "Third Amended and Restated Revolving Credit Agreement (Amended Revolving Credit Agreement) 가용액 (원문)",
+        "accession": "0001104659-26-083905",
+        "source": "full_text"
+      },
+      {
+        "span_id": "7a9fb6d7-91b0-464f-b958-4ae3fa48cfcc",
+        "description": "Third Amended and Restated Revolving Credit Agreement (Amended Revolving Credit Agreement) 가용액 (원문)",
+        "accession": "0001104659-26-083905",
+        "source": "full_text"
+      },
+      {
+        "span_id": "4bf03c08-18ed-4dd8-b440-8020bc6b42a0",
+        "description": "반증 탐색: 10-Q 2026-09-30 신용시설 가용액 재확인",
+        "accession": "0001104659-26-112354",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=778.8, 현금=218.0 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 1건 발견: 'Third Amended and Restated Revolving Credit Agreement (Amended Revolving Credit Agreement)'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "ef14f7a3-2ad5-425d-9504-419ecd74333e",
+          "278e8574-b2dc-4559-bb6e-c5ed3a7a593a"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 확인 안 됨",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 1건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 560.8,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] 'Third Amended and Restated Revolving Credit Agreement (Amended Revolving Credit Agreement)' 선택 — 현재 부족액 범위는 [-inf, 560.8]로 임계값 τ=0.0을 상회하는 구간을 포함하고 있어 판정이 미결 상태입니다. 이 미확인 변수인 리볼빙 신용계약의 가용(미인출) 금액은 확인될 경우 유동성 공급원으로 직접 반영되어 부족액 범위를 즉시 축소시킬 수 있는 핵심 변수입니다.\n\n또한 과거 조사 이력을 보면 'revolving' 유형 자원은 232건 중 169건(73%)에서 판정을 뒤집었고, 평균 비용은 $0.0199로 매우 낮으며, 참고 지표 π(뒤집음 비율/평균비용)=36.6으로 다른 어떤 후보(발행사 아키타입 자체의 π≈31%/0.0323≈9.6)보다 압도적으로 높습니다. 즉, 조사 비용 대비 판정 반전 가능성이 가장 높은 변수입니다.\n\n공시상 리볼빙 신용계약의 가용 한도 및 차입 여력은 통상 신용약정서나 유동성 섹션에 명시적으로 기재되어 확인이 용이하며, 평균 호출 횟수(2.7회)도 낮아 조사 비용이 작습니다. 따라서 이 변수를 최우선으로 조사하는 것이 합리적입니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[근거검증 통과] 'Third Amended and Restated Revolving Credit Agreement (Amended Revolving Credit Agreement)' 원문 근거로 가용액 2,000.0 확인 (신뢰도 0.95)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "287e13fa-1d0a-4b8e-aaa7-bab26eba7a04",
+          "d3982464-070c-4fd7-b618-d6156d689189",
+          "7a9fb6d7-91b0-464f-b958-4ae3fa48cfcc"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "recompute",
+        "description": "1/1개 자원 반영 후 재계산 — 더 이상 미확인 변수 없음",
+        "g_min": -1439.2,
+        "g_max": -1439.2,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "falsify_conclusion",
+        "description": "'10-Q 2026-09-30'이 D 태그(LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths)를 보고하지 않아 상환의무 증가 방향은 대조 불가 — 다른 태그로 대체 비교하지 않음(측정치가 달라짐)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": -1439.2,
+        "g_max": -1439.2,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 12,
+    "llm_calls_used": 5,
+    "cost_usd_used": 0.048889,
+    "pre_g_min": null,
+    "pre_g_max": 560.8,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [],
+    "investigated_names": [
+      "third_amended_and_restated_revolving_credit_agreement_amended_revolving_credit_agreement_0"
+    ],
+    "resolved_resources": {
+      "third_amended_and_restated_revolving_credit_agreement_amended_revolving_credit_agreement_0": 2000.0
+    },
+    "resolved_spans": {
+      "third_amended_and_restated_revolving_credit_agreement_amended_revolving_credit_agreement_0": "287e13fa-1d0a-4b8e-aaa7-bab26eba7a04"
+    },
+    "resolved_resource_sources": {
+      "third_amended_and_restated_revolving_credit_agreement_amended_revolving_credit_agreement_0": {
+        "accession": "0001104659-26-083905",
+        "as_of": "2026-07-15",
+        "period_end": "2026-05-31",
+        "primary_document": "tmb-20260531x10k.htm"
+      }
+    },
+    "rank_round": 1,
+    "current_unknown_name": "third_amended_and_restated_revolving_credit_agreement_amended_revolving_credit_agreement_0",
+    "current_unknown_reason": "현재 부족액 범위는 [-inf, 560.8]로 임계값 τ=0.0을 상회하는 구간을 포함하고 있어 판정이 미결 상태입니다. 이 미확인 변수인 리볼빙 신용계약의 가용(미인출) 금액은 확인될 경우 유동성 공급원으로 직접 반영되어 부족액 범위를 즉시 축소시킬 수 있는 핵심 변수입니다.\n\n또한 과거 조사 이력을 보면 'revolving' 유형 자원은 232건 중 169건(73%)에서 판정을 뒤집었고, 평균 비용은 $0.0199로 매우 낮으며, 참고 지표 π(뒤집음 비율/평균비용)=36.6으로 다른 어떤 후보(발행사 아키타입 자체의 π≈31%/0.0323≈9.6)보다 압도적으로 높습니다. 즉, 조사 비용 대비 판정 반전 가능성이 가장 높은 변수입니다.\n\n공시상 리볼빙 신용계약의 가용 한도 및 차입 여력은 통상 신용약정서나 유동성 섹션에 명시적으로 기재되어 확인이 용이하며, 평균 호출 횟수(2.7회)도 낮아 조사 비용이 작습니다. 따라서 이 변수를 최우선으로 조사하는 것이 합리적입니다.",
+    "round_start_tool_calls_used": 7,
+    "round_start_llm_calls_used": 1,
+    "round_start_cost_usd_used": 0.003132,
+    "ready_for_recompute": true,
+    "final_g_min": -1439.2,
+    "final_g_max": -1439.2,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 11500,
+    "output_tokens": 1110,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": false,
+    "final_g_min_label": null,
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-10T07:11:36.730880+00:00",
+    "commit": "14502bc",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0489)"
+  },
+  "company": "CONAGRA BRANDS INC."
+}

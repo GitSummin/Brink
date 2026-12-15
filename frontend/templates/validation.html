@@ -1,0 +1,321 @@
+{% extends "base.html" %}
+{% block title %}검증 결과 — Brink{% endblock %}
+{% block extra_head %}
+<style>
+/* 2026-12-11 전면 개편 — /methodology와 같은 서식 체계를 따른다
+   (section-label → section-heading → section-sub, 25/17.5/16px 층위).
+   저장소 경로·내부 운영 수치·한계 서술은 배포 페이지에서 제거하고
+   대시보드로 옮겼다(사용자 지침). */
+
+/* padding 축약형을 쓰면 .wrap의 좌우 28px이 같이 지워진다 — 상하만 지정. */
+.v-section { padding-top: 42px; padding-bottom: 42px; }
+.v-section + .v-section { border-top: 1px solid var(--rule-soft); }
+.v-section:first-of-type { padding-top: 6px; }
+
+/* 제목 층위 — brink-theme.css의 .section-heading은 13px 대문자 라벨이라
+   그대로 두면 h2가 본문보다 작아진다(methodology와 동일한 덮어쓰기). */
+.v-section .section-label {
+  font-size: 13px; font-weight: 800; letter-spacing: .04em;
+  color: var(--brand); margin-bottom: 8px; text-transform: none;
+}
+.v-section .section-heading {
+  font-size: 25px; font-weight: 800; letter-spacing: -.015em;
+  color: var(--text); text-transform: none; margin: 0 0 10px; line-height: 1.3;
+  max-width: 36ch; text-wrap: balance; word-break: keep-all;
+}
+.v-section .section-sub { max-width: 72ch; text-wrap: balance; word-break: keep-all; }
+.sub-heading {
+  font-size: 17.5px; font-weight: 700; color: var(--text);
+  margin: 32px 0 10px; letter-spacing: -.01em;
+}
+
+/* ── ① 판단 방식 전환 차트 ── */
+.stage-tabs { display: flex; gap: 8px; margin: 22px 0 18px; flex-wrap: wrap; }
+.stage-tab {
+  font-family: inherit; font-size: 13.5px; font-weight: 600; padding: 10px 18px; border-radius: 999px;
+  border: 1px solid var(--border-strong); background: transparent; color: var(--text-muted); cursor: pointer;
+  transition: all .15s ease;
+}
+.stage-tab[aria-selected="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
+.stage-tab:hover:not([aria-selected="true"]) { border-color: var(--brand); color: var(--brand); }
+.stage-panel { border: 1px solid var(--border); border-radius: 16px; padding: 26px 28px; background: var(--bg-card); }
+.stage-bar { display: flex; height: 36px; border-radius: 8px; overflow: hidden; border: 1px solid var(--border); }
+.stage-bar-seg { height: 100%; transition: width .3s ease; }
+.stage-bar-seg.ok { background: var(--verdict-ok-fill); }
+.stage-bar-seg.shortfall { background: var(--verdict-shortfall-fill); }
+.stage-bar-seg.pending { background: var(--verdict-pending-fill); }
+.stage-bar-seg.missing { background: var(--verdict-missing-fill); }
+.stage-legend { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 12px; font-size: 13px; }
+.stage-legend .item { display: flex; align-items: center; gap: 7px; color: var(--text-muted); }
+.stage-legend .sw { width: 11px; height: 11px; border-radius: 3px; flex-shrink: 0; }
+.stage-legend .sw.ok { background: var(--verdict-ok-fill); }
+.stage-legend .sw.shortfall { background: var(--verdict-shortfall-fill); }
+.stage-legend .sw.pending { background: var(--verdict-pending-fill); }
+.stage-legend .sw.missing { background: var(--verdict-missing-fill); }
+.stage-legend b { color: var(--text); font-variant-numeric: tabular-nums; }
+.chart-note {
+  font-size: 14px; color: var(--text); margin-top: 18px; padding-top: 18px;
+  border-top: 1px solid var(--rule-soft); line-height: 1.7;
+  max-width: 72ch; word-break: keep-all; text-wrap: balance;
+}
+
+/* ── 전환 결과 카드 ── */
+.transition-callouts { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 22px; }
+.callout { border: 1px solid var(--border); border-radius: 14px; padding: 20px 22px; background: var(--bg-card); }
+.callout .big { font-size: 15.5px; font-weight: 700; margin-bottom: 7px; line-height: 1.45; word-break: keep-all; text-wrap: balance; }
+.callout .sub {
+  font-size: 13px; color: var(--text-muted); line-height: 1.7;
+  word-break: keep-all; text-wrap: balance;
+}
+
+/* ── 보조 수치 칩 ── */
+.stat-chip-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.stat-chip {
+  border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px;
+  font-size: 12.5px; color: var(--text-muted); background: var(--bg-card);
+  word-break: keep-all;
+}
+.stat-chip b { color: var(--text); font-variant-numeric: tabular-nums; }
+
+/* ── 숫자판 ── */
+.stat-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 22px; }
+.stat-cell { background: var(--bg-alt); border-radius: 12px; padding: 18px 18px 16px; }
+.stat-val { font-size: 23px; font-weight: 800; color: var(--text); font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+.stat-val .den { font-size: 15px; font-weight: 700; color: var(--text-muted); }
+.stat-val .unit { font-size: 14px; font-weight: 700; margin-left: 2px; }
+.stat-cap { font-size: 12px; color: var(--text-muted); margin-top: 5px; line-height: 1.55; word-break: keep-all; }
+
+/* ── 측정 표 ── */
+.measured-table { width: 100%; border-collapse: collapse; font-size: 13.5px; margin-top: 18px; }
+.measured-table th, .measured-table td { text-align: left; padding: 12px 10px; border-bottom: 1px solid var(--rule-soft); vertical-align: top; }
+.measured-table th { color: var(--text-muted); font-weight: 600; font-size: 12.5px; }
+.measured-table td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.measured-table td.what { color: var(--text-muted); word-break: keep-all; }
+.frac { font-weight: 700; }
+.frac .den { color: var(--text-muted); font-weight: 400; }
+
+.v-note {
+  margin-top: 18px; padding: 15px 18px; background: var(--bg-alt);
+  border-radius: 10px; font-size: 13px; line-height: 1.75;
+  word-break: keep-all; text-wrap: balance; color: var(--text-muted);
+  /* 배경은 위 카드 줄과 끝을 맞추고(풀폭), 글줄만 76ch로 제한한다.
+     max-width를 박스에 걸면 배경까지 줄어 오른쪽 끝이 어긋나고,
+     풀폭으로 두면 한 줄이 70자를 넘는다 — padding으로 글줄만 민다. */
+  padding-right: max(18px, calc(100% - 76ch - 18px));
+}
+.v-note strong { color: var(--text); }
+.v-source { font-size: 12px; color: var(--text-muted); margin-top: 16px; word-break: keep-all; }
+
+@media (max-width: 980px) { .stat-row { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 860px) {
+  .transition-callouts { grid-template-columns: 1fr; }
+  .stage-tabs { gap: 6px; }
+  .stage-tab { padding: 8px 14px; font-size: 13px; }
+  .measured-table { display: block; overflow-x: auto; }
+}
+@media (max-width: 620px) { .stat-row { grid-template-columns: 1fr; } }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="wrap">
+  <div class="page-head">
+    <h1 class="page-title">판정 품질을 세 단계로 나눠 공개합니다</h1>
+    <p class="page-lede">잘 나온 사례만 고르지 않았습니다. 판단 방식을 바꿔가며 결론이 어떻게 움직이는지,
+    실제로 돌렸을 때 무엇이 확인됐는지, 정답셋 대조는 어디까지 왔는지를 각각 따로 보여드립니다.</p>
+  </div>
+</div>
+
+<!-- ============ 1. 판단 방식에 따른 결론 변화 ============ -->
+<section class="v-section wrap">
+  <div class="section-label">① 판단 방식 비교</div>
+  <h2 class="section-heading">같은 공시를 어떻게 읽느냐로 결론이 바뀝니다</h2>
+  <p class="section-sub">미국 비금융 52개사의 최신 연차보고서를 세 가지 방식으로 각각 판정했습니다.
+  탭을 바꿔가며 충족확정·미결·부족확정 건수가 어떻게 이동하는지 보세요.</p>
+
+  <div class="stage-tabs" role="tablist" aria-label="판단 방식 전환">
+    <button class="stage-tab" role="tab" id="tab-naive" aria-selected="true" aria-controls="panel-stage" data-stage="naive">① 만기−현금 점추정</button>
+    <button class="stage-tab" role="tab" id="tab-xbrl" aria-selected="false" aria-controls="panel-stage" data-stage="xbrl">② 정형 데이터 기반 범위</button>
+    <button class="stage-tab" role="tab" id="tab-text" aria-selected="false" aria-controls="panel-stage" data-stage="text">③ 공시 원문 반영(Brink)</button>
+  </div>
+
+  <div class="stage-panel" id="panel-stage" role="tabpanel">
+    <div class="stage-bar" id="stage-bar" aria-hidden="true"></div>
+    <div class="stage-legend" id="stage-legend"></div>
+    <div class="chart-note" id="stage-note"></div>
+  </div>
+
+  <h3 class="sub-heading">방식을 바꿨을 때 실제로 일어난 일</h3>
+  <div class="transition-callouts">
+    <div class="callout">
+      <div class="big">점추정이 "부족"이라 본 19개사 → 원문 확인 후 부족확정 0개사</div>
+      <div class="sub">그중 17개사는 원문을 확인하자 충족확정으로 바뀌었습니다 —
+      단순 계산의 "부족" 신호가 실제로는 거짓 경보였다는 뜻입니다.
+      남은 2개사는 근거가 불충분해 미결로 남았습니다.</div>
+    </div>
+    <div class="callout">
+      <div class="big">정형 데이터만으로 미결이던 24개사 → 21개사 판정</div>
+      <div class="sub">신용시설 가용액이라는 원문 항목 하나를 확인하는 것만으로
+      21개사의 미결이 풀렸습니다. 나머지 3개사는 원문을 봐도 확정할 수 없어
+      미결로 두었습니다.</div>
+    </div>
+  </div>
+
+  <div class="stat-chip-row">
+    <div class="stat-chip">신용시설 가용액을 정형 데이터로 보고한 곳 <b>3/52개사(6%)</b> — 나머지는 원문을 읽어야 알 수 있습니다</div>
+    <div class="stat-chip">만기 관련 수치가 5% 넘게 어긋난 곳 <b>5/50개사</b></div>
+    <div class="stat-chip">신용시설 중 기업어음 백업 겸용 <b>8건</b> · 12개월 내 만료 <b>4건</b></div>
+  </div>
+  <div class="v-source">근거: 52개사 공시 원본에서 직접 집계(2026-12-07 교차 확인). 이 절은 판단 방식의 차이를 보여주는 비교 자료입니다.</div>
+</section>
+
+<!-- ============ 2. 실제 실행 결과 ============ -->
+<section class="v-section wrap">
+  <div class="section-label">② 실제 실행 결과</div>
+  <h2 class="section-heading">Brink를 실제로 돌려 확인한 것</h2>
+  <p class="section-sub">위 ①이 판단 방식의 비교라면, 아래는 조사·반증 루프를 포함한
+  지금의 Brink를 실제 공시 조회로 실행해 측정한 결과입니다.</p>
+
+  <div class="stat-row">
+    <div class="stat-cell">
+      <div class="stat-val">52<span class="den">/52</span></div>
+      <div class="stat-cap">정형 데이터 기반 판정 재현 — 불일치 0건</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-val">24<span class="den">/24</span></div>
+      <div class="stat-cap">조사로 확정된 근거의 공시 원문 연결</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-val">89<span class="unit">건</span></div>
+      <div class="stat-cap">공통 경로로 저장된 발행사 결과</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-val">18.9<span class="unit">초</span></div>
+      <div class="stat-cap">발행사 한 곳당 소요 시간 중앙값</div>
+    </div>
+  </div>
+
+  <h3 class="sub-heading">52개사 코호트 — 항목별 실측</h3>
+  <table class="measured-table">
+    <thead><tr><th>측정 항목</th><th>범위</th><th>내용</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>정형 데이터 기반 판정 재현</td>
+        <td class="num"><span class="frac">52<span class="den">/52</span></span></td>
+        <td class="what">52개사 전체에서 사전 산출 결과와 불일치 0건</td>
+      </tr>
+      <tr>
+        <td>근거 위치 검색 정확도</td>
+        <td class="num"><span class="frac">8<span class="den">/52</span></span></td>
+        <td class="what">신용시설 문장이 공시 어디에 있는지 찾아내는 성능을 8개사에서 측정</td>
+      </tr>
+      <tr>
+        <td>부채 증감 대사</td>
+        <td class="num"><span class="frac">12<span class="den">/52</span></span></td>
+        <td class="what">기초 부채 + 신규 발행 − 상환이 기말 부채와 맞는지 12개사에서 대조</td>
+      </tr>
+      <tr>
+        <td>전 과정 실행(신용시설 탐색 + 조사)</td>
+        <td class="num"><span class="frac">52<span class="den">/52</span></span></td>
+        <td class="what">충족확정 41 · 부족확정 1(RCL) · 미결 9 · 미실행 1(XOM — 필요한 정형 데이터가 공시에 없음)</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3 class="sub-heading">처음 보는 발행사에도 통하는지</h3>
+  <p class="section-sub">52개사 코호트와 별개로, 한 번도 분석한 적 없는 발행사를
+  신용시설 탐색부터 끝까지 실행해 새 발행사에도 일반화되는지 확인했습니다.
+  지금까지 저장된 공통 경로 결과는 89건(미국 70 · <strong>한국 19</strong>)입니다.</p>
+  <div class="v-note">각 발행사의 판정과 근거는 <a class="text-link" href="/cases">분석 사례</a>에서
+  티커로 직접 조회할 수 있습니다. 확정된 근거는 전부 실제 공시 접수번호를 달고 있어
+  원문을 그 자리에서 열 수 있습니다.</div>
+</section>
+
+<!-- ============ 3. 정답셋 진행 현황 ============ -->
+<section class="v-section wrap">
+  <div class="section-label">③ 정답셋 진행 현황</div>
+  <h2 class="section-heading">사람이 직접 라벨을 붙인 정밀 평가셋</h2>
+  <p class="section-sub">판정이 맞았는지 가리려면 정답이 필요합니다. 세 발행사(Regal Rexnord ·
+  국도화학 · Tupperware)를 각 2개 시점, 6개 과제로 교차해 목표 72건을 설계했고,
+  그중 지금까지 등록된 현황입니다.</p>
+
+  <div class="stat-row">
+    <div class="stat-cell">
+      <div class="stat-val">72<span class="unit">건</span></div>
+      <div class="stat-cap">설계 목표</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-val">33<span class="unit">건</span></div>
+      <div class="stat-cap">지금까지 등록</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-val">26<span class="unit">건</span></div>
+      <div class="stat-cap">그중 실제 공시로 실행</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-val">6<span class="unit">과제</span></div>
+      <div class="stat-cap">초기산출 · 조사 · 반증 · 준부채 · 실사질의 · 공시재생</div>
+    </div>
+  </div>
+
+  <div class="v-note"><strong>등록된 33건의 구성</strong> — 실제 공시를 조회해 실행한 사례 26건,
+  수치는 실제 공시이되 모델 응답을 고정해 재현성을 확보한 사례 5건,
+  경계 조건을 일부러 만든 합성 사례 1건, 두 방식을 교차한 사례 1건입니다.
+  <br>판정 성능의 독립적인 증거로는 위 ②의 공통 경로 실행 결과를 보시는 편이 정확합니다 —
+  이 평가셋은 과제별 동작을 세밀하게 점검하기 위한 것입니다.</div>
+
+  <div class="v-source">근거: 등록된 평가 사례 정의 파일 직접 집계(2026-12-11 기준).</div>
+</section>
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+// 52개사 공시 원본에서 직접 집계(2026-12-07 교차 확인) — 1차 기획서의
+// "19개사 중 원문 확인 후 부족 확정 0개", "미결 24개사 중 21개사 판정"
+// 문장과 정확히 일치함을 재확인했다.
+const COHORT_STAGES = {
+  naive: {
+    label: "① 만기−현금 점추정", counts: {ok: 31, pending: 0, shortfall: 19, missing: 2},
+    note: "신용시설을 전혀 고려하지 않은 단순 계산입니다 — 19개사가 \"부족\"으로 보입니다.",
+  },
+  xbrl: {
+    label: "② 정형 데이터 기반 범위", counts: {ok: 26, pending: 24, shortfall: 0, missing: 2},
+    note: "신용시설 가용액을 정형 데이터로 보고한 곳은 3/52개사(6%)뿐이라, 나머지는 범위만 넓어지고 24개사가 미결로 남습니다.",
+  },
+  text: {
+    label: "③ 공시 원문 반영(Brink)", counts: {ok: 47, pending: 3, shortfall: 0, missing: 2},
+    note: "원문의 신용시설 가용액 문장을 직접 확인해 24개사 중 21개사의 미결을 해소했습니다(3개사는 원문 확인 후에도 미결 유지).",
+  },
+};
+const STAGE_SEG_LABEL = {ok: "충족확정", pending: "미결", shortfall: "부족확정", missing: "입력 부족"};
+
+function renderStage(stageId) {
+  const stage = COHORT_STAGES[stageId];
+  const total = 52;
+  const order = ["ok", "pending", "shortfall", "missing"];
+  const bar = document.getElementById("stage-bar");
+  bar.innerHTML = order.map(k => {
+    const pct = (stage.counts[k] / total * 100).toFixed(1);
+    return stage.counts[k] > 0 ? `<div class="stage-bar-seg ${k}" style="width:${pct}%" title="${STAGE_SEG_LABEL[k]} ${stage.counts[k]}개사"></div>` : "";
+  }).join("");
+  document.getElementById("stage-legend").innerHTML = order.map(k =>
+    `<div class="item"><span class="sw ${k}"></span>${STAGE_SEG_LABEL[k]} <b>${stage.counts[k]}개사</b></div>`
+  ).join("");
+  document.getElementById("stage-note").textContent = stage.note;
+  for (const id of Object.keys(COHORT_STAGES)) {
+    document.getElementById(`tab-${id}`).setAttribute("aria-selected", id === stageId ? "true" : "false");
+  }
+}
+document.querySelectorAll(".stage-tab").forEach(btn => {
+  btn.addEventListener("click", () => renderStage(btn.dataset.stage));
+});
+const stageTabEls = Array.from(document.querySelectorAll(".stage-tab"));
+stageTabEls.forEach((btn, i) => {
+  btn.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight") stageTabEls[(i + 1) % stageTabEls.length].focus();
+    if (e.key === "ArrowLeft") stageTabEls[(i - 1 + stageTabEls.length) % stageTabEls.length].focus();
+  });
+});
+renderStage("naive");
+</script>
+{% endblock %}

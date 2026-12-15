@@ -1,0 +1,353 @@
+{
+  "state": {
+    "ticker": "002380",
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "case_id": "046dcc2d-4137-437b-9f74-215fdbaa48b5",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 28,
+    "max_llm_calls": 22,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "00105271",
+    "filing_accession": "20260309001896",
+    "filing_form": "사업보고서 (2025.12)",
+    "filing_filed_at": "2026-03-09",
+    "issuer_id": "00105271",
+    "market": "kr-dart",
+    "filing_ref": {
+      "id": "20260309001896",
+      "form_label": "사업보고서 (2025.12)",
+      "filed_at": "2026-03-09",
+      "report_date": null,
+      "raw": {
+        "corp_code": "00105271",
+        "corp_name": "케이씨씨",
+        "stock_code": "002380"
+      }
+    },
+    "d_value": 758686.269704,
+    "cash_value": 1193612.441434,
+    "d_tag": "단기차입금",
+    "d_value_anchor": 758686.269704,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": null,
+    "credit_facility_candidates": [
+      {
+        "name": "facility_0",
+        "label": "당좌대출",
+        "resource_type": "other",
+        "description": "당좌대출(other) 가용(미인출) 금액 미확인",
+        "query": "당좌대출 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '당좌대출' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "당좌대출"
+        ]
+      },
+      {
+        "name": "facility_1",
+        "label": "일반대출",
+        "resource_type": "other",
+        "description": "일반대출(other) 가용(미인출) 금액 미확인",
+        "query": "일반대출 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '일반대출' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "일반대출"
+        ]
+      },
+      {
+        "name": "facility_2",
+        "label": "시설대출",
+        "resource_type": "term_loan",
+        "description": "시설대출(term_loan) 가용(미인출) 금액 미확인",
+        "query": "시설대출 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '시설대출' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "시설대출"
+        ]
+      },
+      {
+        "name": "facility_3",
+        "label": "구매카드",
+        "resource_type": "other",
+        "description": "구매카드(other) 가용(미인출) 금액 미확인",
+        "query": "구매카드 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '구매카드' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "구매카드"
+        ]
+      },
+      {
+        "name": "facility_4",
+        "label": "채권할인",
+        "resource_type": "other",
+        "description": "채권할인(other) 가용(미인출) 금액 미확인",
+        "query": "채권할인 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '채권할인' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "채권할인"
+        ]
+      },
+      {
+        "name": "facility_5",
+        "label": "무역금융",
+        "resource_type": "other",
+        "description": "무역금융(other) 가용(미인출) 금액 미확인",
+        "query": "무역금융 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '무역금융' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "무역금융"
+        ]
+      },
+      {
+        "name": "facility_6",
+        "label": "기업어음 인수약정",
+        "resource_type": "commercial_paper_backup",
+        "description": "기업어음 인수약정(commercial_paper_backup) 가용(미인출) 금액 미확인",
+        "query": "기업어음 인수약정 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '기업어음 인수약정' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "기업어음",
+          "인수약정"
+        ]
+      },
+      {
+        "name": "facility_7",
+        "label": "보증",
+        "resource_type": "letter_of_credit",
+        "description": "보증(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "보증 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '보증' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "보증"
+        ]
+      },
+      {
+        "name": "facility_8",
+        "label": "기타",
+        "resource_type": "other",
+        "description": "기타(other) 가용(미인출) 금액 미확인",
+        "query": "기타 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '기타' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "기타"
+        ]
+      },
+      {
+        "name": "facility_9",
+        "label": "인수금융",
+        "resource_type": "other",
+        "description": "인수금융(other) 가용(미인출) 금액 미확인",
+        "query": "인수금융 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '인수금융' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "인수금융"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "장기차입금 합계(유동성 대체분 포함, 사채 제외)",
+      "source": "account_fact",
+      "reasons": [
+        "기초(전기) 비교 금액을 같은 응답에서 찾지 못함(frmtrm_amount 없음)"
+      ],
+      "basis": [
+        {
+          "label": "장기차입금",
+          "value": 840860.895515,
+          "period_end": "2025-12-31",
+          "tag": "장기차입금",
+          "accession": "20260309001896"
+        },
+        {
+          "label": "유동성장기부채",
+          "value": null,
+          "period_end": null,
+          "tag": "유동성장기부채",
+          "accession": null
+        }
+      ],
+      "materiality_applied": false,
+      "flag": null,
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "021dacc0-ad9b-4f77-b8ec-4385065abdf4",
+        "description": "12개월 내 상환 원금 (대차대조표 유동성 분류 태그 — 만기 스케줄 태그 없음)",
+        "accession": "20260309001896",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "47feee85-9094-4b9f-9943-14ba325db157",
+        "description": "현금성 자산",
+        "accession": "20260309001896",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "ea87a0ba-33ff-428c-8ad7-3902153c382c",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "20260309001896",
+        "source": "full_text"
+      },
+      {
+        "span_id": "b6bf0c91-d5f0-457b-baba-b7e6f20aeda9",
+        "description": "반증 탐색: 분기보고서 (2026.09) 2026-11-16 신용시설 가용액 재확인",
+        "accession": "20261116000731",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=758,686.3, 현금=1,193,612.4 — 신용시설 가용액 아직 미확인 (아키타입: 현금풍부형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 10건 발견: '당좌대출', '일반대출', '시설대출', '구매카드', '채권할인', '무역금융', '기업어음 인수약정', '보증', '기타', '인수금융'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "ea87a0ba-33ff-428c-8ad7-3902153c382c"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 장기차입금 합계(유동성 대체분 포함, 사채 제외)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 10건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -434926.17172999994,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "recompute",
+        "description": "0/10개 자원 반영 후 재계산 — 남은 미확인(당좌대출, 일반대출, 시설대출, 구매카드, 채권할인, 무역금융, 기업어음 인수약정, 보증, 기타, 인수금융)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -434926.17172999994,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "falsify_conclusion",
+        "description": "[비교 불가] '분기보고서 (2026.09) 2026-11-16' 확인 — 추출값(35,000.0)이 기존 확정값(미확인)과 스케일이 맞지 않아 비교 불가 — 금액 크기로 단위를 추정하지 않음 (기존 잠정 판정 유지, 미검증 표시)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "b6bf0c91-d5f0-457b-baba-b7e6f20aeda9"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: incomplete_evidence_error)",
+        "g_min": null,
+        "g_max": -434926.17172999994,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 11,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.012949,
+    "pre_g_min": null,
+    "pre_g_max": -434926.17172999994,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "facility_0",
+      "facility_1",
+      "facility_2",
+      "facility_3",
+      "facility_4",
+      "facility_5",
+      "facility_6",
+      "facility_7",
+      "facility_8",
+      "facility_9"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -434926.17172999994,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 5309,
+    "output_tokens": 1528,
+    "falsification_status": "incomplete_evidence_error",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "generated_at": "2026-12-11T01:43:27.410105+00:00",
+    "commit": "51d02df",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0129)"
+  },
+  "company": "케이씨씨"
+}

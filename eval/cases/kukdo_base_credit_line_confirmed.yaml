@@ -1,0 +1,32 @@
+case_id: kukdo_base_credit_line_confirmed
+issuer: "국도화학 (KukDo Chemical, 007690)"
+market: KR
+as_of: "2024-04-01"
+tau: 0.0
+task: investigate
+variant_of: null
+label_status: confirmed
+verified_via: real_call  # 실제 OpenDART 호출 + 실제 원문으로 검증 완료
+expected_verdict: sufficiency_confirmed
+expected_g_min: -.inf
+expected_g_max: -113004.5
+inputs:
+  d_value: 22360.188829  # 유동성장기부채, 구조화 재무제표(원 단위 -> 백만원)
+  cash_value: 44664.702089  # 현금및현금성자산
+  resolved:
+    credit_line_availability: 90700.0  # 원화대출한도 153,200,000 - 62,500,000(천원), 코드 계산
+currency: KRW
+unit: 백만원
+evidence:
+  - accession: "20240307000864"
+    form: "사업보고서"
+    filed_at: "2024-03-07"
+    period_end: "2023-12-31"
+    claim: >
+      유동성장기부채=22,360,188,829원, 현금및현금성자산=44,664,702,089원
+      (구조화 재무제표 API) + 원화대출한도 약정한도 153,200,000천원 중
+      사용액 62,500,000천원(주석 원문, 코드가 직접 차액 계산)
+notes: >
+  현금만으로 이미 D를 덮어 신용한도 조사 전에도 확정(pre_g_max=-22,304.5,
+  kukdo_base_pre_investigation 참고) — 그래도 끝까지 조사해 체인 연결을
+  증명(case_pipeline_kr.py 설계 메모 참고).

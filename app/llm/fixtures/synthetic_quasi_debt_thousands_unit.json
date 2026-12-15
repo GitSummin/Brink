@@ -1,0 +1,17 @@
+{
+  "_comment": "고정 테스트 응답 — 단위 정규화 회귀용(sweep_debt_like, D-170). 실제 Flowserve FY2025 10-K(0000030625-26-000003)를 본뜬 값: 공급망금융 잔액이 천 단위 표에 '8,097'로 적혀 있고, 모델은 발췌문에 적힌 숫자를 그대로(=8097.0) 돌려준다. 파이프라인 기준 단위는 백만 달러이므로 코드가 1000으로 나눠 8.097로 만들어야 한다 — 실제 XBRL SupplierFinanceProgramObligation=8,097,000과 일치.",
+  "parsed": {
+    "program_name": "Supplier Finance Programs",
+    "outstanding_balance": 8097.0,
+    "currency": "USD",
+    "balance_sheet_classification": "accounts_payable",
+    "due_within_12_months": true,
+    "overlaps_with_reported_debt": false,
+    "value_status": "disclosed",
+    "confidence": 0.92,
+    "ambiguity": {
+      "is_ambiguous": false,
+      "branches": []
+    }
+  }
+}

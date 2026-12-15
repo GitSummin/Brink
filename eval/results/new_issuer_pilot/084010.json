@@ -1,0 +1,330 @@
+{
+  "state": {
+    "ticker": "084010",
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "case_id": "87f1728c-e16f-4575-93ac-9ed17ec1800b",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 22,
+    "max_llm_calls": 16,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "00113225",
+    "filing_accession": "20260318000780",
+    "filing_form": "사업보고서 (2025.12)",
+    "filing_filed_at": "2026-03-18",
+    "issuer_id": "00113225",
+    "market": "kr-dart",
+    "filing_ref": {
+      "id": "20260318000780",
+      "form_label": "사업보고서 (2025.12)",
+      "filed_at": "2026-03-18",
+      "report_date": null,
+      "raw": {
+        "corp_code": "00113225",
+        "corp_name": "대한제강",
+        "stock_code": "084010"
+      }
+    },
+    "d_value": 36256.977441,
+    "cash_value": 161316.171568,
+    "d_tag": "단기차입금",
+    "d_value_anchor": 20404.251597,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": null,
+    "credit_facility_candidates": [
+      {
+        "name": "overdraft_0",
+        "label": "당좌차월 (Overdraft)",
+        "resource_type": "other",
+        "description": "당좌차월 (Overdraft)(other) 가용(미인출) 금액 미확인",
+        "query": "당좌차월 (Overdraft) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '당좌차월 (Overdraft)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "당좌차월",
+          "Overdraft"
+        ]
+      },
+      {
+        "name": "trade_finance_buyer_s_loan_1",
+        "label": "구매자금대출 (Trade Finance / Buyer's Loan)",
+        "resource_type": "other",
+        "description": "구매자금대출 (Trade Finance / Buyer's Loan)(other) 가용(미인출) 금액 미확인",
+        "query": "구매자금대출 (Trade Finance / Buyer's Loan) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '구매자금대출 (Trade Finance / Buyer's Loan)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "구매자금대출",
+          "Buyer's Loan"
+        ]
+      },
+      {
+        "name": "bill_discounting_2",
+        "label": "어음할인 (Bill Discounting)",
+        "resource_type": "other",
+        "description": "어음할인 (Bill Discounting)(other) 가용(미인출) 금액 미확인",
+        "query": "어음할인 (Bill Discounting) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '어음할인 (Bill Discounting)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "어음할인",
+          "Bill Discount"
+        ]
+      },
+      {
+        "name": "accounts_receivable_backed_loan_3",
+        "label": "외상매출금담보대출 (Accounts Receivable-Backed Loan)",
+        "resource_type": "accounts_receivable_securitization",
+        "description": "외상매출금담보대출 (Accounts Receivable-Backed Loan)(accounts_receivable_securitization) 가용(미인출) 금액 미확인",
+        "query": "외상매출금담보대출 (Accounts Receivable-Backed Loan) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '외상매출금담보대출 (Accounts Receivable-Backed Loan)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "외상매출금담보대출",
+          "AR-Backed Loan"
+        ]
+      },
+      {
+        "name": "general_revolving_loan_4",
+        "label": "일반회전대출 (General Revolving Loan)",
+        "resource_type": "revolving",
+        "description": "일반회전대출 (General Revolving Loan)(revolving) 가용(미인출) 금액 미확인",
+        "query": "일반회전대출 (General Revolving Loan) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '일반회전대출 (General Revolving Loan)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "일반회전대출",
+          "General Revolving"
+        ]
+      },
+      {
+        "name": "import_letter_of_credit_5",
+        "label": "수입신용장 (Import Letter of Credit)",
+        "resource_type": "letter_of_credit",
+        "description": "수입신용장 (Import Letter of Credit)(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "수입신용장 (Import Letter of Credit) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '수입신용장 (Import Letter of Credit)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "수입신용장",
+          "Import LC"
+        ]
+      },
+      {
+        "name": "import_financing_loan_6",
+        "label": "수입자금대출 (Import Financing Loan)",
+        "resource_type": "other",
+        "description": "수입자금대출 (Import Financing Loan)(other) 가용(미인출) 금액 미확인",
+        "query": "수입자금대출 (Import Financing Loan) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '수입자금대출 (Import Financing Loan)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "수입자금대출",
+          "Import Loan"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "장기차입금 합계(유동성 대체분 포함, 사채 제외)",
+      "source": "account_fact",
+      "reasons": [
+        "기말 장기차입금·유동성장기부채 계정 둘 다 없음"
+      ],
+      "basis": [
+        {
+          "label": "장기차입금",
+          "value": null,
+          "period_end": null,
+          "tag": "장기차입금",
+          "accession": null
+        },
+        {
+          "label": "유동성장기부채",
+          "value": null,
+          "period_end": null,
+          "tag": "유동성장기부채",
+          "accession": null
+        }
+      ],
+      "materiality_applied": false,
+      "flag": null,
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "3103495a-9cae-41e1-9e0e-a2d078daf317",
+        "description": "12개월 내 상환 원금 (대차대조표 유동성 분류 태그 — 만기 스케줄 태그 없음)",
+        "accession": "20260318000780",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "ed36c643-ccb5-4908-a8b7-8f7688344ee0",
+        "description": "현금성 자산",
+        "accession": "20260318000780",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "352bb5ab-e26e-4750-aa74-417872a5b230",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "20260318000780",
+        "source": "full_text"
+      },
+      {
+        "span_id": "2c1c3670-b4b2-4649-87de-0c5c26c2f85c",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "20260318000780",
+        "source": "full_text"
+      },
+      {
+        "span_id": "ddc463cf-d26c-406a-bca1-bc5fea22e20b",
+        "description": "반증 탐색: 분기보고서 (2026.09) 2026-11-13 신용시설 가용액 재확인",
+        "accession": "20261113000852",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=20,404.3, 현금=161,316.2 — 신용시설 가용액 아직 미확인 (아키타입: 현금풍부형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 7건 발견: '당좌차월 (Overdraft)', '구매자금대출 (Trade Finance / Buyer's Loan)', '어음할인 (Bill Discounting)', '외상매출금담보대출 (Accounts Receivable-Backed Loan)', '일반회전대출 (General Revolving Loan)', '수입신용장 (Import Letter of Credit)', '수입자금대출 (Import Financing Loan)'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "352bb5ab-e26e-4750-aa74-417872a5b230",
+          "2c1c3670-b4b2-4649-87de-0c5c26c2f85c"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 장기차입금 합계(유동성 대체분 포함, 사채 제외)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 7건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -140911.919971,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "recompute",
+        "description": "0/7개 자원 반영 후 재계산 — 남은 미확인(당좌차월 (Overdraft), 구매자금대출 (Trade Finance / Buyer's Loan), 어음할인 (Bill Discounting), 외상매출금담보대출 (Accounts Receivable-Backed Loan), 일반회전대출 (General Revolving Loan), 수입신용장 (Import Letter of Credit), 수입자금대출 (Import Financing Loan))을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -140911.919971,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "falsify_conclusion",
+        "description": "'분기보고서 (2026.09) 2026-11-13'의 동일 태그(단기차입금)로 D 재대조 — 20,404.3 → 36,257.0(증가 15,852.7) 반영해 재계산, 판정 유지",
+        "g_min": null,
+        "g_max": -125059.194127,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [
+          "0097d225-ead2-44de-bf6d-ecaceef22b18"
+        ],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": null,
+        "g_max": -125059.194127,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 13,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.010276,
+    "pre_g_min": null,
+    "pre_g_max": -140911.919971,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "overdraft_0",
+      "trade_finance_buyer_s_loan_1",
+      "bill_discounting_2",
+      "accounts_receivable_backed_loan_3",
+      "general_revolving_loan_4",
+      "import_letter_of_credit_5",
+      "import_financing_loan_6"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -125059.194127,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 6916,
+    "output_tokens": 672,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "generated_at": "2026-12-11T01:54:28.839330+00:00",
+    "commit": "51d02df",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0103)"
+  },
+  "company": "대한제강"
+}

@@ -1,0 +1,552 @@
+{
+  "generated_at": "2026-12-15T16:49:25.035887+00:00",
+  "checked": 91,
+  "candidates": 0,
+  "candidate_tickers": [],
+  "details": [
+    {
+      "ticker": "MSFT",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "XOM",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "ABBV",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "KO",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "ORCL",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "INTC",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "AMGN",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "DIS",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "PEP",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "VZ",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "MCD",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "UNP",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "NEE",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "PFE",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "T",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "BA",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "MO",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "BMY",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "LOW",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "SBUX",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "CVS",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "MAR",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "DUK",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "HCA",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "WMB",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "FCX",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "CMCSA",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "CHTR",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "LUMN",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "KHC",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "DLTR",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "M",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "KSS",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "CCL",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "RCL",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "NCLH",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "AAL",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "UAL",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "DAL",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "HLT",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "OXY",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "DVN",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "KMI",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "VTRS",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "BAX",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "RRX",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "STZ",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-03"
+    },
+    {
+      "ticker": "NWL",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "WHR",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "GT",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "AA",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "CLF",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "NDSN",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-03"
+    },
+    {
+      "ticker": "ROP",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-03"
+    },
+    {
+      "ticker": "002380",
+      "market": "kr-dart",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "002790",
+      "market": "kr-dart",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "004000",
+      "market": "kr-dart",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "004020",
+      "market": "kr-dart",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "004430",
+      "market": "kr-dart",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "004980",
+      "market": "kr-dart",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "008730",
+      "market": "kr-dart",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "009830",
+      "market": "kr-dart",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "010140",
+      "market": "kr-dart",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "011170",
+      "market": "kr-dart",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "011790",
+      "market": "kr-dart",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "014680",
+      "market": "kr-dart",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "014820",
+      "market": "kr-dart",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "069260",
+      "market": "kr-dart",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "084010",
+      "market": "kr-dart",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "091700",
+      "market": "kr-dart",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "093370",
+      "market": "kr-dart",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "103140",
+      "market": "kr-dart",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "161000",
+      "market": "kr-dart",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "ALK",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "AOS",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-03"
+    },
+    {
+      "ticker": "CAG",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "DBD",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-03"
+    },
+    {
+      "ticker": "DOW",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "DTE",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "EQT",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-11"
+    },
+    {
+      "ticker": "FE",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "FLS",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-03"
+    },
+    {
+      "ticker": "KDP",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "LVS",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "MGM",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "PK",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "R",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "SLG",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "TAP",
+      "market": "us-gaap",
+      "status": "up_to_date",
+      "last_considered": "2026-12-10"
+    },
+    {
+      "ticker": "007690",
+      "market": "kr-dart",
+      "status": "skipped_no_reference_date"
+    },
+    {
+      "ticker": "TUP",
+      "market": "us-gaap",
+      "status": "skipped_no_reference_date"
+    }
+  ]
+}

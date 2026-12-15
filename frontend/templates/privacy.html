@@ -1,0 +1,140 @@
+{% extends "base.html" %}
+{% block title %}개인정보 처리방침 — Brink{% endblock %}
+{% block extra_head %}
+<style>
+/* 읽는 문서라 다른 페이지보다 본문 폭을 좁게 잡고, 항목 구분만 또렷하게.
+   제목 층위는 다른 페이지와 동일(36 > 17.5 > 본문). */
+.p-section { padding-top: 34px; padding-bottom: 34px; max-width: 760px; }
+.p-section + .p-section { border-top: 1px solid var(--rule-soft); }
+.p-section:first-of-type { padding-top: 6px; }
+.p-section h2 {
+  font-size: 17.5px; font-weight: 700; color: var(--text);
+  margin: 0 0 12px; letter-spacing: -.01em;
+}
+/* 전부 4줄 이하 짧은 문단이라 balance가 맞다 — pretty는 마지막 줄만
+   손봐서 "…사용하지 않습니다."처럼 꼬리가 짧게 남는 걸 못 고친다. */
+.p-section p, .p-section li {
+  font-size: 14px; color: var(--text-muted); line-height: 1.8;
+  word-break: keep-all; text-wrap: balance;
+}
+.p-section p { margin: 0 0 12px; }
+.p-section ul { margin: 0 0 12px; padding-left: 20px; }
+.p-section li { margin-bottom: 7px; }
+.p-section strong { color: var(--text); font-weight: 700; }
+
+.p-table { width: 100%; border-collapse: collapse; font-size: 13.5px; margin: 6px 0 14px; }
+.p-table th, .p-table td { text-align: left; padding: 11px 10px; border-bottom: 1px solid var(--rule-soft); vertical-align: top; }
+.p-table th { color: var(--text-muted); font-weight: 600; font-size: 12.5px; }
+.p-table td { color: var(--text-muted); word-break: keep-all; }
+.p-table td:first-child { color: var(--text); font-weight: 600; white-space: nowrap; }
+
+.p-callout {
+  background: var(--bg-alt); border-radius: 10px; padding: 16px 18px; margin: 4px 0 14px;
+  font-size: 13.5px; line-height: 1.75; color: var(--text-muted);
+  word-break: keep-all; text-wrap: pretty;
+}
+.p-callout strong { color: var(--text); }
+.p-updated { font-size: 12.5px; color: var(--text-muted); margin-top: 26px; }
+
+@media (max-width: 700px) { .p-table { display: block; overflow-x: auto; } }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="wrap">
+  <div class="page-head">
+    <h1 class="page-title">수집하는 정보와 쓰는 곳</h1>
+    <p class="page-lede">Brink는 서비스 이용에 필요한 최소한의 정보만 수집합니다.
+    아래는 실제로 저장하는 항목과 그 쓰임새를 그대로 적은 것입니다.</p>
+  </div>
+</div>
+
+<section class="p-section wrap">
+  <h2>1. 수집하는 항목</h2>
+  <table class="p-table">
+    <thead><tr><th>항목</th><th>필수 여부</th><th>수집 시점과 목적</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>이메일 주소</td><td>필수</td>
+        <td>회원가입 시 — 계정을 식별하고 로그인하는 데 사용합니다.</td>
+      </tr>
+      <tr>
+        <td>비밀번호</td><td>필수</td>
+        <td>회원가입 시 — <strong>평문으로 저장하지 않습니다.</strong> 되돌릴 수 없는 해시(bcrypt)로만 보관하며, 저장된 값으로 원래 비밀번호를 알아낼 수 없습니다.</td>
+      </tr>
+      <tr>
+        <td>이름</td><td>선택</td>
+        <td>회원가입 시 — 화면에 표시할 호칭으로만 쓰며, 입력하지 않아도 모든 기능을 쓸 수 있습니다.</td>
+      </tr>
+      <tr>
+        <td>분석 실행 기록</td><td>자동</td>
+        <td>분석을 실행할 때 — 조회한 발행사 티커, 기준일, 판정 결과와 근거를 저장해 "내 분석 이력"에서 다시 볼 수 있게 합니다.</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>주민등록번호, 결제 정보, 위치 정보, 연락처는 수집하지 않습니다.
+  광고 식별자나 제3자 분석 도구의 추적 스크립트도 사용하지 않습니다.</p>
+</section>
+
+<section class="p-section wrap">
+  <h2>2. 쿠키 사용</h2>
+  <p>로그인 상태를 유지하기 위해 두 가지 쿠키를 사용합니다. 광고나 이용 행태 분석을 위한 쿠키는 없습니다.</p>
+  <ul>
+    <li><strong>세션 쿠키</strong> — 로그인했다는 사실만 가리키는 임의의 문자열입니다.
+    브라우저 스크립트가 읽을 수 없도록 설정(HttpOnly)되어 있으며, 유효 기간은 <strong>7일</strong>입니다.</li>
+    <li><strong>요청 위조 방지 토큰</strong> — 다른 사이트가 사용자의 로그인 상태를 도용해
+    요청을 보내지 못하게 막는 용도로만 사용합니다.</li>
+  </ul>
+  <p><strong>로그아웃하면 서버에 저장된 세션 기록이 즉시 삭제</strong>되어 해당 쿠키는 그 자리에서 무효가 됩니다.</p>
+</section>
+
+<section class="p-section wrap">
+  <h2>3. 외부로 전송되는 정보</h2>
+  <p>분석을 실행하면 다음 외부 서비스에 요청을 보냅니다. <strong>어느 쪽에도 회원 정보(이메일·이름)는 전달되지 않습니다.</strong></p>
+  <table class="p-table">
+    <thead><tr><th>전송처</th><th>보내는 내용</th></tr></thead>
+    <tbody>
+      <tr><td>미국 증권거래위원회(SEC EDGAR)</td><td>조회할 발행사의 공개 식별자와 공시 문서 요청</td></tr>
+      <tr><td>금융감독원 전자공시(OpenDART)</td><td>조회할 국내 발행사의 공개 식별자와 공시 문서 요청</td></tr>
+      <tr><td>Anthropic (분석 모델)</td><td>공개된 공시 문서에서 발췌한 본문 — 판정 근거를 추출하기 위해 보냅니다</td></tr>
+    </tbody>
+  </table>
+  <p>세 곳 모두 <strong>공개된 공시 자료</strong>를 다루기 위한 요청이며, 그 외의 목적으로
+  이용자 정보를 제3자에게 제공하거나 판매하지 않습니다.</p>
+</section>
+
+<section class="p-section wrap">
+  <h2>4. 보관과 파기</h2>
+  <p>계정 정보와 분석 실행 기록은 <strong>회원 탈퇴 시까지</strong> 보관하며,
+  탈퇴하면 해당 계정의 정보와 분석 기록을 삭제합니다. 세션 기록은 7일이 지나거나
+  로그아웃하면 사라집니다.</p>
+  <p>법령에 따라 별도 보관이 요구되는 항목이 생기는 경우, 그 사실과 기간을
+  이 방침에 명시한 뒤에만 보관합니다.</p>
+</section>
+
+<section class="p-section wrap">
+  <h2>5. 이용자의 권리</h2>
+  <p>언제든지 본인의 정보를 열람·정정·삭제하거나 처리를 거부할 수 있습니다.
+  <a class="text-link" href="/account">내 계정</a>에서 직접 확인할 수 있으며,
+  삭제를 원하실 경우 아래 연락처로 요청해 주시면 처리해 드립니다.</p>
+</section>
+
+<section class="p-section wrap">
+  <h2>6. 안전 조치</h2>
+  <ul>
+    <li>비밀번호는 되돌릴 수 없는 해시로만 저장합니다.</li>
+    <li>세션 식별자는 추측할 수 없는 난수이며, 서버에서 직접 무효화할 수 있습니다.</li>
+    <li>로그인이 필요한 기능은 요청 위조 방지 토큰을 함께 확인합니다.</li>
+  </ul>
+</section>
+
+<section class="p-section wrap">
+  <h2>7. 문의</h2>
+  <p>개인정보 처리에 관한 문의는 아래로 연락해 주세요.</p>
+  <div class="p-callout">
+    <strong>담당</strong> Brink 운영자<br>
+    <strong>이메일</strong> kweon9209@inha.edu
+  </div>
+  <p class="p-updated">시행일 2026년 12월 11일 · 이 방침이 변경되면 변경 내용과 시행일을 이 페이지에 먼저 공지합니다.</p>
+</section>
+{% endblock %}

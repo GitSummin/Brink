@@ -1,0 +1,369 @@
+{
+  "state": {
+    "ticker": "CHTR",
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "case_id": "fa5a5225-bcbb-4d52-b301-6cc9daec9c1b",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "0001091667",
+    "filing_accession": "0001091667-26-000017",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-01-30",
+    "filing_primary_document": "chtr-20251231.htm",
+    "issuer_id": "0001091667",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0001091667-26-000017",
+      "form_label": "10-K",
+      "filed_at": "2026-01-30",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "chtr-20251231.htm",
+        "cik": "0001091667"
+      }
+    },
+    "d_value": 1055.0,
+    "cash_value": 477.0,
+    "d_tag": "LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths",
+    "candidate_upper_bounds": {
+      "eip_financing_facility_0": 2000.0
+    },
+    "d_value_anchor": 1055.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": 750000000.0,
+    "_maturity_value": 1055000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "eip_financing_facility_0",
+        "label": "EIP Financing Facility",
+        "resource_type": "accounts_receivable_securitization",
+        "description": "EIP Financing Facility(accounts_receivable_securitization) 가용(미인출) 금액 미확인",
+        "query": "EIP Financing Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'EIP Financing Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "EIP Financing",
+          "EIP Receivables",
+          "revolving"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "match",
+      "epsilon": 135000000.0,
+      "pct_of_beginning": 0.0014371945961483186,
+      "debt_scope": "장기부채 합계(유동성 대체분 포함)",
+      "source": "xbrl",
+      "reasons": [],
+      "basis": [
+        {
+          "label": "LongTermDebtNoncurrent",
+          "value": 94006000000.0,
+          "period_end": "2025-12-31",
+          "tag": "LongTermDebtNoncurrent",
+          "accession": "0001091667-26-000017"
+        },
+        {
+          "label": "LongTermDebtCurrent",
+          "value": 750000000.0,
+          "period_end": "2025-12-31",
+          "tag": "LongTermDebtCurrent",
+          "accession": "0001091667-26-000017"
+        },
+        {
+          "label": "LongTermDebtNoncurrent(기초)",
+          "value": 92134000000.0,
+          "period_end": "2024-12-31",
+          "tag": "LongTermDebtNoncurrent",
+          "accession": "0001091667-26-000017"
+        },
+        {
+          "label": "LongTermDebtCurrent(기초)",
+          "value": 1799000000.0,
+          "period_end": "2024-12-31",
+          "tag": "LongTermDebtCurrent",
+          "accession": "0001091667-26-000017"
+        },
+        {
+          "label": "ProceedsFromIssuanceOfLongTermDebt",
+          "value": 15485000000.0,
+          "period_end": "2025-12-31",
+          "tag": "ProceedsFromIssuanceOfLongTermDebt",
+          "accession": "0001091667-26-000017"
+        },
+        {
+          "label": "RepaymentsOfLongTermDebt",
+          "value": 14797000000.0,
+          "period_end": "2025-12-31",
+          "tag": "RepaymentsOfLongTermDebt",
+          "accession": "0001091667-26-000017"
+        }
+      ],
+      "materiality_applied": true,
+      "flag": null,
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [
+      "만기 스케줄 태그(1년 내 계약상 상환 원금)=1,055,000,000.0와 대차대조표 유동성 분류 태그=750,000,000.0가 28.9% 차이 — 두 수치는 서로 다른 측정 대상(계약 만기 vs GAAP 유동부채 분류)이므로 만기 스케줄 태그를 D(12개월 상환 의무)로 채택하고 이 불일치를 근거에 남긴다."
+    ],
+    "provenance": [
+      {
+        "span_id": "c40be32c-9638-4da5-b322-6423de7da625",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0001091667-26-000017",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "fccaa2d1-d250-4d8c-a878-c6279045ed87",
+        "description": "현금성 자산",
+        "accession": "0001091667-26-000017",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "fceaaf76-e047-47e5-b8f9-878cbd375799",
+        "description": "대차대조표 유동성 분류 태그 (비교용)",
+        "accession": "0001091667-26-000017",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "12ee34e5-96d0-49e1-9265-ea58362eaf40",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001091667-26-000017",
+        "source": "full_text"
+      },
+      {
+        "span_id": "2e4f0e08-49c6-46b0-a409-814540081686",
+        "description": "EIP Financing Facility 가용액 (원문)",
+        "accession": "0001091667-26-000017",
+        "source": "full_text"
+      },
+      {
+        "span_id": "5f196c63-f033-4d12-be2c-6d7ce28b249f",
+        "description": "EIP Financing Facility 가용액 (원문)",
+        "accession": "0001091667-26-000017",
+        "source": "full_text"
+      },
+      {
+        "span_id": "6d5a8a96-505c-482f-8aa3-db657eba4cdc",
+        "description": "EIP Financing Facility 가용액 (원문)",
+        "accession": "0001091667-26-000017",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=1,055.0, 현금=477.0 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 1건 발견: 'EIP Financing Facility'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "12ee34e5-96d0-49e1-9265-ea58362eaf40"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[일치] 비교 범위: 장기부채 합계(유동성 대체분 포함) (잔차 ε=135,000,000.0, 기초 대비 0.1%)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "check_constraints",
+        "description": "만기 스케줄 태그(1년 내 계약상 상환 원금)=1,055,000,000.0와 대차대조표 유동성 분류 태그=750,000,000.0가 28.9% 차이 — 두 수치는 서로 다른 측정 대상(계약 만기 vs GAAP 유동부채 분류)이므로 만기 스케줄 태그를 D(12개월 상환 의무)로 채택하고 이 불일치를 근거에 남긴다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "initial_solve",
+        "description": "미확인 자원 1건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 578.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] 'EIP Financing Facility' 선택 — 현재 미확인 후보는 eip_financing_facility_0 하나뿐이므로 선택의 여지가 없습니다. 다만 그 가치를 평가하면: 해당 유형(accounts_receivable_securitization)은 과거 13건 조사 중 판정을 뒤집은 사례가 0건(0%)으로 π=0.0에 불과해, 이 변수가 현재의 부족액 범위 [-inf, 578.0]을 τ=0.0 기준으로 반전시킬 가능성은 낮아 보입니다. 반면 발행사 아키타입 자체의 평균 반전률은 25%로 더 높지만, 현재 제시된 유일한 조사 가능 자원이 이 시설 가용액이므로, 비용(평균 $0.0601, 평균 2.1회 호출)이 크지 않은 점을 감안해 이를 확인하여 가용 유동성(현금+미인출 한도)이 D=1,055.0백만 달러를 상회하는지 여부를 검증하는 것이 부족액 판정을 명확히 하는 데 필요한 다음 단계입니다. 특히 현재 상한(578.0)이 양수이므로, 이 시설의 가용 금액이 578.0백만 달러 이상이면 부족액이 음수로 전환되어 판정이 뒤집힐 수 있어 확인 가치가 있습니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 교차검증 불일치] 'EIP Financing Facility' 추출값 600.0에 대한 독립 재검증 불일치 — 발췌문에는 EIP Financing Facility와 관련하여 차입한도(2025년 11월 증액 후 $2.0 billion), 장부가액($1.4 billion, 2024년 $1.1 billion), 담보로 제공된 EIP 채권 잔액($2.2 billion, 2024년 $1.6 billion), 제한현금($121 million, $47 million) 등의 수치만 제시되어 있을 뿐, '가용(미인출) 금액'을 명시적으로 나타내는 수치는 없습니다. 후보값 600.0은 발췌문 어디에도 등장하지 않으며, 단순히 한도($2.0B)에서 장부가액($1.4B)을 빼면 약 $0.6B(=600 million)이 계산될 수 있지만 이는 발췌문에 직접 명시된 값이 아니라 추정치이므로, 이 추출이 발췌문에 의해 직접 뒷받침된다고 보기 어렵습니다. — 미확인으로 유지 (다만 약정한도 2,000.0는 공시로 확인돼 상한으로 반영) — 남은 후보 없음(모두 확인), 근거 부족으로 미결 종료",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "2e4f0e08-49c6-46b0-a409-814540081686",
+          "5f196c63-f033-4d12-be2c-6d7ce28b249f",
+          "6d5a8a96-505c-482f-8aa3-db657eba4cdc"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "draft_dd_question",
+        "description": "'EIP Financing Facility' 손익분기값 578.0 산출 — 실사 질의 1건 작성: 현재 EIP Financing Facility(매출채권 유동화 관련 약정)의 가용(미인출) 금액이 578.0 USD 이상입니까?",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "terminal",
+        "description": "공시된 약정한도를 미확인 자원의 상한으로 반영해 재계산 — 범위 [하한 미확정, 578.0] → [-1,422.0, 578.0], 판정 undetermined → undetermined",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 10,
+        "stage": "terminal",
+        "description": "최종 판정: undetermined (종료 사유: evidence_exhausted, 반증탐색: not_run)",
+        "g_min": -1422.0,
+        "g_max": 578.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 10,
+    "llm_calls_used": 5,
+    "cost_usd_used": 0.056996,
+    "pre_g_min": null,
+    "pre_g_max": 578.0,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [],
+    "investigated_names": [
+      "eip_financing_facility_0"
+    ],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 1,
+    "current_unknown_name": "eip_financing_facility_0",
+    "current_unknown_reason": "현재 미확인 후보는 eip_financing_facility_0 하나뿐이므로 선택의 여지가 없습니다. 다만 그 가치를 평가하면: 해당 유형(accounts_receivable_securitization)은 과거 13건 조사 중 판정을 뒤집은 사례가 0건(0%)으로 π=0.0에 불과해, 이 변수가 현재의 부족액 범위 [-inf, 578.0]을 τ=0.0 기준으로 반전시킬 가능성은 낮아 보입니다. 반면 발행사 아키타입 자체의 평균 반전률은 25%로 더 높지만, 현재 제시된 유일한 조사 가능 자원이 이 시설 가용액이므로, 비용(평균 $0.0601, 평균 2.1회 호출)이 크지 않은 점을 감안해 이를 확인하여 가용 유동성(현금+미인출 한도)이 D=1,055.0백만 달러를 상회하는지 여부를 검증하는 것이 부족액 판정을 명확히 하는 데 필요한 다음 단계입니다. 특히 현재 상한(578.0)이 양수이므로, 이 시설의 가용 금액이 578.0백만 달러 이상이면 부족액이 음수로 전환되어 판정이 뒤집힐 수 있어 확인 가치가 있습니다.",
+    "round_start_tool_calls_used": 7,
+    "round_start_llm_calls_used": 1,
+    "round_start_cost_usd_used": 0.002658,
+    "ready_for_recompute": false,
+    "_route_after_investigate": "draft_dd_question",
+    "dd_question": {
+      "computable": true,
+      "decisive_variable": "eip_financing_facility_0",
+      "decisive_variable_label": "EIP Financing Facility",
+      "question_text": "현재 EIP Financing Facility(매출채권 유동화 관련 약정)의 가용(미인출) 금액이 578.0 USD 이상입니까?",
+      "breakeven_value": 578.0,
+      "if_yes": "가용(미인출) 금액이 손익분기 수치인 578.0 USD 이상인 것으로 확인되어, 해당 조건은 충족 방향으로 확정됩니다. 즉, 차환 위험 관련 유동성 조건이 만족되는 것으로 판정할 수 있습니다.",
+      "if_no": "가용(미인출) 금액이 손익분기 수치인 578.0 USD 미만인 것으로 확인되어, 해당 조건은 미충족 방향으로 판정됩니다. 이 경우 추가적인 유동성 확보 방안 또는 차환 위험에 대한 추가 검토가 필요합니다.",
+      "required_data": [
+        "최신 10-Q 'EIP Financing Facility' 가용액 공시, 또는 발행사 IR 확인 회신"
+      ],
+      "basis": [
+        {
+          "figure": "D (12개월 내 상환 의무)",
+          "value": 1055.0,
+          "as_of": "2026-01-30",
+          "accession": "0001091667-26-000017"
+        },
+        {
+          "figure": "현금성 자산",
+          "value": 477.0,
+          "as_of": "2026-01-30",
+          "accession": "0001091667-26-000017"
+        }
+      ]
+    },
+    "final_g_min": -1422.0,
+    "final_g_max": 578.0,
+    "final_verdict": "undetermined",
+    "terminal_reason": "evidence_exhausted",
+    "model_id": "claude-sonnet-5",
+    "input_tokens": 10234,
+    "output_tokens": 1206,
+    "falsification_status": "not_run",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": false,
+    "final_g_min_label": null,
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "generated_at": "2026-12-11T01:58:36.359765+00:00",
+    "commit": "51d02df",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0570)"
+  },
+  "company": "CHARTER COMMUNICATIONS, INC. /MO/"
+}

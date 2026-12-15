@@ -1,0 +1,312 @@
+{
+  "state": {
+    "ticker": "RRX",
+    "as_of": "2026-12-03",
+    "tau": 0.0,
+    "fixture_plan": {
+      "rank_1": "rrx_rank_unknowns_round1",
+      "extract_revolving_facility_availability": "rrx_fy2025_credit_facility",
+      "falsify_extract": "rrx_falsify_q3_2026_real"
+    },
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "cik": "0000082811",
+    "filing_accession": "0000082811-26-000054",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-20",
+    "filing_primary_document": "rbc-20251231.htm",
+    "d_value": 1124.1,
+    "cash_value": 521.7,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": 24100000.0,
+    "_maturity_value": 1124100000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "revolving_facility_availability",
+        "label": "2025 Revolving Facility",
+        "description": "무담보 리볼빙 신용공여(최대 한도 추정 $1,500.0M), 가용(미인출) 금액 미확인",
+        "query": "2025 Revolving Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 신용시설 주석의 가용(미인출) 잔액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Revolving",
+          "Revolver"
+        ]
+      },
+      {
+        "name": "term_facility_availability",
+        "label": "2025 Term Facility (Delayed Draw Term Loan)",
+        "description": "무담보 Delayed Draw Term Loan(최대 한도 추정 $850.0M), 가용(미인출) 금액 미확인",
+        "query": "2025 Term Facility Delayed Draw Term Loan undrawn available",
+        "required_data": "최신 10-Q/8-K 신용시설 주석의 Delayed Draw Term Loan 인출 현황 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Term Facility",
+          "Term Loan",
+          "Delayed Draw"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "match",
+      "epsilon": 40400000.0,
+      "pct_of_beginning": 0.007402385620316251,
+      "debt_scope": "장기부채 합계(유동성 대체분 포함)",
+      "source": "xbrl",
+      "reasons": [],
+      "basis": [
+        {
+          "label": "LongTermDebtNoncurrent",
+          "value": 4764600000.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "LongTermDebtCurrent",
+          "value": 24100000.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "LongTermDebtNoncurrent(기초)",
+          "value": 5452700000.0,
+          "period_end": "2024-12-31"
+        },
+        {
+          "label": "LongTermDebtCurrent(기초)",
+          "value": 5000000.0,
+          "period_end": "2024-12-31"
+        },
+        {
+          "label": "ProceedsFromLongTermLinesOfCredit",
+          "value": 1514500000.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "RepaymentsOfLongTermLinesOfCredit",
+          "value": 1554500000.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "RepaymentsOfOtherLongTermDebt",
+          "value": 669400000.0,
+          "period_end": "2025-12-31"
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [
+      "만기 스케줄 태그(1년 내 계약상 상환 원금)=1,124,100,000.0와 대차대조표 유동성 분류 태그=24,100,000.0가 97.9% 차이 — 두 수치는 서로 다른 측정 대상(계약 만기 vs GAAP 유동부채 분류)이므로 만기 스케줄 태그를 D(12개월 상환 의무)로 채택하고 이 불일치를 근거에 남긴다."
+    ],
+    "provenance": [
+      {
+        "span_id": "3dcf1dab-e949-4918-b59e-fa23b9f567ac",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0000082811-26-000054",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "b529811c-1435-4ce3-bcc4-66df026daa5c",
+        "description": "현금성 자산",
+        "accession": "0000082811-26-000054",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "11cbd3b6-9aa0-465c-be8c-d3f5852657d1",
+        "description": "대차대조표 유동성 분류 태그 (비교용)",
+        "accession": "0000082811-26-000054",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "759e9783-8f46-47b8-8c57-bbc7bdc51e37",
+        "description": "2025 Revolving Facility 가용액 (원문)",
+        "accession": "0000082811-26-000054",
+        "source": "full_text"
+      },
+      {
+        "span_id": "b857ef69-e0d3-4b0c-b4c1-85c49ca3e653",
+        "description": "반증 탐색: 10-Q 2026-11-03 신용시설 가용액 재확인",
+        "accession": "0000082811-26-000238",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=1,124.1, 현금=521.7 — 신용시설 가용액 아직 미확인",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[일치] 비교 범위: 장기부채 합계(유동성 대체분 포함) (잔차 ε=40,400,000.0, 기초 대비 0.7%)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "check_constraints",
+        "description": "만기 스케줄 태그(1년 내 계약상 상환 원금)=1,124,100,000.0와 대차대조표 유동성 분류 태그=24,100,000.0가 97.9% 차이 — 두 수치는 서로 다른 측정 대상(계약 만기 vs GAAP 유동부채 분류)이므로 만기 스케줄 태그를 D(12개월 상환 의무)로 채택하고 이 불일치를 근거에 남긴다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 2건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 602.3999999999999,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] '2025 Revolving Facility' 선택 — 2025 Revolving Facility는 2025 Term Facility보다 한도가 크고(최대 $1,500M vs $850M), 유동성 섹션에서 먼저 논의되어 가용액 확인 시 판정을 반전시킬 가능성이 더 크다. 먼저 조사한다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[근거검증 통과] '2025 Revolving Facility' 원문 근거로 가용액 1,500.0 확인 (신뢰도 0.95)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "759e9783-8f46-47b8-8c57-bbc7bdc51e37"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "recompute",
+        "description": "1/2개 자원 반영 후 재계산 — 남은 미확인(2025 Term Facility (Delayed Draw Term Loan))을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -897.6000000000001,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "falsify_conclusion",
+        "description": "반증 발견 — '10-Q 2026-11-03' 가용액 1,231.2 (원래 1,500.0에서 감소) 반영 재계산: [하한 미확정, -897.6] → [하한 미확정, -628.8] (판정 유지)",
+        "g_min": null,
+        "g_max": -628.8000000000002,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [
+          "b857ef69-e0d3-4b0c-b4c1-85c49ca3e653"
+        ],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": null,
+        "g_max": -628.8000000000002,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 11,
+    "llm_calls_used": 3,
+    "cost_usd_used": 0.0,
+    "pre_g_min": null,
+    "pre_g_max": 602.3999999999999,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [
+      "term_facility_availability"
+    ],
+    "investigated_names": [
+      "revolving_facility_availability"
+    ],
+    "resolved_resources": {
+      "revolving_facility_availability": 1231.2
+    },
+    "resolved_spans": {
+      "revolving_facility_availability": "759e9783-8f46-47b8-8c57-bbc7bdc51e37"
+    },
+    "resolved_resource_sources": {
+      "revolving_facility_availability": {
+        "accession": "0000082811-26-000238",
+        "as_of": "2026-11-03",
+        "period_end": "2026-09-30",
+        "primary_document": "rbc-20260930.htm"
+      }
+    },
+    "rank_round": 1,
+    "current_unknown_name": "revolving_facility_availability",
+    "current_unknown_reason": "2025 Revolving Facility는 2025 Term Facility보다 한도가 크고(최대 $1,500M vs $850M), 유동성 섹션에서 먼저 논의되어 가용액 확인 시 판정을 반전시킬 가능성이 더 크다. 먼저 조사한다.",
+    "ready_for_recompute": true,
+    "final_g_min": null,
+    "final_g_max": -628.8000000000002,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "fixture",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-03",
+    "tau": 0.0,
+    "generated_at": "2026-12-06T16:38:17.470406+00:00",
+    "commit": "1889e0d",
+    "source": "landing_sample_fixture_reproduction",
+    "note": "홈페이지 샘플 메모 전용 — rrx_fy2025_credit_facility(원 10-K 리볼버 $1,500.0M)·rrx_falsify_q3_2026_real(후속 Q3 2026 10-Q $1,231.2M, real EDGAR 조회) 고정 fixture로 재현, 신규 LLM 비용 없음. tests/test_falsify_conclusion.py::test_falsify_passes_with_real_reduced_availability와 동일 경로."
+  }
+}

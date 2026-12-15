@@ -1,0 +1,378 @@
+{
+  "state": {
+    "ticker": "VTRS",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "94be63db-68af-45c0-bfa6-327661c171a7",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0001792044",
+    "filing_accession": "0001792044-26-000013",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-26",
+    "filing_primary_document": "vtrs-20251231.htm",
+    "issuer_id": "0001792044",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0001792044-26-000013",
+      "form_label": "10-K",
+      "filed_at": "2026-02-26",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "vtrs-20251231.htm",
+        "cik": "0001792044"
+      }
+    },
+    "d_value": 1930.0,
+    "cash_value": 1322.4,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": 1933300000.0,
+    "_maturity_value": 1930000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "yen_term_loan_facility_0",
+        "label": "YEN Term Loan Facility",
+        "resource_type": "term_loan",
+        "description": "YEN Term Loan Facility(term_loan) 가용(미인출) 금액 미확인",
+        "query": "YEN Term Loan Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'YEN Term Loan Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "YEN",
+          "Term Loan",
+          "Facility"
+        ]
+      },
+      {
+        "name": "2024_revolving_facility_1",
+        "label": "2024 Revolving Facility",
+        "resource_type": "revolving",
+        "description": "2024 Revolving Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "2024 Revolving Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K '2024 Revolving Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "2024 Revolving",
+          "Revolving Credit",
+          "Facility"
+        ]
+      },
+      {
+        "name": "commercial_paper_program_2",
+        "label": "Commercial Paper Program",
+        "resource_type": "commercial_paper_backup",
+        "description": "Commercial Paper Program(commercial_paper_backup) 가용(미인출) 금액 미확인",
+        "query": "Commercial Paper Program available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Commercial Paper Program' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Commercial Paper",
+          "Program",
+          "Backup"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "match",
+      "epsilon": 366800000.0,
+      "pct_of_beginning": 0.02611196537388234,
+      "debt_scope": "장기부채 합계(유동성 대체분 포함)",
+      "source": "xbrl",
+      "reasons": [],
+      "basis": [
+        {
+          "label": "LongTermDebtNoncurrent",
+          "value": 12480600000.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "LongTermDebtCurrent",
+          "value": 1933300000.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "LongTermDebtNoncurrent(기초)",
+          "value": 14038900000.0,
+          "period_end": "2024-12-31"
+        },
+        {
+          "label": "LongTermDebtCurrent(기초)",
+          "value": 8300000.0,
+          "period_end": "2024-12-31"
+        },
+        {
+          "label": "ProceedsFromIssuanceOfLongTermDebt",
+          "value": 0.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "RepaymentsOfLongTermDebt",
+          "value": 100000.0,
+          "period_end": "2025-12-31"
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "6afc3e2a-4e6d-4cb4-8b97-83fc046fdf87",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0001792044-26-000013",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "6b53a288-5ff1-4c4f-886d-d358202f0e6e",
+        "description": "현금성 자산",
+        "accession": "0001792044-26-000013",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "dd1bf5e0-db7f-4896-b672-264fbaca3133",
+        "description": "대차대조표 유동성 분류 태그 (비교용)",
+        "accession": "0001792044-26-000013",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "1fb4b280-55ac-4047-8b36-0e6ad40a5fdb",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001792044-26-000013",
+        "source": "full_text"
+      },
+      {
+        "span_id": "1eaa31eb-8804-431b-9a2d-ccbcc3d384ce",
+        "description": "2024 Revolving Facility 가용액 (원문)",
+        "accession": "0001792044-26-000013",
+        "source": "full_text"
+      },
+      {
+        "span_id": "45f072be-d20c-4b65-b18a-8a84e0b6699f",
+        "description": "2024 Revolving Facility 가용액 (원문)",
+        "accession": "0001792044-26-000013",
+        "source": "full_text"
+      },
+      {
+        "span_id": "c729f10c-c770-44b0-874d-8556a6b41e5e",
+        "description": "2024 Revolving Facility 가용액 (원문)",
+        "accession": "0001792044-26-000013",
+        "source": "full_text"
+      },
+      {
+        "span_id": "0b58cb36-e415-4ffe-913c-9655b093bdda",
+        "description": "2024 Revolving Facility 가용액 (원문)",
+        "accession": "0001792044-26-000013",
+        "source": "full_text"
+      },
+      {
+        "span_id": "84015358-c6f9-4e8b-b6d4-be92cbbb7279",
+        "description": "2024 Revolving Facility 가용액 (원문)",
+        "accession": "0001792044-26-000013",
+        "source": "full_text"
+      },
+      {
+        "span_id": "b8862c5f-c917-402a-bd54-696d68a2623d",
+        "description": "2024 Revolving Facility 가용액 (원문)",
+        "accession": "0001792044-26-000013",
+        "source": "full_text"
+      },
+      {
+        "span_id": "bad91784-050e-4047-9239-b7d42c2d8199",
+        "description": "반증 탐색: 10-Q 2026-11-05 신용시설 가용액 재확인",
+        "accession": "0001792044-26-000057",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=1,930.0, 현금=1,322.4 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 3건 발견: 'YEN Term Loan Facility', '2024 Revolving Facility', 'Commercial Paper Program'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "1fb4b280-55ac-4047-8b36-0e6ad40a5fdb"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[일치] 비교 범위: 장기부채 합계(유동성 대체분 포함) (잔차 ε=366,800,000.0, 기초 대비 2.6%)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 3건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 607.5999999999999,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] '2024 Revolving Facility' 선택 — 세 후보 중 '2024 Revolving Facility'가 과거 이력상 가장 우수한 지표를 보입니다. 동일 유형(revolving) 자원 133건 조사 중 117건(88%)에서 판정을 뒤집었고, 평균 조사 비용은 $0.0069로 매우 낮아 참고 지표 π(뒤집은 비율/평균비용)=126.7로 세 후보 중 최고치입니다. 반면 yen_term_loan_facility_0은 표본이 1건뿐이고 뒤집힌 사례가 0%(π=0)로 판정 반전 가능성이 낮고 비용도 더 높습니다(평균 $0.0414). commercial_paper_program_2는 과거 이력 데이터가 없어 불확실성이 큽니다. 또한 발행사 아키타입('다중시설혼재형') 자체가 과거 89% 비율로 판정을 뒤집었고 이는 revolving 유형의 통계와 거의 일치하여, 이 발행사의 미결 상태를 해소하는 데 revolving facility의 가용 금액 확인이 가장 비용 대비 효과적이고 반전 가능성이 높은 선택입니다. 현재 부족액 상한이 약 607.6백만 달러로, revolving facility의 미사용 한도가 이 금액 이상이라면 부족액 판정이 쉽게 반전될 수 있어 우선 조사 대상으로 적합합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[근거검증 통과] '2024 Revolving Facility' 원문 근거로 가용액 3,500.0 확인 (신뢰도 0.95)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "1eaa31eb-8804-431b-9a2d-ccbcc3d384ce",
+          "45f072be-d20c-4b65-b18a-8a84e0b6699f",
+          "c729f10c-c770-44b0-874d-8556a6b41e5e",
+          "0b58cb36-e415-4ffe-913c-9655b093bdda",
+          "84015358-c6f9-4e8b-b6d4-be92cbbb7279",
+          "b8862c5f-c917-402a-bd54-696d68a2623d"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "recompute",
+        "description": "1/3개 자원 반영 후 재계산 — 남은 미확인(YEN Term Loan Facility, Commercial Paper Program)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -2892.3999999999996,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "falsify_conclusion",
+        "description": "[비교 불가] '10-Q 2026-11-05' 확인 — 추출값(3,500.0)이 원문 리터럴 근거 검증(프롬프트 주입 방어)을 통과하지 못해 비교 불가 (기존 잠정 판정 유지, 미검증 표시)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "bad91784-050e-4047-9239-b7d42c2d8199"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: incomplete_evidence_error)",
+        "g_min": null,
+        "g_max": -2892.3999999999996,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 12,
+    "llm_calls_used": 5,
+    "cost_usd_used": 0.063709,
+    "pre_g_min": null,
+    "pre_g_max": 607.5999999999999,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [
+      "yen_term_loan_facility_0",
+      "commercial_paper_program_2"
+    ],
+    "investigated_names": [
+      "2024_revolving_facility_1"
+    ],
+    "resolved_resources": {
+      "2024_revolving_facility_1": 3500.0
+    },
+    "resolved_spans": {
+      "2024_revolving_facility_1": "1eaa31eb-8804-431b-9a2d-ccbcc3d384ce"
+    },
+    "resolved_resource_sources": {
+      "2024_revolving_facility_1": {
+        "accession": "0001792044-26-000013",
+        "as_of": "2026-02-26",
+        "period_end": "2025-12-31",
+        "primary_document": "vtrs-20251231.htm"
+      }
+    },
+    "rank_round": 1,
+    "current_unknown_name": "2024_revolving_facility_1",
+    "current_unknown_reason": "세 후보 중 '2024 Revolving Facility'가 과거 이력상 가장 우수한 지표를 보입니다. 동일 유형(revolving) 자원 133건 조사 중 117건(88%)에서 판정을 뒤집었고, 평균 조사 비용은 $0.0069로 매우 낮아 참고 지표 π(뒤집은 비율/평균비용)=126.7로 세 후보 중 최고치입니다. 반면 yen_term_loan_facility_0은 표본이 1건뿐이고 뒤집힌 사례가 0%(π=0)로 판정 반전 가능성이 낮고 비용도 더 높습니다(평균 $0.0414). commercial_paper_program_2는 과거 이력 데이터가 없어 불확실성이 큽니다. 또한 발행사 아키타입('다중시설혼재형') 자체가 과거 89% 비율로 판정을 뒤집었고 이는 revolving 유형의 통계와 거의 일치하여, 이 발행사의 미결 상태를 해소하는 데 revolving facility의 가용 금액 확인이 가장 비용 대비 효과적이고 반전 가능성이 높은 선택입니다. 현재 부족액 상한이 약 607.6백만 달러로, revolving facility의 미사용 한도가 이 금액 이상이라면 부족액 판정이 쉽게 반전될 수 있어 우선 조사 대상으로 적합합니다.",
+    "round_start_tool_calls_used": 7,
+    "round_start_llm_calls_used": 1,
+    "round_start_cost_usd_used": 0.002812,
+    "ready_for_recompute": true,
+    "final_g_min": null,
+    "final_g_max": -2892.3999999999996,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 13261,
+    "output_tokens": 1179,
+    "falsification_status": "incomplete_evidence_error",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T16:03:10.230052+00:00",
+    "commit": "c4049ec",
+    "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+  },
+  "company": "Viatris Inc"
+}

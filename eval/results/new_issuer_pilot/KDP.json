@@ -1,0 +1,305 @@
+{
+  "state": {
+    "ticker": "KDP",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "c784e5ad-306e-49ce-b5e6-cb03fcb45e74",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0001418135",
+    "filing_accession": "0001418135-26-000016",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-24",
+    "filing_primary_document": "kdp-20251231.htm",
+    "issuer_id": "0001418135",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0001418135-26-000016",
+      "form_label": "10-K",
+      "filed_at": "2026-02-24",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "kdp-20251231.htm",
+        "cik": "0001418135"
+      }
+    },
+    "d_value": 895.0,
+    "cash_value": 1026.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": null,
+    "credit_facility_candidates": [
+      {
+        "name": "delayed_draw_term_loan_agreement_0",
+        "label": "Delayed Draw Term Loan Agreement",
+        "resource_type": "delayed_draw_term_loan",
+        "description": "Delayed Draw Term Loan Agreement(delayed_draw_term_loan) 가용(미인출) 금액 미확인",
+        "query": "Delayed Draw Term Loan Agreement available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Delayed Draw Term Loan Agreement' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Delayed Draw",
+          "Term Loan"
+        ]
+      },
+      {
+        "name": "bridge_credit_agreement_1",
+        "label": "Bridge Credit Agreement",
+        "resource_type": "term_loan",
+        "description": "Bridge Credit Agreement(term_loan) 가용(미인출) 금액 미확인",
+        "query": "Bridge Credit Agreement available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Bridge Credit Agreement' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Bridge Credit",
+          "bridge loan"
+        ]
+      },
+      {
+        "name": "2025_revolving_credit_agreement_2",
+        "label": "2025 Revolving Credit Agreement",
+        "resource_type": "revolving",
+        "description": "2025 Revolving Credit Agreement(revolving) 가용(미인출) 금액 미확인",
+        "query": "2025 Revolving Credit Agreement available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K '2025 Revolving Credit Agreement' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Revolving Credit"
+        ]
+      },
+      {
+        "name": "incremental_letter_of_credit_facility_3",
+        "label": "Incremental Letter of Credit Facility",
+        "resource_type": "letter_of_credit",
+        "description": "Incremental Letter of Credit Facility(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "Incremental Letter of Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Incremental Letter of Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Letter of Credit",
+          "incremental"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "확인 안 됨",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 발행 태그(ProceedsFromIssuanceOfLongTermDebt, ProceedsFromLongTermLinesOfCredit, ProceedsFromOtherLongTermDebt) 중 같은 기말일(2025-12-31)·~1년 구간의 사실 없음",
+        "[XBRL] 상환 태그(RepaymentsOfLongTermDebt, RepaymentsOfLongTermLinesOfCredit, RepaymentsOfOtherLongTermDebt) 중 같은 기말일(2025-12-31)·~1년 구간의 사실 없음",
+        "[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 발행: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 상환: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)",
+        "[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "발행",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기타 조정",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.007701
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "d4979a39-8a1c-44b7-affa-20b405d5f812",
+        "description": "12개월 내 상환 원금 (대차대조표 유동성 분류 태그 — 만기 스케줄 태그 없음)",
+        "accession": "0001418135-26-000016",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "f223124e-cc81-4541-a4ee-761ec7b60573",
+        "description": "현금성 자산",
+        "accession": "0001418135-26-000016",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "025d19ec-489d-449a-b550-22ea1623fdab",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001418135-26-000016",
+        "source": "full_text"
+      },
+      {
+        "span_id": "d1c3a137-407f-42b6-a172-c3732aa834f6",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001418135-26-000016",
+        "source": "full_text"
+      },
+      {
+        "span_id": "bca78d44-7e36-4690-a4d6-31da19133b18",
+        "description": "반증 탐색: 10-Q 2026-11-09 신용시설 가용액 재확인",
+        "accession": "0001418135-26-000066",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=895.0, 현금=1,026.0 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 4건 발견: 'Delayed Draw Term Loan Agreement', 'Bridge Credit Agreement', '2025 Revolving Credit Agreement', 'Incremental Letter of Credit Facility'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "025d19ec-489d-449a-b550-22ea1623fdab",
+          "d1c3a137-407f-42b6-a172-c3732aa834f6"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 확인 안 됨",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 4건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -131.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "recompute",
+        "description": "0/4개 자원 반영 후 재계산 — 남은 미확인(Delayed Draw Term Loan Agreement, Bridge Credit Agreement, 2025 Revolving Credit Agreement, Incremental Letter of Credit Facility)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -131.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "falsify_conclusion",
+        "description": "'10-Q 2026-11-09' 확인 — 가용액 미확인 (원래 미확인), 감소 근거 없음 — 판정 유지",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "bca78d44-7e36-4690-a4d6-31da19133b18"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": null,
+        "g_max": -131.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 10,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.006287,
+    "pre_g_min": null,
+    "pre_g_max": -131.0,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "delayed_draw_term_loan_agreement_0",
+      "bridge_credit_agreement_1",
+      "2025_revolving_credit_agreement_2",
+      "incremental_letter_of_credit_facility_3"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -131.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 4167,
+    "output_tokens": 424,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T16:18:07.922249+00:00",
+    "commit": "2db7c7b",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0063)"
+  },
+  "company": "Keurig Dr Pepper Inc."
+}

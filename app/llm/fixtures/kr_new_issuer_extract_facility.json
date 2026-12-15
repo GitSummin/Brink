@@ -1,0 +1,17 @@
+{
+  "_comment": "고도화 5단계 테스트 전용 — 합성 한국어 원문('약정한도는 50,000,000천원이고 이 중 30,000,000천원을 사용하여 가용(미사용)금액은 20,000,000천원') 그대로의 숫자(천원 단위, 코드의 _detect_reporting_unit_divisor가 '원화단위 : 천원' 선언을 보고 /1000 정규화를 담당 — LLM은 원문 숫자를 그대로 반환).",
+  "parsed": {
+    "facility_name": "일반대출한도",
+    "committed_amount": 50000000.0,
+    "drawn_amount": 30000000.0,
+    "available_amount": 20000000.0,
+    "maturity_date": null,
+    "currency": "KRW",
+    "value_status": "disclosed",
+    "confidence": 0.95,
+    "ambiguity": {
+      "is_ambiguous": false,
+      "branches": []
+    }
+  }
+}

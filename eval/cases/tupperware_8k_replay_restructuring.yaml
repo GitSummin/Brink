@@ -1,0 +1,69 @@
+case_id: tupperware_8k_replay_restructuring
+issuer: "Tupperware Brands Corp (TUP)"
+market: US
+as_of: "2023-08-03"  # 8-K 접수 바로 다음
+tau: 0.0
+task: replay_8k  # RRX의 replay_8k.py와 같은 "접수 전/후" 패턴 — 기존 공통 함수(extract_credit_facility, locate_sections, value_is_evidenced_in_text) 재사용
+variant_of: tupperware_fy2022_shortfall_confirmed
+label_status: confirmed
+verified_via: real_call  # 실제 EDGAR 조회 + 실제 8-K/10-Q 원문(2026-12-06 작성)
+expected_verdict: undetermined  # G 자체를 계산하지 않음 — 아래 notes 참고. "모르면 미결"의 또 다른 형태.
+expected_g_min: null
+expected_g_max: null
+inputs:
+  d_value: null  # 재구성 불가 — 아래 notes
+  cash_value: null  # 재구성 불가 — 아래 notes
+  resolved:
+    credit_line_committed_before: 131.3
+    credit_line_available_before: 135.3  # 약정+비약정, 인출 제약 서술 없음
+    credit_line_committed_after: 38.375527
+    credit_line_available_after: 21.0  # 원문이 직접 명시(가정 아님)
+  unresolved: []
+currency: USD
+unit: 백만 달러
+evidence:
+  - accession: "0001008654-22-000059"
+    form: 10-Q
+    filed_at: "2022-11-02"
+    period_end: "2022-09-24"
+    claim: >
+      접수 전 마지막 정기공시: "At September 24, 2022, the Company had $135.3
+      million of unused lines of credit, including $131.3 million under the
+      committed, secured Credit Agreement, and $4.0 million available under
+      various uncommitted lines around the world." 인출 제약 서술 없음.
+  - accession: "0001008654-23-000062"
+    form: 8-K
+    filed_at: "2023-08-03"
+    period_end: "2023-08-02"
+    claim: >
+      Debt Restructuring Agreement 체결 공시. Introduction: "immediate access
+      to revolving borrowing capacity of approximately $21 million." Item
+      1.01: "Global Tranche Revolving Commitments in an aggregate amount
+      equal to $38,375,527.10." 상환 일정(~$348M을 FY2027로 연장, PIK
+      이자)·상각 감축(~$55M)도 같은 공시에 명시.
+notes: >
+  **실제 조건 변화**: 약정 한도 $131.3M → $38.4M(약 70% 축소), 가용액
+  (인출 가능액) — 접수 전엔 $135.3M 전액이 제약 없이 가용했던 데 비해
+  접수 후엔 $21.0M만 "즉시 가용"으로 명시(그 사이 기간에 전액 인출 불가
+  상태였다는 것은 이후 Q3 2023 10-Q로 별도 확인됨, tupperware_falsify_
+  worsening_confirmed 참고). 상환 일정 연장(~$348M→FY2027, PIK 이자)·
+  상각 감축(~$55M)도 같은 공시가 명시.
+
+  **G를 계산하지 않은 이유(부족한 입력)**: 이 8-K 시점(2023-08) 자체의
+  D·현금은 재구성할 수 없다 — 2023년 Q1·Q2 10-Q가 지연 접수(2024-03-29에야
+  제출)라 이 시점엔 공개된 적이 없었다. 접수 전 마지막 정기공시(2022 Q3
+  10-Q)의 D=$13.0M·현금=$102.9M을 그대로 쓰면 틀린다 — 이 D는 코베넌트
+  위반에 따른 현재(current) 재분류 **이전** 수치라, 이후(FY2022 10-K
+  기준) D=$709.8M으로 급증한 실제 위험을 심하게 과소평가한다. 그래서
+  신용시설 조건 변화만 비교하고(resolved 필드), 판정은 "미결"로 유지하며
+  부족한 입력을 명시한다 — "모르면 미결"의 또 다른 형태.
+
+  **공통 함수 재사용**: 접수 전 쪽은 `_build_unused_lines_pattern`(이미
+  Tupperware 기본 사례·반증에서 쓰는 정규식, 날짜만 바꿔 재사용), 접수
+  후 쪽은 `extract_credit_facility`(RRX·국도화학과 동일 공통 추출기) +
+  `value_is_evidenced_in_text`(동일 가드). 다만 "신규 약정 한도"와 "즉시
+  가용액"이 이 8-K의 서로 다른 섹션(Item 1.01 vs Introduction)에 2,600자
+  이상 떨어져 있어, 일반 LLM 추출 윈도우가 가용액 쪽을 놓치는 실제 버그를
+  발견 — Introduction의 고정 문구를 정규식으로 별도 추출하도록 수정
+  (`app/orchestration/case_pipeline_tup.py`의 `run_tupperware_8k_replay`
+  docstring 참고).

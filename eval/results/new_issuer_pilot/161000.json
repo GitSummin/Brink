@@ -1,0 +1,796 @@
+{
+  "state": {
+    "ticker": "161000",
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "case_id": "3a3fb8bb-1c73-498e-9504-df0141dea42f",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 34,
+    "max_llm_calls": 28,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "00936787",
+    "filing_accession": "20260318000074",
+    "filing_form": "[기재정정]사업보고서 (2025.12)",
+    "filing_filed_at": "2026-03-18",
+    "issuer_id": "00936787",
+    "market": "kr-dart",
+    "filing_ref": {
+      "id": "20260318000074",
+      "form_label": "[기재정정]사업보고서 (2025.12)",
+      "filed_at": "2026-03-18",
+      "report_date": null,
+      "raw": {
+        "corp_code": "00936787",
+        "corp_name": "애경케미칼",
+        "stock_code": "161000"
+      }
+    },
+    "d_value": 271075.201,
+    "cash_value": 68726.093,
+    "d_tag": "단기차입금",
+    "candidate_upper_bounds": {
+      "facility_1": 230000.0,
+      "facility_5": 800000.0
+    },
+    "d_value_anchor": 271075.201,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": null,
+    "credit_facility_candidates": [
+      {
+        "name": "facility_0",
+        "label": "신용장개설한도",
+        "resource_type": "letter_of_credit",
+        "description": "신용장개설한도(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "신용장개설한도 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '신용장개설한도' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "신용장",
+          "개설",
+          "한도"
+        ]
+      },
+      {
+        "name": "facility_1",
+        "label": "일반대출",
+        "resource_type": "other",
+        "description": "일반대출(other) 가용(미인출) 금액 미확인",
+        "query": "일반대출 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '일반대출' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "일반",
+          "대출"
+        ]
+      },
+      {
+        "name": "facility_2",
+        "label": "한도대출",
+        "resource_type": "revolving",
+        "description": "한도대출(revolving) 가용(미인출) 금액 미확인",
+        "query": "한도대출 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '한도대출' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "한도",
+          "대출"
+        ]
+      },
+      {
+        "name": "facility_3",
+        "label": "시설대출 (중국은행)",
+        "resource_type": "other",
+        "description": "시설대출 (중국은행)(other) 가용(미인출) 금액 미확인",
+        "query": "시설대출 (중국은행) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '시설대출 (중국은행)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "시설",
+          "대출"
+        ]
+      },
+      {
+        "name": "facility_4",
+        "label": "기업어음할인",
+        "resource_type": "other",
+        "description": "기업어음할인(other) 가용(미인출) 금액 미확인",
+        "query": "기업어음할인 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '기업어음할인' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "기업",
+          "어음",
+          "할인"
+        ]
+      },
+      {
+        "name": "facility_5",
+        "label": "당좌대출",
+        "resource_type": "other",
+        "description": "당좌대출(other) 가용(미인출) 금액 미확인",
+        "query": "당좌대출 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '당좌대출' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "당좌",
+          "대출"
+        ]
+      },
+      {
+        "name": "facility_6",
+        "label": "무역금융",
+        "resource_type": "other",
+        "description": "무역금융(other) 가용(미인출) 금액 미확인",
+        "query": "무역금융 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '무역금융' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "무역",
+          "금융"
+        ]
+      },
+      {
+        "name": "facility_7",
+        "label": "수출환어음매입",
+        "resource_type": "other",
+        "description": "수출환어음매입(other) 가용(미인출) 금액 미확인",
+        "query": "수출환어음매입 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '수출환어음매입' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "수출",
+          "환어음",
+          "매입"
+        ]
+      },
+      {
+        "name": "da_dp_8",
+        "label": "수출환어음매입(DA/DP)",
+        "resource_type": "other",
+        "description": "수출환어음매입(DA/DP)(other) 가용(미인출) 금액 미확인",
+        "query": "수출환어음매입(DA/DP) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '수출환어음매입(DA/DP)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "수출",
+          "환어음",
+          "매입"
+        ]
+      },
+      {
+        "name": "facility_9",
+        "label": "외담대(판매기업)",
+        "resource_type": "other",
+        "description": "외담대(판매기업)(other) 가용(미인출) 금액 미확인",
+        "query": "외담대(판매기업) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '외담대(판매기업)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "외담대",
+          "판매",
+          "기업"
+        ]
+      },
+      {
+        "name": "facility_10",
+        "label": "외담대(구매기업)",
+        "resource_type": "other",
+        "description": "외담대(구매기업)(other) 가용(미인출) 금액 미확인",
+        "query": "외담대(구매기업) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '외담대(구매기업)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "외담대",
+          "구매",
+          "기업"
+        ]
+      },
+      {
+        "name": "facility_11",
+        "label": "역외대출",
+        "resource_type": "other",
+        "description": "역외대출(other) 가용(미인출) 금액 미확인",
+        "query": "역외대출 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '역외대출' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "역외",
+          "대출"
+        ]
+      },
+      {
+        "name": "facility_12",
+        "label": "일반대출 (한국수출입은행)",
+        "resource_type": "other",
+        "description": "일반대출 (한국수출입은행)(other) 가용(미인출) 금액 미확인",
+        "query": "일반대출 (한국수출입은행) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '일반대출 (한국수출입은행)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "일반",
+          "대출"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "장기차입금 합계(유동성 대체분 포함, 사채 제외)",
+      "source": "account_fact",
+      "reasons": [
+        "기초(전기) 비교 금액을 같은 응답에서 찾지 못함(frmtrm_amount 없음)"
+      ],
+      "basis": [
+        {
+          "label": "장기차입금",
+          "value": 171016.635,
+          "period_end": "2025-12-31",
+          "tag": "장기차입금",
+          "accession": "20260318000074"
+        },
+        {
+          "label": "유동성장기부채",
+          "value": null,
+          "period_end": null,
+          "tag": "유동성장기부채",
+          "accession": null
+        }
+      ],
+      "materiality_applied": false,
+      "flag": null,
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "496291d0-6a11-4d47-afac-8c6a7fbb7bb4",
+        "description": "12개월 내 상환 원금 (대차대조표 유동성 분류 태그 — 만기 스케줄 태그 없음)",
+        "accession": "20260318000074",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "623a20a6-e6f9-40ef-94d4-1c42f3f1e2c5",
+        "description": "현금성 자산",
+        "accession": "20260318000074",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "812fd465-d224-4978-a19d-11b8bf0903cd",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "725f02a4-eefa-4fdd-9bc1-34c0b2cbb1be",
+        "description": "한도대출 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "17b9613c-2333-43e6-a7e9-7961cefa1f5a",
+        "description": "한도대출 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "bb3e8d00-0580-45c8-988f-16bb69109bc5",
+        "description": "한도대출 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "1ff42906-cf55-4989-ab51-c9126a7f9974",
+        "description": "한도대출 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "395d5c60-c89b-4e68-b4e3-61b3cab74a8f",
+        "description": "일반대출 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "4fab9876-d3e2-4c08-8c61-9d7d43fc452d",
+        "description": "일반대출 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "d6847712-0cc4-40e4-bd47-107d95626253",
+        "description": "일반대출 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "af4c2e46-73dd-4c68-b42c-42e1f65185b3",
+        "description": "일반대출 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "5b42bd7c-1720-4c27-8f40-313dc2bb95db",
+        "description": "일반대출 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "23c06ae7-e33d-4deb-b944-d2351f95a2c3",
+        "description": "시설대출 (중국은행) 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "b468ded1-687a-4460-ab5c-91807413b083",
+        "description": "시설대출 (중국은행) 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "22c5dda8-2c1e-4ee3-877a-dc5236a38cc2",
+        "description": "시설대출 (중국은행) 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "a66ad417-4de3-4b9f-90d5-3d270f0e812e",
+        "description": "시설대출 (중국은행) 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "bb7cf90c-22a7-42d6-84ab-f32061c6ccef",
+        "description": "시설대출 (중국은행) 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "0e59b17c-bb86-4a90-a3b6-0a41354a55c1",
+        "description": "기업어음할인 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "e61ce7c7-e535-4c6f-a59d-052491d1f5b5",
+        "description": "기업어음할인 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "5f4b1e0b-d135-4b7a-bf51-b491f5938bfb",
+        "description": "기업어음할인 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "b13c18b1-99e6-42fe-afa8-a22b31bed8bc",
+        "description": "기업어음할인 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "83d669fb-dcf7-4589-b7d7-8854e62adfcd",
+        "description": "기업어음할인 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "ff07d7a6-f24e-4337-b355-8eeb4e5f12a9",
+        "description": "당좌대출 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "cd3ac922-f3db-41fc-a851-1c7dac41846f",
+        "description": "당좌대출 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "d1d5720c-aae3-4ddf-afbf-6ddb9f07d481",
+        "description": "당좌대출 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "e4486937-bb9d-4405-9e4c-081f15141e94",
+        "description": "당좌대출 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "2e056622-5dcd-4921-ac31-d692fe22168e",
+        "description": "당좌대출 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "a73858f6-59e4-4dc8-af62-0a713881d51f",
+        "description": "무역금융 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "93e60c8f-8a6d-4af8-be77-d73d05b55362",
+        "description": "무역금융 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "5ef6a3ee-fa4f-45cc-9859-9fefe6284632",
+        "description": "무역금융 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "1822bf18-c166-4762-be78-192fae1d33f8",
+        "description": "무역금융 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "9ca4a852-98e2-4f0e-9cdb-92722b93af20",
+        "description": "무역금융 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      },
+      {
+        "span_id": "4d4bd6e0-00ce-4f31-91e5-f15982591f8f",
+        "description": "무역금융 가용액 (원문)",
+        "accession": "20260318000074",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=271,075.2, 현금=68,726.1 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 13건 발견: '신용장개설한도', '일반대출', '한도대출', '시설대출 (중국은행)', '기업어음할인', '당좌대출', '무역금융', '수출환어음매입', '수출환어음매입(DA/DP)', '외담대(판매기업)', '외담대(구매기업)', '역외대출', '일반대출 (한국수출입은행)'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "812fd465-d224-4978-a19d-11b8bf0903cd"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 장기차입금 합계(유동성 대체분 포함, 사채 제외)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 13건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 202349.108,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] '한도대출' 선택 — 한도대출(revolving) 유형은 과거 257건 중 173건(67%)에서 판정을 뒤집었고, 평균 비용은 $0.0225로 다른 'other' 유형(비용 $0.0601, 뒤집음 1%)보다 훨씬 낮습니다. 참고 지표 π(뒤집은 비율/평균비용)도 29.9로 나머지 후보(0.0~0.2)보다 압도적으로 높아, 동일 조사 비용 대비 판정 반전 가능성이 가장 큽니다. 신용장개설한도(facility_0)는 뒤집음 비율이 0%로 배제되며, 나머지 'other' 유형들은 뒤집음 비율이 낮고 비용도 더 높아 효율이 떨어집니다. 따라서 현재 미결 상태([-inf, 202349.108])를 가장 빠르고 효율적으로 반전시킬 가능성이 높은 facility_2(한도대출)를 우선 조사하는 것이 합리적입니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[추출 실패] '한도대출' 조사했으나 가용액을 특정하지 못함(value_status=unknown) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "725f02a4-eefa-4fdd-9bc1-34c0b2cbb1be",
+          "17b9613c-2333-43e6-a7e9-7961cefa1f5a",
+          "bb3e8d00-0580-45c8-988f-16bb69109bc5",
+          "1ff42906-cf55-4989-ab51-c9126a7f9974"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "rank_unknowns",
+        "description": "[라운드 2] '일반대출' 선택 — 현재 부족액 상한(202,349.108백만 달러)이 임계값(0)을 크게 초과하고 있어 판정을 뒤집으려면 상당한 규모의 가용 유동성(미인출 한도)이 확인되어야 합니다. facility_0(신용장개설한도)은 과거 이력상 뒤집은 비율이 0%(π=0.0)로 사실상 판정에 영향을 준 적이 없는 유형이라 우선순위에서 제외합니다.\n\n반면 facility_1~facility_12는 모두 'other' 유형으로 동일한 이력(뒤집음 비율 1%, 평균비용 $0.0601, π=0.2)을 공유합니다. 이 중 facility_1('일반대출')은 명칭상 가장 일반적이고 포괄적인 대출 한도로, 기업의 운전자금 조달에 흔히 쓰이는 범용 시설이라 다른 특수목적 시설(무역금융, 수출환어음매입, 외담대 등 특정 거래목적에 한정된 한도)보다 미인출 잔액 규모가 크고 변동성이 클 가능성이 높습니다. 즉 동일한 π값(0.2) 하에서도 '판정을 반전시킬 가능성'이 가장 큰 후보로 판단됩니다.\n\n또한 공시 문서에서 '일반대출' 한도는 통상 가장 먼저, 명확하게 기재되는 항목이라 확인 비용(조사 난이도) 측면에서도 낮을 것으로 예상됩니다. 따라서 동일 비용·동일 반전이력 조건 하에서 기대 정보가치(규모 기준)가 가장 큰 facility_1을 우선 조사 대상으로 선정합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "investigate",
+        "description": "[추출 실패] '일반대출' 조사했으나 가용액을 특정하지 못함(value_status=unknown) — 다만 약정한도 230,000.0는 공시로 확인돼 이 자원의 상한으로 반영(가용액 ≤ 한도) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "395d5c60-c89b-4e68-b4e3-61b3cab74a8f",
+          "4fab9876-d3e2-4c08-8c61-9d7d43fc452d",
+          "d6847712-0cc4-40e4-bd47-107d95626253",
+          "af4c2e46-73dd-4c68-b42c-42e1f65185b3",
+          "5b42bd7c-1720-4c27-8f40-313dc2bb95db"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "rank_unknowns",
+        "description": "[라운드 3] '시설대출 (중국은행)' 선택 — 현재 부족액 상한(202,349.108백만 달러)이 임계값 τ=0.0을 크게 상회하여 판정이 미결 상태이며, 이를 반전시키려면 가용 한도 규모가 큰 시설을 확인하는 것이 효율적입니다. facility_0(신용장개설한도)은 과거 이력상 동일 유형('letter_of_credit') 42건 중 뒤집힌 사례가 0건(π=0.0)으로 판정 반전 가능성이 사실상 없어 우선순위에서 제외됩니다. 반면 facility_3~12는 모두 'other' 유형으로 동일한 이력(84건 중 1건 반전, 1%, 평균비용 $0.0599, π=0.2)을 공유하여 통계적 우선순위는 동일합니다. 이 경우 정성적 판단이 필요한데, facility_3 '시설대출 (중국은행)'은 은행 단위로 설정된 일반 시설대출로 통상 가용 한도 규모가 크고 공시에서 금액이 명확히 기재되는 경우가 많아, 상대적으로 낮은 조사 비용으로 큰 폭의 부족액 구간을 좁힐 가능성이 높습니다. 또한 나열 순서상 가장 먼저 검토 대상이 되는 'other' 유형 자원이므로, 동일 조건의 후보들 중 가장 먼저 확인하여 기준선을 확보하는 것이 합리적입니다. 이후 확인 결과에 따라 나머지 동일 유형 자원들의 조사 필요성을 순차적으로 재평가하는 전략이 비용 효율적입니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 10,
+        "stage": "investigate",
+        "description": "[추출 실패] '시설대출 (중국은행)' 조사했으나 가용액을 특정하지 못함(value_status=unknown) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "23c06ae7-e33d-4deb-b944-d2351f95a2c3",
+          "b468ded1-687a-4460-ab5c-91807413b083",
+          "22c5dda8-2c1e-4ee3-877a-dc5236a38cc2",
+          "a66ad417-4de3-4b9f-90d5-3d270f0e812e",
+          "bb7cf90c-22a7-42d6-84ab-f32061c6ccef"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 11,
+        "stage": "rank_unknowns",
+        "description": "[라운드 4] '기업어음할인' 선택 — 현재 부족액 범위가 [-inf, 202349.108]로 τ=0.0을 포함하고 있어 판정이 미결 상태입니다. facility_0(신용장개설한도, letter_of_credit 유형)은 과거 42건 조사 중 판정을 뒤집은 사례가 0건(0%)으로 π=0.0이어서 조사해도 판정 반전 가능성이 거의 없습니다. 반면 facility_4~facility_12는 모두 'other' 유형으로, 이 유형은 85건 조사 중 1건(1%)에서 판정을 뒤집었고 평균 비용 $0.0597, π=0.2로 letter_of_credit 유형보다 반전 가능성 지표가 높습니다. 'other' 유형 후보들은 이력상 동일한 수치(뒤집힘 비율 1%, 비용 $0.0597, π=0.2)를 가지므로 통계적으로는 우선순위가 동일하지만, 그 중 facility_4(기업어음할인)는 일반적으로 공시에서 한도 및 가용액이 비교적 명확하게 기재되는 항목으로, 다른 특수목적 무역금융성 자산(수출환어음매입, 외담대, 역외대출 등)보다 확인이 용이하고 조사 비용이 실질적으로 낮을 것으로 판단됩니다. 또한 발행사 아키타입이 '다중시설혼재형'으로 전체 43%의 높은 반전률을 보이는 점을 고려하면, 이러한 일반적 신용성 자금 조달 한도(기업어음할인)부터 먼저 확인하는 것이 효율적입니다. 따라서 동일 통계 지표를 가진 'other' 유형 후보들 중에서 공시 확인 용이성이 가장 높아 보이는 facility_4를 우선 조사 대상으로 선택합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 12,
+        "stage": "investigate",
+        "description": "[추출 실패] '기업어음할인' 조사했으나 가용액을 특정하지 못함(value_status=unknown) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "0e59b17c-bb86-4a90-a3b6-0a41354a55c1",
+          "e61ce7c7-e535-4c6f-a59d-052491d1f5b5",
+          "5f4b1e0b-d135-4b7a-bf51-b491f5938bfb",
+          "b13c18b1-99e6-42fe-afa8-a22b31bed8bc",
+          "83d669fb-dcf7-4589-b7d7-8854e62adfcd"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 13,
+        "stage": "rank_unknowns",
+        "description": "[라운드 5] '당좌대출' 선택 — 현재 부족액 범위 상한이 202,349.108(백만 달러)로 매우 크고, D-현금 차이(약 202,349.1)가 임계값 0을 넘는지 여부가 미결 상태입니다. 판정을 반전시키려면 상당한 규모의 가용 한도를 확인해야 하는데, facility_0(신용장개설한도)은 과거 이력상 42건 중 0건 반전(π=0.0)으로 판정을 바꿀 가능성이 사실상 없는 유형입니다. 반면 facility_5~12는 모두 'other' 유형으로 86건 중 1건 반전(π=0.2)이며 동일한 반전률/비용 지표를 가지므로, 이 그룹 내에서는 과거 이력만으로 우선순위를 가를 수 없습니다. 이 경우 같은 지표를 가진 후보 중 공시에서 가장 먼저 노출되고 확인이 용이한 항목을 선택하는 것이 합리적입니다. '당좌대출(other)'은 일반적으로 은행 공시에서 가장 표준적으로 한도·미인출잔액이 명시되는 항목으로, 확인 비용이 낮고 접근성이 좋습니다. 따라서 동일한 π값을 가진 'other' 유형 중 조사 비용 대비 확인 용이성이 가장 높은 facility_5(당좌대출)를 다음 조사 대상으로 선택합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 14,
+        "stage": "investigate",
+        "description": "[추출 실패] '당좌대출' 조사했으나 가용액을 특정하지 못함(value_status=unknown) — 다만 약정한도 800,000.0는 공시로 확인돼 이 자원의 상한으로 반영(가용액 ≤ 한도) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "ff07d7a6-f24e-4337-b355-8eeb4e5f12a9",
+          "cd3ac922-f3db-41fc-a851-1c7dac41846f",
+          "d1d5720c-aae3-4ddf-afbf-6ddb9f07d481",
+          "e4486937-bb9d-4405-9e4c-081f15141e94",
+          "2e056622-5dcd-4921-ac31-d692fe22168e"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 15,
+        "stage": "rank_unknowns",
+        "description": "[라운드 6] '무역금융' 선택 — facility_0(letter_of_credit)은 과거 42건 조사에서 판정 전환 0건(0%)으로 π=0.0이라 기대효용이 없는 반면, facility_6~12(other 유형)는 모두 동일하게 87건 중 1건 전환(1%), 평균비용 $0.0593, π=0.2로 동률입니다. 이 중 동일 조건이면 조사 순서상 가장 먼저 제시된 facility_6(무역금융)을 선택하는 것이 합리적입니다. 현재 부족액 상한(202,349.108백만 달러)이 D-현금(202,349.1백만 달러)과 거의 일치해 임계값 근접 상태이므로, 작은 가용금액 하나라도 확인되면 판정이 반전될 가능성이 있어 π값이 0보다 큰 facility_6을 우선 조사하는 것이 비용 대비 반전 가능성 측면에서 가장 합리적입니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 16,
+        "stage": "investigate",
+        "description": "[추출 실패] '무역금융' 조사했으나 가용액을 특정하지 못함(value_status=unknown) — 남은 후보 없음(모두 확인), 근거 부족으로 미결 종료",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "a73858f6-59e4-4dc8-af62-0a713881d51f",
+          "93e60c8f-8a6d-4af8-be77-d73d05b55362",
+          "5ef6a3ee-fa4f-45cc-9859-9fefe6284632",
+          "1822bf18-c166-4762-be78-192fae1d33f8",
+          "9ca4a852-98e2-4f0e-9cdb-92722b93af20",
+          "4d4bd6e0-00ce-4f31-91e5-f15982591f8f"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 17,
+        "stage": "draft_dd_question",
+        "description": "'무역금융' 손익분기값 202,349.1 산출 — 실사 질의 1건 작성: 귀사의 무역금융(other) 한도 중 현재 가용(미인출) 금액이 202,349.1 USD 이상입니까?",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 18,
+        "stage": "terminal",
+        "description": "최종 판정: undetermined (종료 사유: evidence_exhausted, 반증탐색: not_run)",
+        "g_min": null,
+        "g_max": 202349.108,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 21,
+    "llm_calls_used": 14,
+    "cost_usd_used": 0.263255,
+    "pre_g_min": null,
+    "pre_g_max": 202349.108,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [
+      "facility_0",
+      "facility_7",
+      "da_dp_8",
+      "facility_9",
+      "facility_10",
+      "facility_11",
+      "facility_12"
+    ],
+    "investigated_names": [
+      "facility_2",
+      "facility_1",
+      "facility_3",
+      "facility_4",
+      "facility_5",
+      "facility_6"
+    ],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 6,
+    "current_unknown_name": "facility_6",
+    "current_unknown_reason": "facility_0(letter_of_credit)은 과거 42건 조사에서 판정 전환 0건(0%)으로 π=0.0이라 기대효용이 없는 반면, facility_6~12(other 유형)는 모두 동일하게 87건 중 1건 전환(1%), 평균비용 $0.0593, π=0.2로 동률입니다. 이 중 동일 조건이면 조사 순서상 가장 먼저 제시된 facility_6(무역금융)을 선택하는 것이 합리적입니다. 현재 부족액 상한(202,349.108백만 달러)이 D-현금(202,349.1백만 달러)과 거의 일치해 임계값 근접 상태이므로, 작은 가용금액 하나라도 확인되면 판정이 반전될 가능성이 있어 π값이 0보다 큰 facility_6을 우선 조사하는 것이 비용 대비 반전 가능성 측면에서 가장 합리적입니다.",
+    "round_start_tool_calls_used": 18,
+    "round_start_llm_calls_used": 11,
+    "round_start_cost_usd_used": 0.212706,
+    "ready_for_recompute": false,
+    "_route_after_investigate": "draft_dd_question",
+    "dd_question": {
+      "computable": true,
+      "decisive_variable": "facility_6",
+      "decisive_variable_label": "무역금융",
+      "question_text": "귀사의 무역금융(other) 한도 중 현재 가용(미인출) 금액이 202,349.1 USD 이상입니까?",
+      "breakeven_value": 202349.108,
+      "if_yes": "가용(미인출) 금액이 손익분기 값(202,349.1 USD) 이상인 것으로 확인되어, 해당 변수는 충족 방향으로 확정됩니다. 다만 신용장개설한도, 수출환어음매입, 수출환어음매입(DA/DP), 외담대(판매기업), 외담대(구매기업), 역외대출, 일반대출(한국수출입은행) 등 남은 미확인 변수에 대한 추가 확인이 필요합니다.",
+      "if_no": "가용(미인출) 금액이 손익분기 값(202,349.1 USD) 미만인 것으로 확인되어, 해당 변수는 충족 방향으로 확정되지 않으며 추가 검토 또는 다른 변수(신용장개설한도, 수출환어음매입, 수출환어음매입(DA/DP), 외담대(판매기업), 외담대(구매기업), 역외대출, 일반대출(한국수출입은행))를 통한 보완 확인이 필요합니다.",
+      "required_data": [
+        "최신 A '무역금융' 가용액 공시, 또는 발행사 IR 확인 회신"
+      ],
+      "basis": [
+        {
+          "figure": "D (12개월 내 상환 의무)",
+          "value": 271075.201,
+          "as_of": "2026-03-18",
+          "accession": "20260318000074"
+        },
+        {
+          "figure": "현금성 자산",
+          "value": 68726.093,
+          "as_of": "2026-03-18",
+          "accession": "20260318000074"
+        }
+      ]
+    },
+    "final_g_min": null,
+    "final_g_max": 202349.108,
+    "final_verdict": "undetermined",
+    "terminal_reason": "evidence_exhausted",
+    "model_id": "claude-sonnet-5",
+    "input_tokens": 158887,
+    "output_tokens": 6110,
+    "falsification_status": "not_run",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "generated_at": "2026-12-11T01:58:09.765626+00:00",
+    "commit": "51d02df",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.2633)"
+  },
+  "company": "애경케미칼"
+}

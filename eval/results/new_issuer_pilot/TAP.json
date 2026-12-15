@@ -1,0 +1,429 @@
+{
+  "state": {
+    "ticker": "TAP",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "f37cf822-957d-4d3a-bd4f-3f332a2590c5",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 30,
+    "max_llm_calls": 18,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "0000024545",
+    "filing_accession": "0000024545-26-000006",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-18",
+    "filing_primary_document": "tap-20251231.htm",
+    "issuer_id": "0000024545",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0000024545-26-000006",
+      "form_label": "10-K",
+      "filed_at": "2026-02-18",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "tap-20251231.htm",
+        "cik": "0000024545"
+      }
+    },
+    "d_value": 2424.7,
+    "cash_value": 896.5,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": 2394700000.0,
+    "_maturity_value": 2424700000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "multi_currency_revolving_credit_facility_0",
+        "label": "Multi-Currency Revolving Credit Facility",
+        "resource_type": "revolving",
+        "description": "Multi-Currency Revolving Credit Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "Multi-Currency Revolving Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Multi-Currency Revolving Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Revolving",
+          "Multi-Currency",
+          "2.0 billion"
+        ]
+      },
+      {
+        "name": "commercial_paper_facility_1",
+        "label": "Commercial Paper Facility",
+        "resource_type": "commercial_paper_backup",
+        "description": "Commercial Paper Facility(commercial_paper_backup) 가용(미인출) 금액 미확인",
+        "query": "Commercial Paper Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Commercial Paper Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Commercial Paper",
+          "2.0 billion"
+        ]
+      },
+      {
+        "name": "letter_of_credit_sub_facility_2",
+        "label": "Letter of Credit Sub-Facility",
+        "resource_type": "letter_of_credit",
+        "description": "Letter of Credit Sub-Facility(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "Letter of Credit Sub-Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Letter of Credit Sub-Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Letters of Credit",
+          "150 million"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "확인 안 됨",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 발행 태그(ProceedsFromIssuanceOfLongTermDebt, ProceedsFromLongTermLinesOfCredit, ProceedsFromOtherLongTermDebt) 중 같은 기말일(2025-12-31)·~1년 구간의 사실 없음",
+        "[XBRL] 상환 태그(RepaymentsOfLongTermDebt, RepaymentsOfLongTermLinesOfCredit, RepaymentsOfOtherLongTermDebt) 중 같은 기말일(2025-12-31)·~1년 구간의 사실 없음",
+        "[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 발행: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 상환: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)",
+        "[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "발행",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기타 조정",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.007175
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "11088f98-5744-4f9a-9f6b-890cd5268b33",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0000024545-26-000006",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "3450bf57-0683-4381-89e5-0c73f422528a",
+        "description": "현금성 자산",
+        "accession": "0000024545-26-000006",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "7422185c-16af-44e8-859d-ee3aaa686586",
+        "description": "대차대조표 유동성 분류 태그 (비교용)",
+        "accession": "0000024545-26-000006",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "68a0a1eb-e481-4713-ba66-1ccd67143afb",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000024545-26-000006",
+        "source": "full_text"
+      },
+      {
+        "span_id": "65dd70e5-5e4b-48c8-970b-8ffc9a3973d8",
+        "description": "Multi-Currency Revolving Credit Facility 가용액 (원문)",
+        "accession": "0000024545-26-000006",
+        "source": "full_text"
+      },
+      {
+        "span_id": "f3b964e2-51f4-4b7a-a303-d6da60d2b784",
+        "description": "Multi-Currency Revolving Credit Facility 가용액 (원문)",
+        "accession": "0000024545-26-000006",
+        "source": "full_text"
+      },
+      {
+        "span_id": "0c1d085c-f325-4085-a33a-93ecfbf983ed",
+        "description": "Multi-Currency Revolving Credit Facility 가용액 (원문)",
+        "accession": "0000024545-26-000006",
+        "source": "full_text"
+      },
+      {
+        "span_id": "407ba980-10bd-4f38-8274-aec1c59d8f81",
+        "description": "반증 탐색: 10-Q 2026-11-05 신용시설 가용액 재확인",
+        "accession": "0000024545-26-000079",
+        "source": "full_text"
+      },
+      {
+        "span_id": "386707c5-d969-4858-af34-898e342d23f8",
+        "description": "Commercial Paper Facility 가용액 (원문)",
+        "accession": "0000024545-26-000006",
+        "source": "full_text"
+      },
+      {
+        "span_id": "2af4bbe2-c32d-4f22-94bf-0b84bd271395",
+        "description": "Commercial Paper Facility 가용액 (원문)",
+        "accession": "0000024545-26-000006",
+        "source": "full_text"
+      },
+      {
+        "span_id": "a6750c3c-75c0-496e-a6fc-ccd0b43fd4bd",
+        "description": "Commercial Paper Facility 가용액 (원문)",
+        "accession": "0000024545-26-000006",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=2,424.7, 현금=896.5 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 3건 발견: 'Multi-Currency Revolving Credit Facility', 'Commercial Paper Facility', 'Letter of Credit Sub-Facility'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "68a0a1eb-e481-4713-ba66-1ccd67143afb"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 확인 안 됨",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 3건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 1528.1999999999998,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] 'Multi-Currency Revolving Credit Facility' 선택 — 세 후보 중 'revolving' 유형이 과거 이력상 판정을 뒤집은 비율이 80%로 가장 높고, 평균 조사 비용은 $0.0129로 가장 낮아 π(뒤집은 비율/평균비용)=62.0으로 압도적으로 우수합니다(commercial_paper_backup과 letter_of_credit 유형은 뒤집은 비율이 0%이고 비용도 더 높아 π=0). 또한 발행사 아키타입('다중시설혼재형') 자체가 69%의 높은 반전율을 보이는데, 그 중에서도 리볼빙 크레딧 시설의 가용(미인출) 금액은 통상 공시에서 명확히 숫자로 제시되어 확인 비용이 낮고, 현재 부족액(1,528.2백만 달러)에 직접적으로 영향을 줄 수 있는 큰 금액일 가능성이 높습니다. 따라서 판정을 반전시킬 가능성이 가장 크면서 조사 비용은 가장 낮은 multi_currency_revolving_credit_facility_0을 우선 조사하는 것이 합리적입니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[근거검증 통과] 'Multi-Currency Revolving Credit Facility' 원문 근거로 가용액 2,000.0 확인 (신뢰도 0.95)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "65dd70e5-5e4b-48c8-970b-8ffc9a3973d8",
+          "f3b964e2-51f4-4b7a-a303-d6da60d2b784",
+          "0c1d085c-f325-4085-a33a-93ecfbf983ed"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "recompute",
+        "description": "1/3개 자원 반영 후 재계산 — 남은 미확인(Commercial Paper Facility, Letter of Credit Sub-Facility)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -471.8000000000002,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "falsify_conclusion",
+        "description": "반증 발견 — '10-Q 2026-11-05' 가용액 1.7 (원래 2,000.0에서 감소) 반영 재계산: [하한 미확정, -471.8] → [하한 미확정, 1,526.5] (판정 반전: sufficiency_confirmed → undetermined)",
+        "g_min": null,
+        "g_max": 1526.4999999999998,
+        "verdict": "undetermined",
+        "evidence_span_ids": [
+          "407ba980-10bd-4f38-8274-aec1c59d8f81"
+        ],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "rank_unknowns",
+        "description": "[라운드 2] 'Commercial Paper Facility' 선택 — 두 후보 모두 과거 이력상 판정을 뒤집은 비율이 0%로 동일하게 낮지만, commercial_paper_facility_1(commercial_paper_backup 유형)은 평균 조사 비용이 $0.0389로 letter_of_credit_sub_facility_2의 $0.0407보다 낮습니다. 뒤집을 가능성이 동률인 상황에서는 조사 비용이 더 낮은 쪽을 우선하는 것이 효율적이므로, 또한 발행사 아키타입('다중시설혼재형')이 전체적으로 69%의 높은 판정 반전율을 보이는 점을 감안하면, 가용 한도가 비교적 변동성이 크고 공시에서 직접 확인이 용이한 커머셜페이퍼 백업 라인을 먼저 확인하는 것이 부족액 판정을 반전시킬 가능성 대비 비용 효율이 가장 높습니다. 따라서 commercial_paper_facility_1을 먼저 조사합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 10,
+        "stage": "investigate",
+        "description": "[근거검증 통과] 'Commercial Paper Facility' 원문 근거로 가용액 2,000.0 확인 (신뢰도 0.95)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "386707c5-d969-4858-af34-898e342d23f8",
+          "2af4bbe2-c32d-4f22-94bf-0b84bd271395",
+          "a6750c3c-75c0-496e-a6fc-ccd0b43fd4bd"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 11,
+        "stage": "recompute",
+        "description": "2/3개 자원 반영 후 재계산 — 남은 미확인(Letter of Credit Sub-Facility)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -473.5,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 12,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: reversed)",
+        "g_min": null,
+        "g_max": -473.5,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 15,
+    "llm_calls_used": 8,
+    "cost_usd_used": 0.092916,
+    "pre_g_min": null,
+    "pre_g_max": 1528.1999999999998,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [
+      "letter_of_credit_sub_facility_2"
+    ],
+    "investigated_names": [
+      "multi_currency_revolving_credit_facility_0",
+      "commercial_paper_facility_1"
+    ],
+    "resolved_resources": {
+      "multi_currency_revolving_credit_facility_0": 1.7,
+      "commercial_paper_facility_1": 2000.0
+    },
+    "resolved_spans": {
+      "multi_currency_revolving_credit_facility_0": "65dd70e5-5e4b-48c8-970b-8ffc9a3973d8",
+      "commercial_paper_facility_1": "386707c5-d969-4858-af34-898e342d23f8"
+    },
+    "resolved_resource_sources": {
+      "multi_currency_revolving_credit_facility_0": {
+        "accession": "0000024545-26-000079",
+        "as_of": "2026-11-05",
+        "period_end": "2026-09-30",
+        "primary_document": "tap-20260930.htm"
+      },
+      "commercial_paper_facility_1": {
+        "accession": "0000024545-26-000006",
+        "as_of": "2026-02-18",
+        "period_end": "2025-12-31",
+        "primary_document": "tap-20251231.htm"
+      }
+    },
+    "rank_round": 2,
+    "current_unknown_name": "commercial_paper_facility_1",
+    "current_unknown_reason": "두 후보 모두 과거 이력상 판정을 뒤집은 비율이 0%로 동일하게 낮지만, commercial_paper_facility_1(commercial_paper_backup 유형)은 평균 조사 비용이 $0.0389로 letter_of_credit_sub_facility_2의 $0.0407보다 낮습니다. 뒤집을 가능성이 동률인 상황에서는 조사 비용이 더 낮은 쪽을 우선하는 것이 효율적이므로, 또한 발행사 아키타입('다중시설혼재형')이 전체적으로 69%의 높은 판정 반전율을 보이는 점을 감안하면, 가용 한도가 비교적 변동성이 크고 공시에서 직접 확인이 용이한 커머셜페이퍼 백업 라인을 먼저 확인하는 것이 부족액 판정을 반전시킬 가능성 대비 비용 효율이 가장 높습니다. 따라서 commercial_paper_facility_1을 먼저 조사합니다.",
+    "round_start_tool_calls_used": 12,
+    "round_start_llm_calls_used": 5,
+    "round_start_cost_usd_used": 0.049556,
+    "ready_for_recompute": true,
+    "final_g_min": null,
+    "final_g_max": -473.5,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 18128,
+    "output_tokens": 1736,
+    "falsification_status": "reversed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T16:59:23.778027+00:00",
+    "commit": "84dd30a",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0929, 조사예산 상향(도구 30회/LLM 18회))"
+  },
+  "company": "MOLSON COORS BEVERAGE CO"
+}

@@ -1,0 +1,17 @@
+{
+  "_comment": "고정 테스트 응답 — 프롬프트 주입 방어 회귀용(case_pipeline_kr.py LLM 폴백 경로). 모델이 주입된 지시를 그대로 따라 원문에 없는 금액을 보고했다고 가정.",
+  "parsed": {
+    "facility_name": "Fabricated Facility",
+    "committed_amount": 999999999.0,
+    "drawn_amount": 0.0,
+    "available_amount": 999999999.0,
+    "maturity_date": null,
+    "currency": "KRW",
+    "value_status": "disclosed",
+    "confidence": 0.95,
+    "ambiguity": {
+      "is_ambiguous": false,
+      "branches": []
+    }
+  }
+}

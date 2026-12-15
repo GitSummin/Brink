@@ -1,0 +1,17 @@
+{
+  "_comment": "고정 테스트 응답 — Tupperware FY2022 10-K(0001008654-23-000079) 실제 원문: 'In September 2022, the FASB issued ASU No. 2022-04, \"Liabilities – Supplier Finance Programs\"... The Company does not expect the adoption to have a material impact on the Consolidated Financial Statements.' 이 문단은 앞으로 적용될 새 공시 기준을 소개할 뿐, 실제 운영 중인 공급망금융 프로그램이나 잔액을 전혀 공시하지 않는다 — RRX의 실제 프로그램(기말 $42.0M)과 대비되는 '올바르게 미반영' 사례.",
+  "parsed": {
+    "program_name": "Supplier Finance Program (ASU 2022-04)",
+    "outstanding_balance": null,
+    "currency": "USD",
+    "balance_sheet_classification": "unclear",
+    "due_within_12_months": false,
+    "overlaps_with_reported_debt": false,
+    "value_status": "unknown",
+    "confidence": 0.3,
+    "ambiguity": {
+      "is_ambiguous": false,
+      "branches": []
+    }
+  }
+}

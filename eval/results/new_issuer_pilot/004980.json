@@ -1,0 +1,501 @@
+{
+  "state": {
+    "ticker": "004980",
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "case_id": "607090b9-379c-4474-8088-5254c720ce1a",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 14,
+    "max_llm_calls": 8,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "00132804",
+    "filing_accession": "20260318001369",
+    "filing_form": "사업보고서 (2025.12)",
+    "filing_filed_at": "2026-03-18",
+    "issuer_id": "00132804",
+    "market": "kr-dart",
+    "filing_ref": {
+      "id": "20260318001369",
+      "form_label": "사업보고서 (2025.12)",
+      "filed_at": "2026-03-18",
+      "report_date": null,
+      "raw": {
+        "corp_code": "00132804",
+        "corp_name": "성신양회",
+        "stock_code": "004980"
+      }
+    },
+    "d_value": 309420.37211,
+    "cash_value": 69496.479255,
+    "d_tag": "단기차입금",
+    "candidate_upper_bounds": {
+      "facility_0": 50000000.0,
+      "facility_1": 15000000.0
+    },
+    "d_value_anchor": 309420.37211,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": null,
+    "credit_facility_candidates": [
+      {
+        "name": "facility_0",
+        "label": "당좌차월한도",
+        "resource_type": "other",
+        "description": "당좌차월한도(other) 가용(미인출) 금액 미확인",
+        "query": "당좌차월한도 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '당좌차월한도' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "당좌차월",
+          "한도"
+        ]
+      },
+      {
+        "name": "facility_1",
+        "label": "어음할인한도",
+        "resource_type": "other",
+        "description": "어음할인한도(other) 가용(미인출) 금액 미확인",
+        "query": "어음할인한도 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '어음할인한도' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "어음할인",
+          "한도"
+        ]
+      },
+      {
+        "name": "facility_2",
+        "label": "무역금융약정한도",
+        "resource_type": "other",
+        "description": "무역금융약정한도(other) 가용(미인출) 금액 미확인",
+        "query": "무역금융약정한도 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '무역금융약정한도' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "무역금융약정",
+          "한도"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "장기차입금 합계(유동성 대체분 포함, 사채 제외)",
+      "source": "account_fact",
+      "reasons": [
+        "기초(전기) 비교 금액을 같은 응답에서 찾지 못함(frmtrm_amount 없음)"
+      ],
+      "basis": [
+        {
+          "label": "장기차입금",
+          "value": 115947.221022,
+          "period_end": "2025-12-31",
+          "tag": "장기차입금",
+          "accession": "20260318001369"
+        },
+        {
+          "label": "유동성장기부채",
+          "value": null,
+          "period_end": null,
+          "tag": "유동성장기부채",
+          "accession": null
+        }
+      ],
+      "materiality_applied": false,
+      "flag": null,
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "ac1f05ee-eeb1-4462-b83d-2dfaae53e839",
+        "description": "12개월 내 상환 원금 (대차대조표 유동성 분류 태그 — 만기 스케줄 태그 없음)",
+        "accession": "20260318001369",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "696ce9a8-19c6-4c63-be0d-0091b818c82b",
+        "description": "현금성 자산",
+        "accession": "20260318001369",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "0567b0c5-7408-4eee-b76d-d51757f4f29c",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "20260318001369",
+        "source": "full_text"
+      },
+      {
+        "span_id": "1cd99222-d1db-430b-84b7-807a5c00b67a",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "20260318001369",
+        "source": "full_text"
+      },
+      {
+        "span_id": "bc205402-8f3a-4d3d-ac77-31e163941812",
+        "description": "당좌차월한도 가용액 (원문)",
+        "accession": "20260318001369",
+        "source": "full_text"
+      },
+      {
+        "span_id": "0454b571-9ade-4922-a457-083f7f564243",
+        "description": "당좌차월한도 가용액 (원문)",
+        "accession": "20260318001369",
+        "source": "full_text"
+      },
+      {
+        "span_id": "08ef2278-dd51-41c7-b44e-45e498b6392d",
+        "description": "당좌차월한도 가용액 (원문)",
+        "accession": "20260318001369",
+        "source": "full_text"
+      },
+      {
+        "span_id": "1867eae5-2947-4d8b-ac5f-81fddda4307c",
+        "description": "당좌차월한도 가용액 (원문)",
+        "accession": "20260318001369",
+        "source": "full_text"
+      },
+      {
+        "span_id": "d708733f-f1ef-4771-b89d-f019e613f29a",
+        "description": "당좌차월한도 가용액 (원문)",
+        "accession": "20260318001369",
+        "source": "full_text"
+      },
+      {
+        "span_id": "5699d113-ac61-43ff-aa45-9545cb4e0ef3",
+        "description": "당좌차월한도 가용액 (원문)",
+        "accession": "20260318001369",
+        "source": "full_text"
+      },
+      {
+        "span_id": "dc992a09-5940-4305-9e28-1f9a382e0457",
+        "description": "어음할인한도 가용액 (원문)",
+        "accession": "20260318001369",
+        "source": "full_text"
+      },
+      {
+        "span_id": "8d94527a-81e4-4cf8-a2f5-4510b2a54ffc",
+        "description": "어음할인한도 가용액 (원문)",
+        "accession": "20260318001369",
+        "source": "full_text"
+      },
+      {
+        "span_id": "3c1c01fd-1b9e-4ee5-9c03-4830e0d12efd",
+        "description": "어음할인한도 가용액 (원문)",
+        "accession": "20260318001369",
+        "source": "full_text"
+      },
+      {
+        "span_id": "8d9913f3-b28d-4cb0-8487-aee9154523b5",
+        "description": "어음할인한도 가용액 (원문)",
+        "accession": "20260318001369",
+        "source": "full_text"
+      },
+      {
+        "span_id": "010ed83f-fe4d-44bf-8741-5506421b44c1",
+        "description": "어음할인한도 가용액 (원문)",
+        "accession": "20260318001369",
+        "source": "full_text"
+      },
+      {
+        "span_id": "99dd0b11-4d58-4e4f-8e24-f99ec83ef31c",
+        "description": "어음할인한도 가용액 (원문)",
+        "accession": "20260318001369",
+        "source": "full_text"
+      },
+      {
+        "span_id": "78942ecd-ea92-41dd-80b1-8f7963401711",
+        "description": "무역금융약정한도 가용액 (원문)",
+        "accession": "20260318001369",
+        "source": "full_text"
+      },
+      {
+        "span_id": "8683afe4-f25c-4aa0-a2cb-f99227d3a1aa",
+        "description": "무역금융약정한도 가용액 (원문)",
+        "accession": "20260318001369",
+        "source": "full_text"
+      },
+      {
+        "span_id": "06dee869-1d51-431e-ac26-de5204eed9b4",
+        "description": "무역금융약정한도 가용액 (원문)",
+        "accession": "20260318001369",
+        "source": "full_text"
+      },
+      {
+        "span_id": "fe89f614-1d42-4f31-b23d-d35d0adde28f",
+        "description": "무역금융약정한도 가용액 (원문)",
+        "accession": "20260318001369",
+        "source": "full_text"
+      },
+      {
+        "span_id": "74c46986-188a-4c3f-b79e-5dd212a2a05a",
+        "description": "무역금융약정한도 가용액 (원문)",
+        "accession": "20260318001369",
+        "source": "full_text"
+      },
+      {
+        "span_id": "21ef7ad1-fb0b-4a5c-8998-22b8ed0dbe8e",
+        "description": "무역금융약정한도 가용액 (원문)",
+        "accession": "20260318001369",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=309,420.4, 현금=69,496.5 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 3건 발견: '당좌차월한도', '어음할인한도', '무역금융약정한도'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "0567b0c5-7408-4eee-b76d-d51757f4f29c",
+          "1cd99222-d1db-430b-84b7-807a5c00b67a"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 장기차입금 합계(유동성 대체분 포함, 사채 제외)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 3건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 239923.89285499998,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] '당좌차월한도' 선택 — 세 후보(facility_0~2) 모두 동일 유형('other')으로 과거 이력이 완전히 동일합니다(뒤집음 비율 2%, 평균 비용 $0.0596, π=0.3). 판정을 뒤집을 가능성이나 조사 비용 측면에서 세 후보 간 차별점이 없으므로, 동일 조건이라면 먼저 제시된 facility_0(당좌차월한도)을 우선 조사하는 것이 합리적입니다. 당좌차월한도는 일반적으로 공시에서 가용(미인출) 금액이 명확히 기재되는 경우가 많아 확인 비용이 낮을 것으로 예상되며, 이를 먼저 확인해 부족액 범위([-inf, 239923.89])를 좁히는 데 기여할 수 있습니다. 다만 개별 뒤집음 확률이 낮아(2%) 단독으로 판정을 반전시킬 가능성은 낮지만, 가장 확인이 용이하고 비용 대비 정보 가치가 동일한 후보 중 우선순위가 가장 높다고 판단하여 facility_0을 선택합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[추출 실패] '당좌차월한도' 조사했으나 가용액을 특정하지 못함(value_status=unknown) — 다만 약정한도 50,000,000.0는 공시로 확인돼 이 자원의 상한으로 반영(가용액 ≤ 한도) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "bc205402-8f3a-4d3d-ac77-31e163941812",
+          "0454b571-9ade-4922-a457-083f7f564243",
+          "08ef2278-dd51-41c7-b44e-45e498b6392d",
+          "1867eae5-2947-4d8b-ac5f-81fddda4307c",
+          "d708733f-f1ef-4771-b89d-f019e613f29a",
+          "5699d113-ac61-43ff-aa45-9545cb4e0ef3"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "rank_unknowns",
+        "description": "[라운드 2] '어음할인한도' 선택 — 두 후보(facility_1 어음할인한도, facility_2 무역금융약정한도)는 동일 유형('other')으로 과거 이력 지표(뒤집음 비율 2%, 평균 비용 $0.0593, 평균 호출 2.0회, π=0.3)가 완전히 동일하여 통계적으로 우선순위 차이가 없습니다. 이런 동점 상황에서는 공시 문서상 일반적으로 더 먼저 기재되고 구조가 단순하여 가용(미인출) 금액을 직접 확인하기 쉬운 항목을 우선 조사하는 것이 효율적입니다. 어음할인한도(facility_1)는 통상 한도·인출액 구조가 명확히 공시되어 확인 비용이 상대적으로 낮을 가능성이 크고, 두 자원 모두 조사해야 할 가능성이 높으므로 먼저 facility_1을 조사해 부족액 범위를 좁힌 뒤, 필요 시 facility_2로 이어가는 것이 합리적입니다. 현재 부족액 상한(239,923.9)이 D(309,420.4)에서 현금(69,496.5)을 뺀 값과 거의 일치해 아직 미인출 한도가 전혀 반영되지 않은 상태이므로, 두 시설 중 하나라도 유의미한 가용 금액이 확인되면 임계값 τ=0.0 대비 판정이 뒤집힐 가능성이 있어 즉시 조사가 필요합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "investigate",
+        "description": "[추출 실패] '어음할인한도' 조사했으나 가용액을 특정하지 못함(value_status=unknown) — 다만 약정한도 15,000,000.0는 공시로 확인돼 이 자원의 상한으로 반영(가용액 ≤ 한도) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "dc992a09-5940-4305-9e28-1f9a382e0457",
+          "8d94527a-81e4-4cf8-a2f5-4510b2a54ffc",
+          "3c1c01fd-1b9e-4ee5-9c03-4830e0d12efd",
+          "8d9913f3-b28d-4cb0-8487-aee9154523b5",
+          "010ed83f-fe4d-44bf-8741-5506421b44c1",
+          "99dd0b11-4d58-4e4f-8e24-f99ec83ef31c"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "rank_unknowns",
+        "description": "[라운드 3] '무역금융약정한도' 선택 — 현재 미확인 후보는 facility_2(무역금융약정한도) 하나뿐이므로 다른 대안이 없어 이를 선택합니다. 다만 과거 이력을 보면 'other' 유형은 65건 중 1건(2%)만 판정을 뒤집었고 평균 비용도 $0.0590으로, 발행사 아키타입('다중시설혼재형', 47% 반전율, 평균비용 $0.0333)에 비해 반전 가능성은 낮고 비용은 다소 높은 편입니다(π=0.3). 그럼에도 현재 부족액 범위가 [-inf, 239,923.89]로 광범위하게 열려 있고, D-현금=239,923.9백만 달러의 부족액 추정에서 유일한 미확인 변수인 무역금융약정 가용 금액이 확정되어야 상한선이 좁혀지거나 임계값 τ=0 대비 부족 여부가 확정될 수 있습니다. 공시에서 약정한도 및 인출 현황은 일반적으로 명확히 기재되어 있어 확인 비용이 비교적 낮고 직접 조회가 가능하므로, 다른 대안이 없는 상황에서 이 변수를 조사하는 것이 합리적입니다. 조사 결과 가용 금액이 크면 부족액 상한이 크게 줄어들어 판정이 반전될 수 있고, 작으면 현재의 '부족' 판정이 더 확고해져 조사 비용 대비 정보 가치가 충분합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 10,
+        "stage": "investigate",
+        "description": "[추출 실패] '무역금융약정한도' 조사했으나 가용액을 특정하지 못함(value_status=unknown) — 남은 후보 없음(모두 확인), 근거 부족으로 미결 종료",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "78942ecd-ea92-41dd-80b1-8f7963401711",
+          "8683afe4-f25c-4aa0-a2cb-f99227d3a1aa",
+          "06dee869-1d51-431e-ac26-de5204eed9b4",
+          "fe89f614-1d42-4f31-b23d-d35d0adde28f",
+          "74c46986-188a-4c3f-b79e-5dd212a2a05a",
+          "21ef7ad1-fb0b-4a5c-8998-22b8ed0dbe8e"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 11,
+        "stage": "draft_dd_question",
+        "description": "'무역금융약정한도' 손익분기값 239,923.9 산출 — 실사 질의 1건 작성: 현재 귀사의 무역금융약정한도 중 가용(미인출) 금액이 239,923.9 USD 이상입니까?",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 12,
+        "stage": "terminal",
+        "description": "최종 판정: undetermined (종료 사유: evidence_exhausted, 반증탐색: not_run)",
+        "g_min": null,
+        "g_max": 239923.89285499998,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 15,
+    "llm_calls_used": 8,
+    "cost_usd_used": 0.12730599999999997,
+    "pre_g_min": null,
+    "pre_g_max": 239923.89285499998,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [],
+    "investigated_names": [
+      "facility_0",
+      "facility_1",
+      "facility_2"
+    ],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 3,
+    "current_unknown_name": "facility_2",
+    "current_unknown_reason": "현재 미확인 후보는 facility_2(무역금융약정한도) 하나뿐이므로 다른 대안이 없어 이를 선택합니다. 다만 과거 이력을 보면 'other' 유형은 65건 중 1건(2%)만 판정을 뒤집었고 평균 비용도 $0.0590으로, 발행사 아키타입('다중시설혼재형', 47% 반전율, 평균비용 $0.0333)에 비해 반전 가능성은 낮고 비용은 다소 높은 편입니다(π=0.3). 그럼에도 현재 부족액 범위가 [-inf, 239,923.89]로 광범위하게 열려 있고, D-현금=239,923.9백만 달러의 부족액 추정에서 유일한 미확인 변수인 무역금융약정 가용 금액이 확정되어야 상한선이 좁혀지거나 임계값 τ=0 대비 부족 여부가 확정될 수 있습니다. 공시에서 약정한도 및 인출 현황은 일반적으로 명확히 기재되어 있어 확인 비용이 비교적 낮고 직접 조회가 가능하므로, 다른 대안이 없는 상황에서 이 변수를 조사하는 것이 합리적입니다. 조사 결과 가용 금액이 크면 부족액 상한이 크게 줄어들어 판정이 반전될 수 있고, 작으면 현재의 '부족' 판정이 더 확고해져 조사 비용 대비 정보 가치가 충분합니다.",
+    "round_start_tool_calls_used": 12,
+    "round_start_llm_calls_used": 5,
+    "round_start_cost_usd_used": 0.08191799999999999,
+    "ready_for_recompute": false,
+    "_route_after_investigate": "draft_dd_question",
+    "dd_question": {
+      "computable": true,
+      "decisive_variable": "facility_2",
+      "decisive_variable_label": "무역금융약정한도",
+      "question_text": "현재 귀사의 무역금융약정한도 중 가용(미인출) 금액이 239,923.9 USD 이상입니까?",
+      "breakeven_value": 239923.89285499998,
+      "if_yes": "가용(미인출) 금액이 239,923.9 USD 이상인 경우, 해당 손익분기 기준을 충족하는 것으로 확정됩니다.",
+      "if_no": "가용(미인출) 금액이 239,923.9 USD 미만인 경우, 해당 손익분기 기준을 충족하지 못하는 것으로 판정되며, 추가 확인이나 보완 자료가 필요할 수 있습니다.",
+      "required_data": [
+        "최신 A '무역금융약정한도' 가용액 공시, 또는 발행사 IR 확인 회신"
+      ],
+      "basis": [
+        {
+          "figure": "D (12개월 내 상환 의무)",
+          "value": 309420.37211,
+          "as_of": "2026-03-18",
+          "accession": "20260318001369"
+        },
+        {
+          "figure": "현금성 자산",
+          "value": 69496.479255,
+          "as_of": "2026-03-18",
+          "accession": "20260318001369"
+        }
+      ]
+    },
+    "final_g_min": null,
+    "final_g_max": 239923.89285499998,
+    "final_verdict": "undetermined",
+    "terminal_reason": "evidence_exhausted",
+    "model_id": "claude-sonnet-5",
+    "input_tokens": 83582,
+    "output_tokens": 2732,
+    "falsification_status": "not_run",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "generated_at": "2026-12-11T01:46:09.922741+00:00",
+    "commit": "51d02df",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.1273)"
+  },
+  "company": "성신양회"
+}

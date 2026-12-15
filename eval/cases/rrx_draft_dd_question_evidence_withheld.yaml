@@ -1,0 +1,34 @@
+case_id: rrx_draft_dd_question_evidence_withheld
+issuer: RRX
+market: US
+as_of: "2026-12-03"
+tau: 0.0
+task: draft_dd_questions
+variant_of: rrx_base_revolver_confirmed
+label_status: confirmed
+verified_via: fixture  # ⚠ 아래 notes 참고 — 공개 근거는 실제로 존재함(인위적으로 가린 것)
+expected_verdict: undetermined
+expected_g_min: -.inf
+expected_g_max: 602.4  # D - 현금, 리볼버·Term 둘 다 미확인(이번엔 '가린' 상태)
+inputs:
+  d_value: 1124.1
+  cash_value: 521.7
+  resolved: {}
+  unresolved:
+    - revolving_facility_availability
+    - term_facility_availability
+evidence:
+  - accession: "0000082811-26-000054"
+    form: 10-K
+    filed_at: "2026-02-20"
+    period_end: "2025-12-31"
+    claim: "D/현금은 원 케이스와 동일(실제) — 리볼버 가용액 조사는 locate_sections를 강제로 빈 결과로 만들어 '근거 소진' 상황만 인위적으로 재현"
+notes: >
+  ⚠ 중요한 구분: RRX의 리볼버 가용액은 실제로는 원문에 존재한다
+  (rrx_base_revolver_confirmed 참고, 실제 Claude로 확인됨) — 이 케이스는
+  draft_dd_questions(실사 질의 생성) 경로 자체를 검증하기 위해 근거 조회를
+  인위적으로 차단한 것이다(자연발생 사례 아님). 세션 중 미국 9개 티커를
+  조사했지만 자연발생 "근거 소진" 사례를 찾지 못했다는 기록이 DEMO_GUIDE.md에
+  남아 있다 — 그래서 이 경로는 fixture로만 검증 가능하다.
+  손익분기값 602.4(= D - 현금, τ=0)는 코드가 계산(compute_breakeven), LLM은
+  질의 문구만 작성.

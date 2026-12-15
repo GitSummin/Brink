@@ -1,0 +1,32 @@
+case_id: rrx_base_pre_investigation_undetermined
+issuer: RRX
+market: US
+as_of: "2026-12-03"
+tau: 0.0
+task: initial_solve  # rrx_base_revolver_confirmed와 같은 실행의 "조사 전" 체크포인트 — 그리드의 RRX T2×initial_solve 칸
+variant_of: null
+label_status: confirmed
+verified_via: real_call  # rrx_base_revolver_confirmed를 실행한 그 실행 자체의 initial_solve 단계(2026-12-05 블라인드 파일럿에서 이미 확인)
+expected_verdict: undetermined  # 신용시설 2개 모두 상한 없는 미확인 — 조사 전까지는 정직하게 미결
+expected_g_min: -.inf
+expected_g_max: 602.4  # 1124.1 - 521.7
+inputs:
+  d_value: 1124.1
+  cash_value: 521.7
+  resolved: {}
+  unresolved:
+    - revolving_facility_availability
+    - term_facility_availability
+currency: USD
+unit: 백만 달러
+evidence:
+  - accession: "0000082811-26-000054"
+    form: 10-K
+    filed_at: "2026-02-20"
+    period_end: "2025-12-31"
+    claim: "D=1,124.1 / 현금=521.7 (XBRL 태그, 구조화) — 신용시설 둘 다 조사 전이라 상한 없는 미확인"
+notes: >
+  rrx_base_revolver_confirmed(조사 후, 충족확정)의 바로 앞 단계 — 같은 실제
+  실행(2026-12-05 블라인드 파일럿)의 trace 중 "initial_solve" 단계 값을
+  그대로 가져온 것이라 별도 실행이 필요 없었다. 72건 그리드의
+  "RRX T2×initial_solve" 칸을 채운다(eval/cases/README.md 참고).

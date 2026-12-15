@@ -1,0 +1,13 @@
+{
+  "_comment": "실제 Claude(claude-haiku-4-5) 응답 재현(2026-12-09, 시장별 지원 확대 — Tupperware FY2022 10-K 접수번호 0001008654-23-000079 실 원문으로 확인): 이 10-K는 코베넌트 위반·채무 재조정 서술 위주라, RRX/Duke Energy 식의 기초/기말 장기부채 잔액 증감표 자체가 없다 — found=false. 실제 호출 비용 $0.007478(위치 질의 2건 합산) 중 이 파일이 그 절반.",
+  "parsed": {
+    "found": false,
+    "debt_scope_description": "",
+    "unit_declared": null,
+    "beginning_balance_text": null,
+    "issuances_text": null,
+    "repayments_text": null,
+    "other_adjustments_text": null,
+    "ending_balance_text": null
+  }
+}

@@ -1,0 +1,587 @@
+{
+  "state": {
+    "ticker": "HCA",
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "case_id": "69a442f9-f6e6-498d-9888-d0e0d9c1d07b",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 18,
+    "max_llm_calls": 12,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "0000860730",
+    "filing_accession": "0001193125-26-044769",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-10",
+    "filing_primary_document": "hca-20251231.htm",
+    "issuer_id": "0000860730",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0001193125-26-044769",
+      "form_label": "10-K",
+      "filed_at": "2026-02-10",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "hca-20251231.htm",
+        "cik": "0000860730"
+      }
+    },
+    "d_value": 4889.0,
+    "cash_value": 1040.0,
+    "d_tag": "DebtCurrent",
+    "candidate_upper_bounds": {
+      "commercial_paper_program_3": 4000.0
+    },
+    "d_value_anchor": 4889.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": null,
+    "credit_facility_candidates": [
+      {
+        "name": "senior_secured_asset_based_revolving_credit_facility_0",
+        "label": "Senior Secured Asset-Based Revolving Credit Facility",
+        "resource_type": "revolving",
+        "description": "Senior Secured Asset-Based Revolving Credit Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "Senior Secured Asset-Based Revolving Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'Senior Secured Asset-Based Revolving Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Senior Secured Asset-Based",
+          "Revolving",
+          "Credit Facility"
+        ]
+      },
+      {
+        "name": "senior_secured_revolving_cash_flow_credit_facility_1",
+        "label": "Senior Secured Revolving Cash Flow Credit Facility",
+        "resource_type": "revolving",
+        "description": "Senior Secured Revolving Cash Flow Credit Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "Senior Secured Revolving Cash Flow Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'Senior Secured Revolving Cash Flow Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Senior Secured",
+          "Revolving Cash Flow",
+          "Credit Facility"
+        ]
+      },
+      {
+        "name": "senior_secured_term_loan_facility_2",
+        "label": "Senior Secured Term Loan Facility",
+        "resource_type": "term_loan",
+        "description": "Senior Secured Term Loan Facility(term_loan) 가용(미인출) 금액 미확인",
+        "query": "Senior Secured Term Loan Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'Senior Secured Term Loan Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Senior Secured",
+          "Term Loan",
+          "Facility"
+        ]
+      },
+      {
+        "name": "commercial_paper_program_3",
+        "label": "Commercial Paper Program",
+        "resource_type": "other",
+        "description": "Commercial Paper Program(other) 가용(미인출) 금액 미확인",
+        "query": "Commercial Paper Program available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'Commercial Paper Program' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Commercial Paper",
+          "Program"
+        ]
+      },
+      {
+        "name": "senior_unsecured_credit_facility_4",
+        "label": "Senior Unsecured Credit Facility",
+        "resource_type": "revolving",
+        "description": "Senior Unsecured Credit Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "Senior Unsecured Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'Senior Unsecured Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Senior Unsecured",
+          "Credit Facility"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "mismatch",
+      "epsilon": 2185000000.0,
+      "pct_of_beginning": 0.05700049565648397,
+      "debt_scope": "비유동 장기부채만(유동성 대체분 미보고 — 장기부채 합계 중 일부만 비교)",
+      "source": "xbrl",
+      "reasons": [
+        "참고: ['LongTermDebtNoncurrent']만으로 비교(두 해 모두 동일) — ['LongTermDebtCurrent'] 미보고, 총부채 중 일부만 포함할 수 있음"
+      ],
+      "basis": [
+        {
+          "label": "LongTermDebtNoncurrent",
+          "value": 41603000000.0,
+          "period_end": "2025-12-31",
+          "tag": "LongTermDebtNoncurrent",
+          "accession": "0001193125-26-044769"
+        },
+        {
+          "label": "LongTermDebtCurrent",
+          "value": null,
+          "period_end": null,
+          "tag": "LongTermDebtCurrent",
+          "accession": null
+        },
+        {
+          "label": "LongTermDebtNoncurrent(기초)",
+          "value": 38333000000.0,
+          "period_end": "2024-12-31",
+          "tag": "LongTermDebtNoncurrent",
+          "accession": "0001193125-26-044769"
+        },
+        {
+          "label": "LongTermDebtCurrent(기초)",
+          "value": null,
+          "period_end": null,
+          "tag": "LongTermDebtCurrent",
+          "accession": null
+        },
+        {
+          "label": "ProceedsFromIssuanceOfLongTermDebt",
+          "value": 8474000000.0,
+          "period_end": "2025-12-31",
+          "tag": "ProceedsFromIssuanceOfLongTermDebt",
+          "accession": "0001193125-26-044769"
+        },
+        {
+          "label": "RepaymentsOfLongTermDebt",
+          "value": 7389000000.0,
+          "period_end": "2025-12-31",
+          "tag": "RepaymentsOfLongTermDebt",
+          "accession": "0001193125-26-044769"
+        }
+      ],
+      "materiality_applied": true,
+      "flag": {
+        "code": "roll_forward_residual",
+        "severity": "warning",
+        "message": "부채 증감 항등식 잔차 ε=2,185,000,000.0 (기초 대비 5.7%) — 공급망금융·SPV 보증 등 누락 부채 가능성, 추가 조사 필요."
+      },
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "79a34c72-6c9f-40dc-8f8c-bdd097ee7bff",
+        "description": "12개월 내 상환 원금 (대차대조표 유동성 분류 태그 — 만기 스케줄 태그 없음)",
+        "accession": "0001193125-26-044769",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "67ca6842-5fd1-423c-9ff1-a66c05c87fab",
+        "description": "현금성 자산",
+        "accession": "0001193125-26-044769",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "856577fd-0942-4375-9325-a66439a94fc9",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001193125-26-044769",
+        "source": "full_text"
+      },
+      {
+        "span_id": "8c21ecab-74d9-427e-aa11-1343234c5738",
+        "description": "Senior Secured Asset-Based Revolving Credit Facility 가용액 (원문)",
+        "accession": "0001193125-26-044769",
+        "source": "full_text"
+      },
+      {
+        "span_id": "e0c0d377-edfa-4a2b-8e32-615298c41ef1",
+        "description": "Senior Secured Asset-Based Revolving Credit Facility 가용액 (원문)",
+        "accession": "0001193125-26-044769",
+        "source": "full_text"
+      },
+      {
+        "span_id": "6facf8ea-6a8f-4f95-a68a-e6c005b61c80",
+        "description": "Senior Secured Asset-Based Revolving Credit Facility 가용액 (원문)",
+        "accession": "0001193125-26-044769",
+        "source": "full_text"
+      },
+      {
+        "span_id": "d045774e-c7b5-4a07-91e6-1893b9842627",
+        "description": "Senior Secured Revolving Cash Flow Credit Facility 가용액 (원문)",
+        "accession": "0001193125-26-044769",
+        "source": "full_text"
+      },
+      {
+        "span_id": "5a24d266-3391-455e-a22c-025061ad0277",
+        "description": "Senior Secured Revolving Cash Flow Credit Facility 가용액 (원문)",
+        "accession": "0001193125-26-044769",
+        "source": "full_text"
+      },
+      {
+        "span_id": "dec56d4e-b073-4b2f-863e-4c8c3caa1ee0",
+        "description": "Senior Secured Revolving Cash Flow Credit Facility 가용액 (원문)",
+        "accession": "0001193125-26-044769",
+        "source": "full_text"
+      },
+      {
+        "span_id": "26b73f71-b7a3-429c-9552-da2a7a487d43",
+        "description": "Senior Unsecured Credit Facility 가용액 (원문)",
+        "accession": "0001193125-26-044769",
+        "source": "full_text"
+      },
+      {
+        "span_id": "d8882ca4-d775-4166-8b6d-558ce706ab4e",
+        "description": "Senior Unsecured Credit Facility 가용액 (원문)",
+        "accession": "0001193125-26-044769",
+        "source": "full_text"
+      },
+      {
+        "span_id": "a9a9a1ce-e81c-44d6-9c9d-daf55782b2c5",
+        "description": "Senior Unsecured Credit Facility 가용액 (원문)",
+        "accession": "0001193125-26-044769",
+        "source": "full_text"
+      },
+      {
+        "span_id": "e3012808-e6a6-4ad4-8df1-7b71e8417d8b",
+        "description": "Commercial Paper Program 가용액 (원문)",
+        "accession": "0001193125-26-044769",
+        "source": "full_text"
+      },
+      {
+        "span_id": "f7cd2364-eb52-480f-8e76-10b154fc6099",
+        "description": "Commercial Paper Program 가용액 (원문)",
+        "accession": "0001193125-26-044769",
+        "source": "full_text"
+      },
+      {
+        "span_id": "d5a91496-5b3e-42e8-a4a3-4e3b52bef59a",
+        "description": "Commercial Paper Program 가용액 (원문)",
+        "accession": "0001193125-26-044769",
+        "source": "full_text"
+      },
+      {
+        "span_id": "e5301650-d68f-459d-bad2-14fa828f9004",
+        "description": "Senior Secured Term Loan Facility 가용액 (원문)",
+        "accession": "0001193125-26-044769",
+        "source": "full_text"
+      },
+      {
+        "span_id": "1b76a68b-ab64-4946-9a75-389f8b3b9d5a",
+        "description": "Senior Secured Term Loan Facility 가용액 (원문)",
+        "accession": "0001193125-26-044769",
+        "source": "full_text"
+      },
+      {
+        "span_id": "859bfd97-2880-485b-92c4-fed74023279d",
+        "description": "Senior Secured Term Loan Facility 가용액 (원문)",
+        "accession": "0001193125-26-044769",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=4,889.0, 현금=1,040.0 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 5건 발견: 'Senior Secured Asset-Based Revolving Credit Facility', 'Senior Secured Revolving Cash Flow Credit Facility', 'Senior Secured Term Loan Facility', 'Commercial Paper Program', 'Senior Unsecured Credit Facility'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "856577fd-0942-4375-9325-a66439a94fc9"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[불일치] 비교 범위: 비유동 장기부채만(유동성 대체분 미보고 — 장기부채 합계 중 일부만 비교) (잔차 ε=2,185,000,000.0, 기초 대비 5.7%)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 5건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 3849.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] 'Senior Secured Asset-Based Revolving Credit Facility' 선택 — revolving 유형 후보(0, 1, 4)는 모두 과거 이력상 뒤집힘 비율 66%, 평균 비용 $0.0226, π=29.2로 동일하게 가장 높은 조사 효율을 보입니다. 이는 term_loan(0%, π=0.0)이나 other/CP(1%, π=0.2) 유형보다 훨씬 판정을 반전시킬 가능성이 크면서 비용은 더 낮습니다. 동일 조건의 세 revolving 후보 중에서는 ABL Revolving Credit Facility가 일반적으로 가용성(borrowing base 제약)이 가장 먼저 공시되고 확인이 용이한 시설이며, 자산담보부 구조상 가용 한도 정보가 재무제표 주석에 명확히 수치로 제시되는 경우가 많아 조사 비용이 가장 낮을 것으로 판단됩니다. 또한 ABL 시설은 보통 다른 revolving 시설보다 규모가 크거나 우선 순위가 높아, 가용 금액이 확인되면 부족액 범위(D-현금=3,849백만 달러)를 임계값 τ=0 이하로 낮출 가능성(판정 반전 가능성)이 가장 큽니다. 따라서 가장 먼저 이 변수를 조사하는 것이 합리적입니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[추출 실패] 'Senior Secured Asset-Based Revolving Credit Facility' 조사했으나 가용액을 특정하지 못함(value_status=unknown) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "8c21ecab-74d9-427e-aa11-1343234c5738",
+          "e0c0d377-edfa-4a2b-8e32-615298c41ef1",
+          "6facf8ea-6a8f-4f95-a68a-e6c005b61c80"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "rank_unknowns",
+        "description": "[라운드 2] 'Senior Secured Revolving Cash Flow Credit Facility' 선택 — 두 개의 revolving 유형 후보(1번, 4번)가 동일하게 과거 뒤집음 비율 66%, 평균 비용 $0.0226, π=29.1로 가장 높은 조사 효율을 보입니다. 이는 term_loan(0%) 및 other(1%) 유형보다 판정을 반전시킬 가능성이 훨씬 크고 비용도 낮습니다. 동일 조건의 두 revolving 후보 중, 선순위 담보(Senior Secured) 구조인 1번을 우선 선택합니다. 일반적으로 담보부 회전신용시설은 기업의 1차 유동성 완충장치로 기능하며, 공시상 가용 한도 정보가 가장 명확하고 표준화되어 확인 비용이 낮은 편입니다. 현재 부족액 상한이 3,849백만 달러로 이 시설의 가용 금액이 충분히 크다면 임계값 0을 상회로 반전시킬 수 있어 조사 우선순위로 적합합니다. 이후 결과에 따라 4번(Senior Unsecured Credit Facility)도 동일 효율성으로 후속 조사 대상으로 고려할 수 있습니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "investigate",
+        "description": "[추출 실패] 'Senior Secured Revolving Cash Flow Credit Facility' 조사했으나 가용액을 특정하지 못함(value_status=unknown) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "d045774e-c7b5-4a07-91e6-1893b9842627",
+          "5a24d266-3391-455e-a22c-025061ad0277",
+          "dec56d4e-b073-4b2f-863e-4c8c3caa1ee0"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "rank_unknowns",
+        "description": "[라운드 3] 'Senior Unsecured Credit Facility' 선택 — 세 후보 중 revolving 유형인 Senior Unsecured Credit Facility가 과거 이력상 판정을 뒤집은 비율이 66%(264건 중 173건)로 가장 높고, 평균 조사 비용은 $0.0226으로 가장 낮아 π(뒤집은 비율/평균비용)=29.0로 압도적으로 우수합니다. 반면 term_loan 유형은 뒤집은 사례가 0%(π=0.0)이고, other 유형(CP 프로그램)은 1%에 불과해(π=0.2) 판정을 반전시킬 가능성이 매우 낮습니다. 현재 부족액 상한이 3,849백만 달러로 D-현금(3,849백만 달러)과 거의 일치하는 상황에서, 가용성이 큰 리볼빙 크레딧 시설의 미인출 한도가 확인되면 부족액 상한이 크게 낮아지거나 음수(판정 반전)로 전환될 가능성이 가장 높습니다. 따라서 반전 가능성과 조사 비용 효율성 모두를 고려할 때 이 변수를 최우선으로 조사해야 합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 10,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 교차검증 불일치] 'Senior Unsecured Credit Facility' 추출값 5,793.0에 대한 독립 재검증 불일치 (제안값 5.8) — 발췌문에 따르면 \"As of December 31, 2025, we had availability of $5.779 billion under our senior unsecured credit facility\" 및 뒤에서도 \"$5.779 billion and $5.664 billion available as of December 31, 2025 and January 31, 2026, respectively\"라고 명시되어 있다. 따라서 2025년 12월 31일 기준 가용 금액은 5.779 billion(즉 5,779백만)이며, 후보 수치인 5,793.0은 발췌문 어디에도 나타나지 않는다. — 미확인으로 유지 — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "26b73f71-b7a3-429c-9552-da2a7a487d43",
+          "d8882ca4-d775-4166-8b6d-558ce706ab4e",
+          "a9a9a1ce-e81c-44d6-9c9d-daf55782b2c5"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 11,
+        "stage": "rank_unknowns",
+        "description": "[라운드 4] 'Commercial Paper Program' 선택 — 두 후보 모두 과거 이력상 판정 반전 비율이 매우 낮지만(term_loan 0% vs other 1%), π(반전비율/평균비용) 지표로 비교하면 commercial_paper_program_3(0.2)이 senior_secured_term_loan_facility_2(0.0)보다 월등히 높습니다. 즉 같은 유형 자원이 과거에 판정을 뒤집은 사례가 상대적으로 더 있었고, 평균 조사 비용도 $0.0591로 term_loan의 $0.0668보다 낮아 조사 효율이 더 좋습니다. 또한 Commercial Paper Program의 미인출 가용액은 공시에서 프로그램 한도와 발행잔액 차이로 비교적 명확히 확인 가능해 조사 비용이 낮을 것으로 기대됩니다. 반면 term_loan 가용(미인출) 한도는 과거 18건 조사에서 단 한 번도 판정을 뒤집은 적이 없어 현재의 큰 음의 하한을 가진 부족액 범위([-inf, 3849.0])를 반전시킬 가능성이 낮다고 판단됩니다. 따라서 확인 비용 대비 판정 반전 가능성이 더 높은 commercial_paper_program_3을 우선 조사합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 12,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 교차검증 불일치] 'Commercial Paper Program' 추출값 1,793.0에 대한 독립 재검증 불일치 — 발췌문에는 Commercial Paper Program의 최대 한도($4.000억 달러)와 2025년 12월 31일 기준 발행잔액($2.207억 달러)만 명시되어 있을 뿐, '가용(미인출) 금액'을 직접 언급하는 문구는 없습니다. 단순 계산(4.000-2.207=1.793)으로 1.793억 달러를 도출할 수는 있으나, 이는 본문에서 직접 제시된 수치가 아니라 추정치이며, 신용공여한도($5.779억 달러의 가용액 등)와 혼동될 위험이 있습니다. 따라서 후보 수치를 그대로 확정할 근거가 부족하여 corrected_value를 제시하지 않고 불확실성을 표시합니다. — 미확인으로 유지 (다만 약정한도 4,000.0는 공시로 확인돼 상한으로 반영) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "e3012808-e6a6-4ad4-8df1-7b71e8417d8b",
+          "f7cd2364-eb52-480f-8e76-10b154fc6099",
+          "d5a91496-5b3e-42e8-a4a3-4e3b52bef59a"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 13,
+        "stage": "rank_unknowns",
+        "description": "[라운드 5] 'Senior Secured Term Loan Facility' 선택 — 현재 미확인 후보가 senior_secured_term_loan_facility_2 하나뿐이므로 다른 대안이 없어 이를 선택할 수밖에 없다. 다만 과거 이력을 보면 term_loan 유형은 18건 조사 중 0건에서 판정을 뒤집은 바 있어(0%, π=0.0) 반전 가능성은 낮고 평균 비용도 $0.0668로 발행사 아키타입 평균($0.0358)보다 높아 효율이 낮은 편이다. 그럼에도 불구하고 현재 부족액 범위가 [-inf, 3849.0]로 미결 상태이고, 가용(미인출) 여신 금액은 D(4,889.0백만 달러)와 현금(1,040.0백만 달러) 간의 격차(3,849.0백만 달러)를 직접적으로 줄이거나 메울 수 있는 유동성 완충 요소이므로, 공시 문서(신용계약의 commitment schedule 또는 availability 조항)에서 비교적 쉽게 확인 가능하다. 즉 반전 확률 자체는 과거 통계상 낮지만, 이 변수가 부족액 산정식에 직접 들어가는 구조적 요인이고 달리 조사할 변수가 없는 상황이므로, 확인 비용 대비 판정의 확실성을 높이기 위해 우선 조사 대상으로 선정한다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 14,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 교차검증 불일치] 'Senior Secured Term Loan Facility' 추출값 0.0에 대한 독립 재검증 불일치 — 발췌문에는 'Senior Secured Term Loan Facility'와 관련하여 (1) 2024년 말 잔액 $1.238billion이 존재했고 2025년 중 이 시설 전체가 종료(terminated)되었다는 내용, (2) 부채 일람표상 2025년 '—'(0), 2024년 1,238(백만 달러) 수치만 나타난다. 이는 차입 잔액(outstanding balance)이지 '가용(미인출) 한도(availability/undrawn capacity)'가 아니다. 이 시설은 term loan으로 통상 가용 한도라는 개념이 별도로 공시되지 않으며, 2025년 중 해당 시설 자체가 폐지되어 가용 금액이라는 항목이 의미가 없다. 발췌문 어디에도 'Senior Secured Term Loan Facility'의 availability(가용 금액)를 직접 명시한 문장이 없다. 후보값 0.0은 잔액이 0이라는 사실과 혼동된 것으로 보이며, 이는 '가용 금액'의 정의와 다르다. 따라서 후보값에 동의할 수 없고, 더 적합한 수치도 발췌문에서 찾을 수 없다. — 미확인으로 유지 — 예산 소진으로 종료",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "e5301650-d68f-459d-bad2-14fa828f9004",
+          "1b76a68b-ab64-4946-9a75-389f8b3b9d5a",
+          "859bfd97-2880-485b-92c4-fed74023279d"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 15,
+        "stage": "draft_dd_question",
+        "description": "'Senior Secured Term Loan Facility' 손익분기값 3,849.0 산출 — 실사 질의 1건 작성: Senior Secured Term Loan Facility의 확정(검증된) 가용액이 3,849.0 이상입니까?",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 16,
+        "stage": "terminal",
+        "description": "최종 판정: undetermined (종료 사유: budget_exhausted, 반증탐색: not_run)",
+        "g_min": null,
+        "g_max": 3849.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 19,
+    "llm_calls_used": 14,
+    "cost_usd_used": 0.191462,
+    "pre_g_min": null,
+    "pre_g_max": 3849.0,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [],
+    "investigated_names": [
+      "senior_secured_asset_based_revolving_credit_facility_0",
+      "senior_secured_revolving_cash_flow_credit_facility_1",
+      "senior_unsecured_credit_facility_4",
+      "commercial_paper_program_3",
+      "senior_secured_term_loan_facility_2"
+    ],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 5,
+    "current_unknown_name": "senior_secured_term_loan_facility_2",
+    "current_unknown_reason": "현재 미확인 후보가 senior_secured_term_loan_facility_2 하나뿐이므로 다른 대안이 없어 이를 선택할 수밖에 없다. 다만 과거 이력을 보면 term_loan 유형은 18건 조사 중 0건에서 판정을 뒤집은 바 있어(0%, π=0.0) 반전 가능성은 낮고 평균 비용도 $0.0668로 발행사 아키타입 평균($0.0358)보다 높아 효율이 낮은 편이다. 그럼에도 불구하고 현재 부족액 범위가 [-inf, 3849.0]로 미결 상태이고, 가용(미인출) 여신 금액은 D(4,889.0백만 달러)와 현금(1,040.0백만 달러) 간의 격차(3,849.0백만 달러)를 직접적으로 줄이거나 메울 수 있는 유동성 완충 요소이므로, 공시 문서(신용계약의 commitment schedule 또는 availability 조항)에서 비교적 쉽게 확인 가능하다. 즉 반전 확률 자체는 과거 통계상 낮지만, 이 변수가 부족액 산정식에 직접 들어가는 구조적 요인이고 달리 조사할 변수가 없는 상황이므로, 확인 비용 대비 판정의 확실성을 높이기 위해 우선 조사 대상으로 선정한다.",
+    "round_start_tool_calls_used": 16,
+    "round_start_llm_calls_used": 11,
+    "round_start_cost_usd_used": 0.139068,
+    "ready_for_recompute": false,
+    "_route_after_investigate": "draft_dd_question",
+    "dd_question": {
+      "computable": true,
+      "decisive_variable": "senior_secured_term_loan_facility_2",
+      "decisive_variable_label": "Senior Secured Term Loan Facility",
+      "question_text": "Senior Secured Term Loan Facility의 확정(검증된) 가용액이 3,849.0 이상입니까?",
+      "breakeven_value": 3849.0,
+      "if_yes": "예 — 해당 자원만으로 부족액 범위의 상한이 임계값 이하로 내려가 충족확정으로 종결됩니다.",
+      "if_no": "아니오 — 더 이상 미확인 변수가 없으므로 부족확정으로 귀결됩니다.",
+      "required_data": [
+        "최신 10-Q 'Senior Secured Term Loan Facility' 가용액 공시, 또는 발행사 IR 확인 회신"
+      ],
+      "basis": [
+        {
+          "figure": "D (12개월 내 상환 의무)",
+          "value": 4889.0,
+          "as_of": "2026-02-10",
+          "accession": "0001193125-26-044769"
+        },
+        {
+          "figure": "현금성 자산",
+          "value": 1040.0,
+          "as_of": "2026-02-10",
+          "accession": "0001193125-26-044769"
+        }
+      ]
+    },
+    "final_g_min": null,
+    "final_g_max": 3849.0,
+    "final_verdict": "undetermined",
+    "terminal_reason": "budget_exhausted",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 42051,
+    "output_tokens": 3954,
+    "falsification_status": "not_run",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "generated_at": "2026-12-11T02:03:08.109134+00:00",
+    "commit": "51d02df",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.1915)"
+  },
+  "company": "HCA Healthcare, Inc."
+}

@@ -1,0 +1,419 @@
+{
+  "state": {
+    "ticker": "AAL",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "63e4e00b-621c-4774-840f-662f316c112c",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "0000006201",
+    "filing_accession": "0000006201-26-000014",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-18",
+    "filing_primary_document": "aal-20251231.htm",
+    "issuer_id": "0000006201",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0000006201-26-000014",
+      "form_label": "10-K",
+      "filed_at": "2026-02-18",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "aal-20251231.htm",
+        "cik": "0000006201"
+      }
+    },
+    "d_value": 3641.0,
+    "cash_value": 1056.0,
+    "d_tag": "LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths",
+    "d_value_anchor": 3641.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": 3641000000.0,
+    "_maturity_value": 3641000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "2023_revolving_facility_0",
+        "label": "2023 Revolving Facility",
+        "resource_type": "revolving",
+        "description": "2023 Revolving Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "2023 Revolving Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q '2023 Revolving Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "2023",
+          "Revolving",
+          "Facility"
+        ]
+      },
+      {
+        "name": "2023_term_loan_facility_1",
+        "label": "2023 Term Loan Facility",
+        "resource_type": "term_loan",
+        "description": "2023 Term Loan Facility(term_loan) 가용(미인출) 금액 미확인",
+        "query": "2023 Term Loan Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q '2023 Term Loan Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "2023",
+          "Term Loan",
+          "Facility"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "확인 안 됨",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 참고: ['LongTermDebtCurrent']만으로 비교(두 해 모두 동일) — ['LongTermDebtNoncurrent'] 미보고, 총부채 중 일부만 포함할 수 있음",
+        "[XBRL] 상환 태그(RepaymentsOfLongTermDebt, RepaymentsOfLongTermLinesOfCredit, RepaymentsOfOtherLongTermDebt) 중 같은 기말일(2025-12-31)·~1년 구간의 사실 없음",
+        "[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 발행: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 상환: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)",
+        "[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "발행",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기타 조정",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.014078
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "07629532-9b69-4df5-880e-fe6250b8183f",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0000006201-26-000014",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "1dbdfa46-2190-4243-b2b6-b62f57c8381e",
+        "description": "현금성 자산",
+        "accession": "0000006201-26-000014",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "ae8547b1-41c4-414a-a4f8-86f8bdb86cca",
+        "description": "대차대조표 유동성 분류 태그 (비교용)",
+        "accession": "0000006201-26-000014",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "67da6a72-d563-4423-8b9d-c234b28be066",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000006201-26-000014",
+        "source": "full_text"
+      },
+      {
+        "span_id": "06d89e09-38e4-49b6-b152-e8c3189d2179",
+        "description": "2023 Revolving Facility 가용액 (원문)",
+        "accession": "0000006201-26-000014",
+        "source": "full_text"
+      },
+      {
+        "span_id": "6b704adc-c056-4415-b3f3-48dcfc99690b",
+        "description": "2023 Revolving Facility 가용액 (원문)",
+        "accession": "0000006201-26-000014",
+        "source": "full_text"
+      },
+      {
+        "span_id": "250d0f20-dbe5-4257-9fdd-8e434b3a7686",
+        "description": "2023 Revolving Facility 가용액 (원문)",
+        "accession": "0000006201-26-000014",
+        "source": "full_text"
+      },
+      {
+        "span_id": "0c050595-e777-4255-91a1-97093192cade",
+        "description": "2023 Revolving Facility 가용액 (원문)",
+        "accession": "0000006201-26-000014",
+        "source": "full_text"
+      },
+      {
+        "span_id": "2b081acc-3d27-402c-8eff-699237e5cebd",
+        "description": "2023 Revolving Facility 가용액 (원문)",
+        "accession": "0000006201-26-000014",
+        "source": "full_text"
+      },
+      {
+        "span_id": "37053c05-c37a-4e7b-b721-2fd804ed5bfb",
+        "description": "2023 Term Loan Facility 가용액 (원문)",
+        "accession": "0000006201-26-000014",
+        "source": "full_text"
+      },
+      {
+        "span_id": "e8ac47f8-9ecd-42cc-b55a-84b284f9fcf7",
+        "description": "2023 Term Loan Facility 가용액 (원문)",
+        "accession": "0000006201-26-000014",
+        "source": "full_text"
+      },
+      {
+        "span_id": "e29eeabe-a171-4546-9937-093e1a851e83",
+        "description": "2023 Term Loan Facility 가용액 (원문)",
+        "accession": "0000006201-26-000014",
+        "source": "full_text"
+      },
+      {
+        "span_id": "84005ac0-8951-49b9-ae0e-78ace7ac76ed",
+        "description": "2023 Term Loan Facility 가용액 (원문)",
+        "accession": "0000006201-26-000014",
+        "source": "full_text"
+      },
+      {
+        "span_id": "830619f6-2381-4d27-846e-4322af2f0e42",
+        "description": "2023 Term Loan Facility 가용액 (원문)",
+        "accession": "0000006201-26-000014",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=3,641.0, 현금=1,056.0 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 2건 발견: '2023 Revolving Facility', '2023 Term Loan Facility'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "67da6a72-d563-4423-8b9d-c234b28be066"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 확인 안 됨",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 2건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 2585.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] '2023 Revolving Facility' 선택 — 두 후보 모두 가용(미인출) 금액이 부족액 산정에 직접 영향을 주지만, 과거 이력상 'revolving' 유형은 236건 중 72%(170건)에서 판정을 뒤집었고 평균 비용도 $0.0201로 낮아 π지표(35.9)가 매우 높습니다. 반면 'term_loan' 유형은 16건 중 0건(0%)에서 판정을 뒤집었고 평균 비용도 더 높아(π=0.0) 조사 효용이 거의 없습니다. 따라서 판정 반전 가능성이 크고 확인 비용이 낮은 2023_revolving_facility_0을 우선 조사하는 것이 합리적입니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 교차검증 불일치] '2023 Revolving Facility' 추출값 0.9에 대한 독립 재검증 불일치 — 발췌문에는 2013 Revolving Facility(약 5.19억 달러, 전액 미인출)와 2014 Revolving Facility(약 16억 달러, 전액 미인출)에 대한 구체적 수치가 나와 있지만, '2023 Revolving Facility'의 개별 약정 규모나 가용(미인출) 금액은 명시되어 있지 않습니다. 발췌문에서 언급된 것은 2013/2014/2023 Revolving Facilities 전체 합산 약정액이 '약 29억 달러에서 30억 달러로 증가'했다는 내용뿐이며, 2023 Revolving Facility 단독의 미인출 금액을 특정할 수 있는 근거가 없습니다. 후보값 0.9(9억 달러)는 본문 어디에서도 2023 Revolving Facility와 직접 연결되는 숫자로 나타나지 않으므로 뒷받침되지 않습니다. — 미확인으로 유지 — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "06d89e09-38e4-49b6-b152-e8c3189d2179",
+          "6b704adc-c056-4415-b3f3-48dcfc99690b",
+          "250d0f20-dbe5-4257-9fdd-8e434b3a7686",
+          "0c050595-e777-4255-91a1-97093192cade",
+          "2b081acc-3d27-402c-8eff-699237e5cebd"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "rank_unknowns",
+        "description": "[라운드 2] '2023 Term Loan Facility' 선택 — 현재 유일한 미확인 후보이므로 이를 선택할 수밖에 없으나, 평가는 신중히 해야 합니다. term_loan 유형의 과거 이력을 보면 16건 조사 중 판정을 뒤집은 사례가 0건(0%)으로, 평균 비용($0.0708)도 비교적 높은 편이며 π(뒤집은 비율/평균비용)=0으로 매우 낮습니다. 이는 이 변수가 부족액 범위([-inf, 2585.0])를 반전시킬 가능성이 희박함을 시사합니다. 다만 현재 D(3,641.0)-현금(1,056.0)=2,585.0으로 임계값 τ=0.0과의 차이가 커서 부족액 판정 자체는 이미 음(-)의 방향으로 강하게 기울어 있는 상태이며, 2023 Term Loan Facility의 가용(미인출) 금액이 크다면 현금성 유동성으로 간주되어 부족액을 줄이는 방향으로 작용할 수 있습니다. 하지만 '다중시설혼재형' 아키타입 자체의 반전율(51%)이 상당히 높다는 점을 고려할 때, 이 특정 자원의 낮은 반전 이력(0%)에도 불구하고 현재 유일하게 확인 가능한 변수이며, 공시에서 가용 한도 금액은 비교적 명확하게 기재되어 조사 비용이 낮다고 판단됩니다. 따라서 이 변수를 조사하여 가용 유동성 규모를 확정함으로써 미결 상태인 부족액 범위를 좁히거나 확정하는 것이 합리적입니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "investigate",
+        "description": "[추출 실패] '2023 Term Loan Facility' 조사했으나 가용액을 특정하지 못함(value_status=unknown) — 남은 후보 없음(모두 확인), 근거 부족으로 미결 종료",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "37053c05-c37a-4e7b-b721-2fd804ed5bfb",
+          "e8ac47f8-9ecd-42cc-b55a-84b284f9fcf7",
+          "e29eeabe-a171-4546-9937-093e1a851e83",
+          "84005ac0-8951-49b9-ae0e-78ace7ac76ed",
+          "830619f6-2381-4d27-846e-4322af2f0e42"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "draft_dd_question",
+        "description": "'2023 Term Loan Facility' 손익분기값 2,585.0 산출 — 실사 질의 1건 작성: 2023 Term Loan Facility의 현재 가용(미인출) 금액이 2,585.0 USD 이상입니까?",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 10,
+        "stage": "terminal",
+        "description": "최종 판정: undetermined (종료 사유: evidence_exhausted, 반증탐색: not_run)",
+        "g_min": null,
+        "g_max": 2585.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 13,
+    "llm_calls_used": 7,
+    "cost_usd_used": 0.08501199999999999,
+    "pre_g_min": null,
+    "pre_g_max": 2585.0,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [],
+    "investigated_names": [
+      "2023_revolving_facility_0",
+      "2023_term_loan_facility_1"
+    ],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 2,
+    "current_unknown_name": "2023_term_loan_facility_1",
+    "current_unknown_reason": "현재 유일한 미확인 후보이므로 이를 선택할 수밖에 없으나, 평가는 신중히 해야 합니다. term_loan 유형의 과거 이력을 보면 16건 조사 중 판정을 뒤집은 사례가 0건(0%)으로, 평균 비용($0.0708)도 비교적 높은 편이며 π(뒤집은 비율/평균비용)=0으로 매우 낮습니다. 이는 이 변수가 부족액 범위([-inf, 2585.0])를 반전시킬 가능성이 희박함을 시사합니다. 다만 현재 D(3,641.0)-현금(1,056.0)=2,585.0으로 임계값 τ=0.0과의 차이가 커서 부족액 판정 자체는 이미 음(-)의 방향으로 강하게 기울어 있는 상태이며, 2023 Term Loan Facility의 가용(미인출) 금액이 크다면 현금성 유동성으로 간주되어 부족액을 줄이는 방향으로 작용할 수 있습니다. 하지만 '다중시설혼재형' 아키타입 자체의 반전율(51%)이 상당히 높다는 점을 고려할 때, 이 특정 자원의 낮은 반전 이력(0%)에도 불구하고 현재 유일하게 확인 가능한 변수이며, 공시에서 가용 한도 금액은 비교적 명확하게 기재되어 조사 비용이 낮다고 판단됩니다. 따라서 이 변수를 조사하여 가용 유동성 규모를 확정함으로써 미결 상태인 부족액 범위를 좁히거나 확정하는 것이 합리적입니다.",
+    "round_start_tool_calls_used": 10,
+    "round_start_llm_calls_used": 4,
+    "round_start_cost_usd_used": 0.055306999999999995,
+    "ready_for_recompute": false,
+    "_route_after_investigate": "draft_dd_question",
+    "dd_question": {
+      "computable": true,
+      "decisive_variable": "2023_term_loan_facility_1",
+      "decisive_variable_label": "2023 Term Loan Facility",
+      "question_text": "2023 Term Loan Facility의 현재 가용(미인출) 금액이 2,585.0 USD 이상입니까?",
+      "breakeven_value": 2585.0,
+      "if_yes": "가용 금액이 손익분기 수치인 2,585.0 USD 이상으로 확인되어, 해당 차입 여력 기준은 충족하는 것으로 판정됩니다.",
+      "if_no": "가용 금액이 손익분기 수치인 2,585.0 USD에 미달하는 것으로, 해당 차입 여력 기준은 충족하지 못하는 것으로 판정되며 추가 확인 또는 후속 질의가 필요합니다.",
+      "required_data": [
+        "최신 10-Q '2023 Term Loan Facility' 가용액 공시, 또는 발행사 IR 확인 회신"
+      ],
+      "basis": [
+        {
+          "figure": "D (12개월 내 상환 의무)",
+          "value": 3641.0,
+          "as_of": "2026-02-18",
+          "accession": "0000006201-26-000014"
+        },
+        {
+          "figure": "현금성 자산",
+          "value": 1056.0,
+          "as_of": "2026-02-18",
+          "accession": "0000006201-26-000014"
+        }
+      ]
+    },
+    "final_g_min": null,
+    "final_g_max": 2585.0,
+    "final_verdict": "undetermined",
+    "terminal_reason": "evidence_exhausted",
+    "model_id": "claude-sonnet-5",
+    "input_tokens": 21264,
+    "output_tokens": 1815,
+    "falsification_status": "not_run",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-10T07:16:47.078364+00:00",
+    "commit": "a3b8c1f",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0850)"
+  },
+  "company": "American Airlines Group Inc."
+}

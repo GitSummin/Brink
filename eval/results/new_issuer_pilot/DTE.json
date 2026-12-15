@@ -1,0 +1,674 @@
+{
+  "state": {
+    "ticker": "DTE",
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "case_id": "d733c560-9685-4805-8c84-65373610e409",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 24,
+    "max_llm_calls": 18,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "0000936340",
+    "filing_accession": "0000936340-26-000054",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-17",
+    "filing_primary_document": "dte-20251231.htm",
+    "issuer_id": "0000936340",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0000936340-26-000054",
+      "form_label": "10-K",
+      "filed_at": "2026-02-17",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "dte-20251231.htm",
+        "cik": "0000936340"
+      }
+    },
+    "d_value": 1352.0,
+    "cash_value": 208.0,
+    "d_tag": "LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths",
+    "candidate_upper_bounds": {
+      "demand_financing_agreement_clearing_agent_7": 200.0,
+      "unsecured_letter_of_credit_facility_expiring_february_2027_0": 200.0,
+      "unsecured_letter_of_credit_facilities_expiring_june_2028_1": 150.0,
+      "unsecured_letter_of_credit_facility_2": 75.0,
+      "unsecured_letter_of_credit_facilities_expiring_december_2026_3": 150.0
+    },
+    "d_value_anchor": 1352.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": 1352000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "unsecured_letter_of_credit_facility_expiring_february_2027_0",
+        "label": "Unsecured letter of credit facility, expiring February 2027",
+        "resource_type": "letter_of_credit",
+        "description": "Unsecured letter of credit facility, expiring February 2027(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "Unsecured letter of credit facility, expiring February 2027 available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'Unsecured letter of credit facility, expiring February 2027' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "letter of credit",
+          "February 2027"
+        ]
+      },
+      {
+        "name": "unsecured_letter_of_credit_facilities_expiring_june_2028_1",
+        "label": "Unsecured letter of credit facilities, expiring June 2028",
+        "resource_type": "letter_of_credit",
+        "description": "Unsecured letter of credit facilities, expiring June 2028(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "Unsecured letter of credit facilities, expiring June 2028 available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'Unsecured letter of credit facilities, expiring June 2028' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "letter of credit",
+          "June 2028"
+        ]
+      },
+      {
+        "name": "unsecured_letter_of_credit_facility_2",
+        "label": "Unsecured letter of credit facility",
+        "resource_type": "letter_of_credit",
+        "description": "Unsecured letter of credit facility(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "Unsecured letter of credit facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'Unsecured letter of credit facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "letter of credit",
+          "uncommitted"
+        ]
+      },
+      {
+        "name": "unsecured_letter_of_credit_facilities_expiring_december_2026_3",
+        "label": "Unsecured letter of credit facilities, expiring December 2026",
+        "resource_type": "letter_of_credit",
+        "description": "Unsecured letter of credit facilities, expiring December 2026(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "Unsecured letter of credit facilities, expiring December 2026 available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'Unsecured letter of credit facilities, expiring December 2026' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "letter of credit",
+          "December 2026"
+        ]
+      },
+      {
+        "name": "unsecured_letter_of_credit_facility_automatic_renewal_dte_energy_4",
+        "label": "Unsecured letter of credit facility (automatic renewal, DTE Energy)",
+        "resource_type": "letter_of_credit",
+        "description": "Unsecured letter of credit facility (automatic renewal, DTE Energy)(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "Unsecured letter of credit facility (automatic renewal, DTE Energy) available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'Unsecured letter of credit facility (automatic renewal, DTE Energy)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "letter of credit",
+          "automatic renewal",
+          "DTE Energy"
+        ]
+      },
+      {
+        "name": "unsecured_letter_of_credit_facility_automatic_renewal_dte_electric_5",
+        "label": "Unsecured letter of credit facility (automatic renewal, DTE Electric)",
+        "resource_type": "letter_of_credit",
+        "description": "Unsecured letter of credit facility (automatic renewal, DTE Electric)(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "Unsecured letter of credit facility (automatic renewal, DTE Electric) available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'Unsecured letter of credit facility (automatic renewal, DTE Electric)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "letter of credit",
+          "automatic renewal",
+          "DTE Electric"
+        ]
+      },
+      {
+        "name": "unsecured_term_loan_agreement_6",
+        "label": "Unsecured term loan agreement",
+        "resource_type": "term_loan",
+        "description": "Unsecured term loan agreement(term_loan) 가용(미인출) 금액 미확인",
+        "query": "Unsecured term loan agreement available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'Unsecured term loan agreement' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "term loan",
+          "August 2026"
+        ]
+      },
+      {
+        "name": "demand_financing_agreement_clearing_agent_7",
+        "label": "Demand financing agreement (clearing agent)",
+        "resource_type": "other",
+        "description": "Demand financing agreement (clearing agent)(other) 가용(미인출) 금액 미확인",
+        "query": "Demand financing agreement (clearing agent) available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'Demand financing agreement (clearing agent)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "demand financing",
+          "clearing agent"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "DTE Energy Company Consolidated long-term debt (including current and long-term portions) and short-term borrowings",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 기말 총부채(= LongTermDebtNoncurrent + LongTermDebtCurrent) 태그 둘 다 없음",
+        "[XBRL] 기말 기준일을 확정할 수 없어 기초 잔액 조회 불가",
+        "[원문] 기초 잔액: LLM이 인용한 구절이 원문에서 확인되지 않아 거부(환각 의심)",
+        "[원문] 기말 잔액: LLM이 인용한 구절이 원문에서 확인되지 않아 거부(환각 의심)",
+        "[원문] 발행: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 상환: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0000936340-26-000054"
+        },
+        {
+          "label": "발행",
+          "value": null,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0000936340-26-000054"
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0000936340-26-000054"
+        },
+        {
+          "label": "기타 조정",
+          "value": null,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0000936340-26-000054"
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0000936340-26-000054"
+        }
+      ],
+      "materiality_applied": false,
+      "flag": null,
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.015337
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "280d46fd-4596-4725-a15b-8c741481f381",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0000936340-26-000054",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "5adb91e1-08d3-410d-a361-3fbbf205c442",
+        "description": "현금성 자산",
+        "accession": "0000936340-26-000054",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "5497430b-3a4e-4ec3-97b1-94f2831d6506",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000936340-26-000054",
+        "source": "full_text"
+      },
+      {
+        "span_id": "a48a4a31-59ba-487f-8694-346d70843e63",
+        "description": "Demand financing agreement (clearing agent) 가용액 (원문)",
+        "accession": "0000936340-26-000054",
+        "source": "full_text"
+      },
+      {
+        "span_id": "33cf0cca-45a6-449c-948d-05605a0bd345",
+        "description": "Demand financing agreement (clearing agent) 가용액 (원문)",
+        "accession": "0000936340-26-000054",
+        "source": "full_text"
+      },
+      {
+        "span_id": "1809d546-dacb-4e72-ae14-6e9f94ea0a6d",
+        "description": "Demand financing agreement (clearing agent) 가용액 (원문)",
+        "accession": "0000936340-26-000054",
+        "source": "full_text"
+      },
+      {
+        "span_id": "3c1e8000-57b5-454e-adab-0a56b302fd2c",
+        "description": "Demand financing agreement (clearing agent) 가용액 (원문)",
+        "accession": "0000936340-26-000054",
+        "source": "full_text"
+      },
+      {
+        "span_id": "4cc25b5d-eb42-4519-b400-c1b888f981a6",
+        "description": "Demand financing agreement (clearing agent) 가용액 (원문)",
+        "accession": "0000936340-26-000054",
+        "source": "full_text"
+      },
+      {
+        "span_id": "9ee77a34-270b-4f83-83c1-c45b6b560350",
+        "description": "Unsecured letter of credit facility, expiring February 2027 가용액 (원문)",
+        "accession": "0000936340-26-000054",
+        "source": "full_text"
+      },
+      {
+        "span_id": "af124e7a-4dfb-433b-90e4-edcc404d18b0",
+        "description": "Unsecured letter of credit facility, expiring February 2027 가용액 (원문)",
+        "accession": "0000936340-26-000054",
+        "source": "full_text"
+      },
+      {
+        "span_id": "deb1d31b-6b85-4ec6-acdb-7e61726ca0b1",
+        "description": "Unsecured letter of credit facility, expiring February 2027 가용액 (원문)",
+        "accession": "0000936340-26-000054",
+        "source": "full_text"
+      },
+      {
+        "span_id": "b6c26ba5-6650-419b-86e6-0968d41f80e6",
+        "description": "Unsecured letter of credit facilities, expiring June 2028 가용액 (원문)",
+        "accession": "0000936340-26-000054",
+        "source": "full_text"
+      },
+      {
+        "span_id": "d447820e-c40c-4506-90d5-930f9006a81d",
+        "description": "Unsecured letter of credit facilities, expiring June 2028 가용액 (원문)",
+        "accession": "0000936340-26-000054",
+        "source": "full_text"
+      },
+      {
+        "span_id": "155f0620-b850-4ae6-a124-fde2f6fd02e9",
+        "description": "Unsecured letter of credit facilities, expiring June 2028 가용액 (원문)",
+        "accession": "0000936340-26-000054",
+        "source": "full_text"
+      },
+      {
+        "span_id": "5249d1fe-f4e3-45ff-a74c-982fb2cd781c",
+        "description": "Unsecured letter of credit facility 가용액 (원문)",
+        "accession": "0000936340-26-000054",
+        "source": "full_text"
+      },
+      {
+        "span_id": "f0ecf7c9-96aa-493a-9d38-d024526c34ac",
+        "description": "Unsecured letter of credit facility 가용액 (원문)",
+        "accession": "0000936340-26-000054",
+        "source": "full_text"
+      },
+      {
+        "span_id": "5d404136-fc5d-4e56-8da5-471e4e8ef5f2",
+        "description": "Unsecured letter of credit facility 가용액 (원문)",
+        "accession": "0000936340-26-000054",
+        "source": "full_text"
+      },
+      {
+        "span_id": "a5b60473-00b2-4557-ae9e-91ee7ae5dff9",
+        "description": "Unsecured letter of credit facilities, expiring December 2026 가용액 (원문)",
+        "accession": "0000936340-26-000054",
+        "source": "full_text"
+      },
+      {
+        "span_id": "b99289af-138d-4ab0-90eb-c38d9bb9d11a",
+        "description": "Unsecured letter of credit facilities, expiring December 2026 가용액 (원문)",
+        "accession": "0000936340-26-000054",
+        "source": "full_text"
+      },
+      {
+        "span_id": "3fb9e8b1-a5af-431c-8fe0-6f860eacc4a3",
+        "description": "Unsecured letter of credit facilities, expiring December 2026 가용액 (원문)",
+        "accession": "0000936340-26-000054",
+        "source": "full_text"
+      },
+      {
+        "span_id": "e7fd4c34-0e0b-4ebd-ba0e-229cf415ee12",
+        "description": "Unsecured letter of credit facility (automatic renewal, DTE Energy) 가용액 (원문)",
+        "accession": "0000936340-26-000054",
+        "source": "full_text"
+      },
+      {
+        "span_id": "e7d9d727-c38a-481d-a23e-c11134c82f5b",
+        "description": "Unsecured letter of credit facility (automatic renewal, DTE Energy) 가용액 (원문)",
+        "accession": "0000936340-26-000054",
+        "source": "full_text"
+      },
+      {
+        "span_id": "43e2c176-a3e1-479f-ac7b-80ff62b8eaba",
+        "description": "Unsecured letter of credit facility (automatic renewal, DTE Energy) 가용액 (원문)",
+        "accession": "0000936340-26-000054",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=1,352.0, 현금=208.0 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 8건 발견: 'Unsecured letter of credit facility, expiring February 2027', 'Unsecured letter of credit facilities, expiring June 2028', 'Unsecured letter of credit facility', 'Unsecured letter of credit facilities, expiring December 2026', 'Unsecured letter of credit facility (automatic renewal, DTE Energy)', 'Unsecured letter of credit facility (automatic renewal, DTE Electric)', 'Unsecured term loan agreement', 'Demand financing agreement (clearing agent)'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "5497430b-3a4e-4ec3-97b1-94f2831d6506"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: DTE Energy Company Consolidated long-term debt (including current and long-term portions) and short-term borrowings",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 8건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 1144.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] 'Demand financing agreement (clearing agent)' 선택 — 모든 letter_of_credit 유형 후보는 과거 42건 중 0건에서 판정을 뒤집은 이력(π=0.0)이 있어 반전 가능성이 사실상 없는 것으로 나타납니다. term_loan 유형 역시 18건 중 0건 반전(π=0.0)으로 동일하게 낮습니다. 반면 demand_financing_agreement_clearing_agent_7(other 유형)은 88건 중 1건이지만 반전 사례가 존재하며(π=0.2로 후보 중 가장 높음), 평균 비용($0.0591)도 term_loan보다 낮고 letter_of_credit과 큰 차이가 없습니다. 비록 절대 반전율은 낮지만, 제시된 후보 중 유일하게 0%가 아닌 반전 이력을 가지고 있어 상대적으로 판정을 뒤집을 가능성이 가장 커 보입니다. 또한 현재 부족액 상한(1144.0)이 임계값(0)보다 매우 크고 D-현금=1144.0인 상황에서, 아직 반영되지 않은 'other' 유형 가용 한도가 존재한다면 부족액 범위 축소에 유의미한 영향을 줄 수 있습니다. 따라서 상대적 반전 가능성과 비용 효율성을 함께 고려하여 이 변수를 우선 조사합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 교차검증 불일치] 'Demand financing agreement (clearing agent)' 추출값 106.0에 대한 독립 재검증 불일치 (제안값 106.0) — 발췌문에 따르면 clearing agent와의 demand financing agreement의 capacity는 2025년 12월 31일 기준 $200백만이고, outstanding 금액은 $94백만이다. 가용(미인출) 금액은 capacity에서 outstanding을 뺀 값으로 계산해야 하므로 200 - 94 = 106백만이 된다. 발췌문에 '106'이라는 숫자가 직접 명시되어 있지는 않지만, capacity($200M)와 outstanding($94M)의 차이로 계산되는 가용 금액은 $106백만이 맞다. 다만 이는 직접 인용된 수치가 아니라 계산된 값이므로, 후보 수치 자체는 맞지만 명시적 인용이 아니라는 점을 유의해야 한다.\" — 미확인으로 유지 (다만 약정한도 200.0는 공시로 확인돼 상한으로 반영) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "a48a4a31-59ba-487f-8694-346d70843e63",
+          "33cf0cca-45a6-449c-948d-05605a0bd345",
+          "1809d546-dacb-4e72-ae14-6e9f94ea0a6d",
+          "3c1e8000-57b5-454e-adab-0a56b302fd2c",
+          "4cc25b5d-eb42-4519-b400-c1b888f981a6"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "rank_unknowns",
+        "description": "[라운드 2] 'Unsecured letter of credit facility, expiring February 2027' 선택 — 모든 letter_of_credit 유형 후보(0~5)는 과거 이력상 뒤집은 비율 0%, 평균 비용 $0.0405로 동일하며, term_loan(6)은 뒤집은 비율도 0%이면서 평균 비용이 더 높음($0.0668)으로 상대적으로 불리합니다. 따라서 기대 효과(판정 반전 가능성)는 모든 letter_of_credit 후보가 동일하지만, 비용 측면에서 term_loan보다 낮아 letter_of_credit 유형을 우선 조사하는 것이 합리적입니다.\n\n동일 조건의 letter_of_credit 후보들 중에서는 추가 구분 정보가 없으므로, 목록상 가장 먼저 제시된 unsecured_letter_of_credit_facility_expiring_february_2027_0을 선택합니다. 이는 2027년 2월 만기로 가장 이른 만기를 가진 시설이며, 단기(12개월 내) 상환 의무와 가장 밀접하게 연관될 가능성이 높아 부족액 판정에 직접적인 영향을 줄 가능성이 상대적으로 크다고 판단됩니다. 또한 공시에서 가용(미인출) 금액을 명확히 확인하기 쉬운 항목으로 보여 조사 비용 대비 효율이 높습니다.\n\n다만 전체적으로 이 유형들의 과거 반전율이 0%라는 점은 주의할 필요가 있으나, 발행사 아키타입('다중시설혼재형')의 전체 반전율이 42%로 상당히 높다는 점을 고려하면, 개별 유형의 낮은 반전율에도 불구하고 가용 금액 확인을 통해 부족액 범위의 상한(1144.0)을 좁히는 데 기여할 가능성이 있어 우선 조사할 가치가 있습니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 교차검증 불일치] 'Unsecured letter of credit facility, expiring February 2027' 추출값 200.0에 대한 독립 재검증 불일치 — 표에서 'Unsecured letter of credit facility, expiring February 2027'의 DTE Energy 열 값은 200(백만 달러)으로, 이는 해당 시설의 총 facility 한도(약정 규모)이며 '가용(미인출) 금액'이 아닙니다. 표 하단에 Commercial paper issuances와 Letters of credit의 합계(Amounts outstanding)가 회사별 총액으로만 제시되고, 개별 시설별 사용/미사용 내역은 제공되지 않습니다. 따라서 이 시설만의 '가용(미인출) 금액'은 발췌문에서 별도로 특정할 수 없으며, 200은 단순히 facility의 총 한도일 뿐 가용 금액으로 단정할 수 없습니다. — 미확인으로 유지 (다만 약정한도 200.0는 공시로 확인돼 상한으로 반영) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "9ee77a34-270b-4f83-83c1-c45b6b560350",
+          "af124e7a-4dfb-433b-90e4-edcc404d18b0",
+          "deb1d31b-6b85-4ec6-acdb-7e61726ca0b1"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "rank_unknowns",
+        "description": "[라운드 3] 'Unsecured letter of credit facilities, expiring June 2028' 선택 — 모든 letter_of_credit 유형 후보(1,2,3,4,5)는 과거 이력상 뒤집은 비율 0%, 평균 비용 $0.0408로 동일하며, term_loan 후보(6)보다 평균 비용이 낮고(0.0408 < 0.0668) π 지표도 동일하게 0으로 변별력이 없습니다. 이처럼 이력 지표가 동률인 경우, 공시에서 가장 먼저 명시적으로 확인 가능하며 조사 비용이 가장 낮은 항목부터 순차적으로 확인하는 것이 효율적입니다. 첫 번째 후보인 'Unsecured letter of credit facilities, expiring June 2028'을 우선 조사하여 가용(미인출) 금액을 확인하면, 현재 부족액 상한(1,144.0백만 달러)에 대한 보강 자원으로 즉시 반영할 수 있고, 이후 동일 유형 후보들의 확인 필요성 여부(누적 가용액이 임계값을 넘는지)를 빠르게 판단할 수 있어 전체 조사 비용을 최소화할 수 있습니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 10,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 교차검증 불일치] 'Unsecured letter of credit facilities, expiring June 2028' 추출값 150.0에 대한 독립 재검증 불일치 — 발췌문의 표는 각 시설의 '총 가용 한도(facility 규모)'를 나열하며, \"Unsecured letter of credit facilities, expiring June 2028\" 항목의 DTE Energy 열 값은 150(백만 달러)로 이는 시설의 전체 한도이지 '가용(미인출) 금액'이 아니다. 실제 순가용액(Net availability)은 표 하단에 회사 전체 합계(DTE Energy $1,509백만 등)로만 제시되어 있으며, 개별 시설별 사용액(commercial paper, letters of credit 차감 후)은 발췌문에 별도로 분해되어 있지 않다. 따라서 150이라는 숫자는 해당 시설의 '약정 한도'일 뿐 '가용 금액'으로 단정할 근거가 부족하므로, 후보 수치를 그대로 해당 항목(가용 금액)의 값으로 확인할 수 없다. — 미확인으로 유지 (다만 약정한도 150.0는 공시로 확인돼 상한으로 반영) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "b6c26ba5-6650-419b-86e6-0968d41f80e6",
+          "d447820e-c40c-4506-90d5-930f9006a81d",
+          "155f0620-b850-4ae6-a124-fde2f6fd02e9"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 11,
+        "stage": "rank_unknowns",
+        "description": "[라운드 4] 'Unsecured letter of credit facility' 선택 — 모든 letter_of_credit 유형 후보(2,3,4,5)는 동일한 과거 이력(44건 중 0건 반전, 평균 비용 $0.0410, π=0.0)을 가지며, term_loan 유형(6)보다 평균 비용이 낮고 호출 횟수도 적어 조사 비용 측면에서 더 유리합니다. 반전 확률 자체는 두 유형 모두 과거 사례상 0%로 나타나지만, 이는 표본 특성상 유사하므로 비용이 더 낮은 letter_of_credit 유형을 우선 조사하는 것이 효율적입니다. 동일 조건의 LOC 후보들 중 첫 번째로 제시된 unsecured_letter_of_credit_facility_2를 선택하여, 가용 금액을 확인함으로써 현재 상한(1144.0)을 낮추는 방향으로 부족액 범위를 좁히는 데 기여할 수 있습니다. 특히 다중시설혼재형 아키타입은 여러 LOC 시설이 혼재되어 있어 하나의 시설만 확인해도 전체 가용 한도 추정치에 유의미한 영향을 줄 수 있어 판정 반전 가능성이 존재합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 12,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 교차검증 불일치] 'Unsecured letter of credit facility' 추출값 75.0에 대한 독립 재검증 불일치 — 75는 DTE Energy의 \"Unsecured letter of credit facility (b)\"의 총 facility 한도(capacity) 금액이며, 가용(미인출) 금액이 아니다. 발췌문 표에서 facility별 개별 가용(미인출) 금액은 별도로 제시되지 않고, 전체 facility 합계(Total 2,075 등)에 대한 전체 Commercial paper issuances, Letters of credit, Net availability만 회사 단위(DTE Energy/DTE Electric/DTE Gas/Total)로 합산되어 제공된다. 따라서 이 특정 letter of credit facility(75백만 달러 한도)에 대한 개별 미사용 가용 금액은 발췌문에서 직접적으로 확인할 수 없다. — 미확인으로 유지 (다만 약정한도 75.0는 공시로 확인돼 상한으로 반영) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "5249d1fe-f4e3-45ff-a74c-982fb2cd781c",
+          "f0ecf7c9-96aa-493a-9d38-d024526c34ac",
+          "5d404136-fc5d-4e56-8da5-471e4e8ef5f2"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 13,
+        "stage": "rank_unknowns",
+        "description": "[라운드 5] 'Unsecured letter of credit facilities, expiring December 2026' 선택 — 4개 후보 모두 과거 판정 뒤집기 비율이 0%로 제시되어 있어, π(뒤집은 비율/평균비용) 지표만으로는 우열을 가리기 어렵습니다. 이 경우 평균 조사 비용이 가장 낮은 유형을 우선하는 것이 합리적입니다. letter_of_credit 유형(세 후보: _3, _4, _5)은 평균 비용 $0.0411, 평균 호출 2.0회로 동일하며, term_loan 유형(_6)은 평균 비용 $0.0668, 평균 호출 2.2회로 더 높습니다. 따라서 비용이 더 낮은 letter_of_credit 유형을 우선 조사합니다.\n\n세 letter_of_credit 후보(_3, _4, _5) 중에서는, 'Unsecured letter of credit facilities, expiring December 2026'(_3)이 자동갱신 조항이 없는 명시적 만기 구조로, 공시서에서 가용(미인출) 금액과 만기 조건이 가장 직접적으로 명시되어 있을 가능성이 높아 확인 비용이 가장 낮을 것으로 판단됩니다. 반면 DTE Energy/DTE Electric 자동갱신 시설(_4, _5)은 자동갱신 조건 및 갱신 거부권 등 추가 조건을 확인해야 할 수 있어 상대적으로 조사가 복잡할 수 있습니다.\n\n현재 부족액 상한(1,144.0백만 달러)이 D-현금(1,144.0백만 달러)과 거의 일치하는 상황에서, 가용 신용한도 금액이 확인되면 부족액이 즉시 줄어들거나 판정이 반전될 가능성이 있습니다. 비용 대비 효과(판정 반전 가능성 및 확인 용이성)를 고려할 때 _3을 최우선으로 조사하는 것이 타당합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 14,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 교차검증 불일치] 'Unsecured letter of credit facilities, expiring December 2026' 추출값 150.0에 대한 독립 재검증 불일치 — 표에서 'Unsecured letter of credit facilities, expiring December 2026' 항목의 값은 DTE Electric 열에 150(백만 달러)로 표시되어 있으나, 이는 '가용(미인출) 금액'이 아니라 해당 시설의 '총 한도(facility size)'이다. 표 하단에는 전체 시설(총 3,850백만 달러) 기준으로 '사용 중인 금액(Commercial paper issuances, Letters of credit)'과 '순 가용 금액(Net availability)'이 합산 형태로만 제시되어 있을 뿐, 이 특정 시설(DTE Electric의 Dec 2026 만기 L/C 시설)에 대해 개별적으로 얼마가 사용되었고 얼마가 순가용한지는 발췌문에서 분리하여 제공되지 않는다. 따라서 150은 이 시설의 한도 금액일 뿐 가용(미인출) 금액으로 확정할 근거가 없다. — 미확인으로 유지 (다만 약정한도 150.0는 공시로 확인돼 상한으로 반영) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "a5b60473-00b2-4557-ae9e-91ee7ae5dff9",
+          "b99289af-138d-4ab0-90eb-c38d9bb9d11a",
+          "3fb9e8b1-a5af-431c-8fe0-6f860eacc4a3"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 15,
+        "stage": "rank_unknowns",
+        "description": "[라운드 6] 'Unsecured letter of credit facility (automatic renewal, DTE Energy)' 선택 — 세 후보 모두 과거 이력상 판정 반전 비율이 0%로 동일하게 낮지만, letter_of_credit 유형(두 후보)의 평균 조사 비용($0.0413)이 term_loan 유형($0.0668)보다 낮아 조사 비용 효율이 더 좋습니다. DTE Energy와 DTE Electric 두 신용장 후보는 조건이 동일하므로, 먼저 하나를 확인해 자동갱신 신용장의 가용 금액 패턴을 파악하면 나머지 유사 후보(DTE Electric)에 대한 추정 불확실성도 함께 줄일 수 있어 조사 효율이 높습니다. 따라서 비용이 낮고, 확인 시 유사 후보에 대한 정보 이전 효과가 있는 DTE Energy 신용장 가용 금액을 먼저 조사하는 것이 합리적입니다. 다만 반전 가능성 자체는 낮으므로, 이후 추가 조사 필요성도 염두에 두어야 합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 16,
+        "stage": "investigate",
+        "description": "[근거검증 통과] 'Unsecured letter of credit facility (automatic renewal, DTE Energy)' 원문 근거로 가용액 75.0 확인 (신뢰도 0.95)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "e7fd4c34-0e0b-4ebd-ba0e-229cf415ee12",
+          "e7d9d727-c38a-481d-a23e-c11134c82f5b",
+          "43e2c176-a3e1-479f-ac7b-80ff62b8eaba"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 17,
+        "stage": "recompute",
+        "description": "1/8개 자원 반영 후 재계산 — 아직 미결 — 남은 미확인(Unsecured letter of credit facility (automatic renewal, DTE Electric), Unsecured term loan agreement) 중 하나를 더 조사해야 판정을 확정할 수 있음",
+        "g_min": null,
+        "g_max": 1069.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 18,
+        "stage": "terminal",
+        "description": "최종 판정: undetermined (종료 사유: budget_exhausted, 반증탐색: not_run)",
+        "g_min": null,
+        "g_max": 1069.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 20,
+    "llm_calls_used": 19,
+    "cost_usd_used": 0.31106199999999995,
+    "pre_g_min": null,
+    "pre_g_max": 1144.0,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [
+      "unsecured_letter_of_credit_facility_automatic_renewal_dte_electric_5",
+      "unsecured_term_loan_agreement_6"
+    ],
+    "investigated_names": [
+      "demand_financing_agreement_clearing_agent_7",
+      "unsecured_letter_of_credit_facility_expiring_february_2027_0",
+      "unsecured_letter_of_credit_facilities_expiring_june_2028_1",
+      "unsecured_letter_of_credit_facility_2",
+      "unsecured_letter_of_credit_facilities_expiring_december_2026_3",
+      "unsecured_letter_of_credit_facility_automatic_renewal_dte_energy_4"
+    ],
+    "resolved_resources": {
+      "unsecured_letter_of_credit_facility_automatic_renewal_dte_energy_4": 75.0
+    },
+    "resolved_spans": {
+      "unsecured_letter_of_credit_facility_automatic_renewal_dte_energy_4": "e7fd4c34-0e0b-4ebd-ba0e-229cf415ee12"
+    },
+    "resolved_resource_sources": {
+      "unsecured_letter_of_credit_facility_automatic_renewal_dte_energy_4": {
+        "accession": "0000936340-26-000054",
+        "as_of": "2026-02-17",
+        "period_end": "2025-12-31",
+        "primary_document": "dte-20251231.htm"
+      }
+    },
+    "rank_round": 6,
+    "current_unknown_name": "unsecured_letter_of_credit_facility_automatic_renewal_dte_energy_4",
+    "current_unknown_reason": "세 후보 모두 과거 이력상 판정 반전 비율이 0%로 동일하게 낮지만, letter_of_credit 유형(두 후보)의 평균 조사 비용($0.0413)이 term_loan 유형($0.0668)보다 낮아 조사 비용 효율이 더 좋습니다. DTE Energy와 DTE Electric 두 신용장 후보는 조건이 동일하므로, 먼저 하나를 확인해 자동갱신 신용장의 가용 금액 패턴을 파악하면 나머지 유사 후보(DTE Electric)에 대한 추정 불확실성도 함께 줄일 수 있어 조사 효율이 높습니다. 따라서 비용이 낮고, 확인 시 유사 후보에 대한 정보 이전 효과가 있는 DTE Energy 신용장 가용 금액을 먼저 조사하는 것이 합리적입니다. 다만 반전 가능성 자체는 낮으므로, 이후 추가 조사 필요성도 염두에 두어야 합니다.",
+    "round_start_tool_calls_used": 17,
+    "round_start_llm_calls_used": 16,
+    "round_start_cost_usd_used": 0.266522,
+    "ready_for_recompute": true,
+    "_route_after_investigate": "rank_unknowns",
+    "final_g_min": null,
+    "final_g_max": 1069.0,
+    "final_verdict": "undetermined",
+    "terminal_reason": "budget_exhausted",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 52523,
+    "output_tokens": 5382,
+    "falsification_status": "not_run",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "generated_at": "2026-12-11T02:00:28.442887+00:00",
+    "commit": "51d02df",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.3111)"
+  },
+  "company": "DTE ENERGY CO"
+}

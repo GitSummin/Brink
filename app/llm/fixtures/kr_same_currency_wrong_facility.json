@@ -1,0 +1,17 @@
+{
+  "_comment": "통화만 보는 체크로는 못 잡는 경우를 재현하는 fixture — 같은 KRW인데 추적 대상(원화대출한도)이 아닌 다른 시설(상거래 매입보증, 지급보증)을 LLM이 집어 온 상황. _is_tracked_won_facility는 통화(KRW)뿐 아니라 facility_name에 '원화대출'/'대출한도' 키워드가 있는지도 확인해 이런 경우도 거부해야 한다.",
+  "parsed": {
+    "facility_name": "매입채무 지급보증 (Trade Payable Guarantee)",
+    "committed_amount": 5000000.0,
+    "drawn_amount": 1200000.0,
+    "available_amount": 3800000.0,
+    "maturity_date": null,
+    "currency": "KRW",
+    "value_status": "disclosed",
+    "confidence": 0.8,
+    "ambiguity": {
+      "is_ambiguous": false,
+      "branches": []
+    }
+  }
+}

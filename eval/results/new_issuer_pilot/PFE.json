@@ -1,0 +1,386 @@
+{
+  "state": {
+    "ticker": "PFE",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "65c33e13-1575-43d7-9458-9df630fd3bdf",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "0000078003",
+    "filing_accession": "0000078003-26-000026",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-26",
+    "filing_primary_document": "pfe-20251231.htm",
+    "issuer_id": "0000078003",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0000078003-26-000026",
+      "form_label": "10-K",
+      "filed_at": "2026-02-26",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "pfe-20251231.htm",
+        "cik": "0000078003"
+      }
+    },
+    "d_value": 2997.0,
+    "cash_value": 1142.0,
+    "d_tag": "LongTermDebtCurrent",
+    "d_value_anchor": 2997.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": null,
+    "credit_facility_candidates": [
+      {
+        "name": "u_s_revolving_credit_facility_0",
+        "label": "U.S. Revolving Credit Facility",
+        "resource_type": "revolving",
+        "description": "U.S. Revolving Credit Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "U.S. Revolving Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'U.S. Revolving Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Revolving",
+          "credit",
+          "facility"
+        ]
+      },
+      {
+        "name": "lines_of_credit_1",
+        "label": "Lines of Credit",
+        "resource_type": "other",
+        "description": "Lines of Credit(other) 가용(미인출) 금액 미확인",
+        "query": "Lines of Credit available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'Lines of Credit' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Lines",
+          "credit"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "match",
+      "epsilon": 565000000.0,
+      "pct_of_beginning": 0.009239272632129775,
+      "debt_scope": "장기부채 합계(유동성 대체분 포함)",
+      "source": "xbrl",
+      "reasons": [],
+      "basis": [
+        {
+          "label": "LongTermDebtNoncurrent",
+          "value": 61641000000.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "LongTermDebtCurrent",
+          "value": 2997000000.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "LongTermDebtNoncurrent(기초)",
+          "value": 57405000000.0,
+          "period_end": "2024-12-31"
+        },
+        {
+          "label": "LongTermDebtCurrent(기초)",
+          "value": 3747000000.0,
+          "period_end": "2024-12-31"
+        },
+        {
+          "label": "ProceedsFromIssuanceOfLongTermDebt",
+          "value": 9678000000.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "RepaymentsOfLongTermDebt",
+          "value": 6757000000.0,
+          "period_end": "2025-12-31"
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "e51b60a6-3dc0-490e-9a27-0ccc85ba66d4",
+        "description": "12개월 내 상환 원금 (대차대조표 유동성 분류 태그 — 만기 스케줄 태그 없음)",
+        "accession": "0000078003-26-000026",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "ecac232a-7ede-40d6-954b-251b9d977bd0",
+        "description": "현금성 자산",
+        "accession": "0000078003-26-000026",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "03758f6e-c830-463b-95eb-ca1d8feee86c",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000078003-26-000026",
+        "source": "full_text"
+      },
+      {
+        "span_id": "490e561a-2809-498b-9cb2-d38b071d171c",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000078003-26-000026",
+        "source": "full_text"
+      },
+      {
+        "span_id": "bbd75d16-1b6f-40de-83ac-0a60b3b003b7",
+        "description": "U.S. Revolving Credit Facility 가용액 (원문)",
+        "accession": "0000078003-26-000026",
+        "source": "full_text"
+      },
+      {
+        "span_id": "e24ddab7-638b-49c3-af4a-266adfde33c0",
+        "description": "U.S. Revolving Credit Facility 가용액 (원문)",
+        "accession": "0000078003-26-000026",
+        "source": "full_text"
+      },
+      {
+        "span_id": "88ba1230-53cc-43de-9cc0-f0914472bd8a",
+        "description": "U.S. Revolving Credit Facility 가용액 (원문)",
+        "accession": "0000078003-26-000026",
+        "source": "full_text"
+      },
+      {
+        "span_id": "25c0421b-5957-4aaf-b3a1-4136a557f03e",
+        "description": "Lines of Credit 가용액 (원문)",
+        "accession": "0000078003-26-000026",
+        "source": "full_text"
+      },
+      {
+        "span_id": "654a067e-adfb-457d-823e-5f59f942cf31",
+        "description": "Lines of Credit 가용액 (원문)",
+        "accession": "0000078003-26-000026",
+        "source": "full_text"
+      },
+      {
+        "span_id": "ea43db49-25aa-4136-ab9c-d27ca962fe3e",
+        "description": "Lines of Credit 가용액 (원문)",
+        "accession": "0000078003-26-000026",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=2,997.0, 현금=1,142.0 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 2건 발견: 'U.S. Revolving Credit Facility', 'Lines of Credit'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "03758f6e-c830-463b-95eb-ca1d8feee86c",
+          "490e561a-2809-498b-9cb2-d38b071d171c"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[일치] 비교 범위: 장기부채 합계(유동성 대체분 포함) (잔차 ε=565,000,000.0, 기초 대비 0.9%)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 2건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 1855.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] 'U.S. Revolving Credit Facility' 선택 — 두 후보를 비교하면 U.S. Revolving Credit Facility(revolving 유형)가 판정 반전 가능성과 조사 효율성 모두에서 우월합니다. 과거 이력상 revolving 유형은 229건 중 167건(73%)에서 판정을 뒤집었고 평균 비용은 $0.0196로 낮은 반면, Lines of Credit(other 유형)는 49건 중 단 1건(2%)만 뒤집혔고 비용도 더 높습니다($0.0624). 참고 지표 π(뒤집은 비율/비용)로도 revolving이 37.2로 other의 0.3보다 압도적으로 높아, 동일한 조사 자원을 투입했을 때 기대되는 '판정 반전 가능성 대비 비용 효율'이 훨씬 큽니다. 또한 현재 부족액 상한(1,855.0백만 달러)이 revolving facility의 가용 한도 규모와 비슷하거나 더 클 가능성이 높아, 이 변수의 실제 값이 확인되면 부족액 범위의 하한/상한이 즉시 재계산되어 임계값 τ=0 대비 판정(부족 여부)이 뒤집힐 개연성이 큽니다. 따라서 조사 비용 대비 정보 가치가 가장 큰 u_s_revolving_credit_facility_0을 먼저 조사하는 것이 합리적입니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 교차검증 불일치] 'U.S. Revolving Credit Facility' 추출값 7,000.0에 대한 독립 재검증 불일치 — 발췌문은 \"$7.0 billion committed U.S. revolving credit facility\"라고 되어 있어 이는 약정(총) 한도(committed facility size)이지, 실제 가용(미인출) 금액을 명시한 것이 아닙니다. 별도로 사용 여부(차입액)에 대한 언급이 없으므로 7.0 billion을 '가용(미인출) 금액'으로 단정할 수 없습니다. 참고로 추가 라인 오브 크레딧 237 million은 \"essentially all unused\"라고 명시되어 있지만, 이는 다른 항목(추가 신용한도)에 해당합니다. 따라서 U.S. 회전신용시설의 가용(미인출) 금액은 본문에서 명확히 확인되지 않습니다. — 미확인으로 유지 — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "bbd75d16-1b6f-40de-83ac-0a60b3b003b7",
+          "e24ddab7-638b-49c3-af4a-266adfde33c0",
+          "88ba1230-53cc-43de-9cc0-f0914472bd8a"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "rank_unknowns",
+        "description": "[라운드 2] 'Lines of Credit' 선택 — 현재 미확인 후보가 lines_of_credit_1 하나뿐이므로 이를 선택할 수밖에 없다. 다만 이 변수의 과거 이력을 보면, 같은 유형('other' 신용한도) 조사 49건 중 판정을 뒤집은 비율은 2%로 낮고 평균 비용도 $0.0624로 상대적으로 높아, 발행사 아키타입 전체의 뒤집힘 비율(54%)에 비하면 반전 가능성이 낮아 보인다. 그럼에도 불구하고 현재 부족액 상한(1,855.0백만 달러)이 D-현금=1,855.0백만 달러와 정확히 일치하는 임계 근접 상태이므로, 가용 신용한도(미인출 금액)가 조금만 확인되어도 부족액이 음수(즉 임계값 τ=0 이하)로 전환될 수 있는 민감한 위치에 있다. 즉, 반전 확률 자체는 낮지만(2%), 이 자원이 확인되면 부족액 계산에 직접적으로 영향을 미치는 핵심 변수이며 공시 자료(신용한도 보고서)에서 비교적 쉽게 확인 가능해 조사 비용 대비 정보 가치가 존재한다. 다른 후보가 없는 상황에서 이 변수를 조사하는 것이 유일하고 합리적인 선택이다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 교차검증 불일치] 'Lines of Credit' 추출값 237.0에 대한 독립 재검증 불일치 — 발췌문은 \"237 million in lines of credit, essentially all expiring within one year. Essentially all lines of credit were unused as of December 31, 2025.\"라고 되어 있습니다. 즉 237(백만 달러)은 전체 라인 오브 크레딧의 '총 한도(금액)'이고, 그 중 '거의 전부(essentially all)'가 미사용(가용)이라고 설명되어 있을 뿐, 미인출(가용) 금액의 정확한 수치(예: 237 전체인지 그보다 약간 적은지)는 명시되어 있지 않습니다. 따라서 237을 가용 금액으로 그대로 사용하는 것은 총 한도액과 가용액을 혼동할 위험이 있어 확신할 수 없습니다. 문맥상 237에 가깝거나 237일 가능성이 높지만, 문장 자체는 \"essentially all\"이라는 근사적 표현을 쓰고 있어 정확한 가용 금액이라고 단정하기 어렵습니다. — 미확인으로 유지 — 예산 소진으로 종료",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "25c0421b-5957-4aaf-b3a1-4136a557f03e",
+          "654a067e-adfb-457d-823e-5f59f942cf31",
+          "ea43db49-25aa-4136-ab9c-d27ca962fe3e"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "draft_dd_question",
+        "description": "'Lines of Credit' 손익분기값 1,855.0 산출 — 실사 질의 1건 작성: Lines of Credit의 확정(검증된) 가용액이 1,855.0 이상입니까?",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 10,
+        "stage": "terminal",
+        "description": "최종 판정: undetermined (종료 사유: budget_exhausted, 반증탐색: not_run)",
+        "g_min": null,
+        "g_max": 1855.0,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 12,
+    "llm_calls_used": 7,
+    "cost_usd_used": 0.096501,
+    "pre_g_min": null,
+    "pre_g_max": 1855.0,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [],
+    "investigated_names": [
+      "u_s_revolving_credit_facility_0",
+      "lines_of_credit_1"
+    ],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 2,
+    "current_unknown_name": "lines_of_credit_1",
+    "current_unknown_reason": "현재 미확인 후보가 lines_of_credit_1 하나뿐이므로 이를 선택할 수밖에 없다. 다만 이 변수의 과거 이력을 보면, 같은 유형('other' 신용한도) 조사 49건 중 판정을 뒤집은 비율은 2%로 낮고 평균 비용도 $0.0624로 상대적으로 높아, 발행사 아키타입 전체의 뒤집힘 비율(54%)에 비하면 반전 가능성이 낮아 보인다. 그럼에도 불구하고 현재 부족액 상한(1,855.0백만 달러)이 D-현금=1,855.0백만 달러와 정확히 일치하는 임계 근접 상태이므로, 가용 신용한도(미인출 금액)가 조금만 확인되어도 부족액이 음수(즉 임계값 τ=0 이하)로 전환될 수 있는 민감한 위치에 있다. 즉, 반전 확률 자체는 낮지만(2%), 이 자원이 확인되면 부족액 계산에 직접적으로 영향을 미치는 핵심 변수이며 공시 자료(신용한도 보고서)에서 비교적 쉽게 확인 가능해 조사 비용 대비 정보 가치가 존재한다. 다른 후보가 없는 상황에서 이 변수를 조사하는 것이 유일하고 합리적인 선택이다.",
+    "round_start_tool_calls_used": 9,
+    "round_start_llm_calls_used": 4,
+    "round_start_cost_usd_used": 0.049812999999999996,
+    "ready_for_recompute": false,
+    "_route_after_investigate": "draft_dd_question",
+    "dd_question": {
+      "computable": true,
+      "decisive_variable": "lines_of_credit_1",
+      "decisive_variable_label": "Lines of Credit",
+      "question_text": "Lines of Credit의 확정(검증된) 가용액이 1,855.0 이상입니까?",
+      "breakeven_value": 1855.0,
+      "if_yes": "예 — 해당 자원만으로 부족액 범위의 상한이 임계값 이하로 내려가 충족확정으로 종결됩니다.",
+      "if_no": "아니오 — 더 이상 미확인 변수가 없으므로 부족확정으로 귀결됩니다.",
+      "required_data": [
+        "최신 10-Q 'Lines of Credit' 가용액 공시, 또는 발행사 IR 확인 회신"
+      ],
+      "basis": [
+        {
+          "figure": "D (12개월 내 상환 의무)",
+          "value": 2997.0,
+          "as_of": "2026-02-26",
+          "accession": "0000078003-26-000026"
+        },
+        {
+          "figure": "현금성 자산",
+          "value": 1142.0,
+          "as_of": "2026-02-26",
+          "accession": "0000078003-26-000026"
+        }
+      ]
+    },
+    "final_g_min": null,
+    "final_g_max": 1855.0,
+    "final_verdict": "undetermined",
+    "terminal_reason": "budget_exhausted",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 17579,
+    "output_tokens": 1650,
+    "falsification_status": "not_run",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-10T06:58:20.359816+00:00",
+    "commit": "14502bc",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0965)"
+  },
+  "company": "PFIZER INC"
+}

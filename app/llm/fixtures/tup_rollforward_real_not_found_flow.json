@@ -1,0 +1,13 @@
+{
+  "_comment": "실제 Claude(claude-haiku-4-5) 응답 재현(2026-12-09) — 위 balance 파일과 짝(같은 real 조회의 현금흐름표 쪽 질의). Tupperware FY2022 10-K에는 장기부채 발행·상환을 깔끔하게 증감표로 보여주는 현금흐름표 구간도 없었다 — found=false.",
+  "parsed": {
+    "found": false,
+    "debt_scope_description": "",
+    "unit_declared": null,
+    "beginning_balance_text": null,
+    "issuances_text": null,
+    "repayments_text": null,
+    "other_adjustments_text": null,
+    "ending_balance_text": null
+  }
+}

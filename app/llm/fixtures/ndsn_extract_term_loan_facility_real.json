@@ -1,0 +1,14 @@
+{
+  "_comment": "real Claude 응답 그대로(2026-12-07, isolate_ndsn_termloan.py로 격리 재현) — Nordson FY2025 10-K 원문 'provides for a term loan facility in the aggregate principal amount of $300,000... The Company borrowed and has outstanding ... $265,000 on the Term Loan Facility ... as of October 31, 2025'. committed-drawn=300000-265000=35000(원문 단위 그대로, 문서 전체 'in thousands' 선언에 따라 투자 단계에서 /1000=35.0으로 정규화됨).",
+  "parsed": {
+    "facility_name": "Term Loan Facility",
+    "committed_amount": 300000.0,
+    "drawn_amount": 265000.0,
+    "available_amount": 35000.0,
+    "maturity_date": "2026-06",
+    "currency": "USD",
+    "value_status": "disclosed",
+    "confidence": 0.95,
+    "ambiguity": {"is_ambiguous": false, "branches": []}
+  }
+}

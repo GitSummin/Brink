@@ -1,0 +1,36 @@
+case_id: kukdo_fy2022_synthetic_shortfall_stress
+issuer: "국도화학 (KukDo Chemical, 007690)"
+market: KR
+as_of: "2023-04-01"
+tau: 0.0
+task: investigate
+variant_of: kukdo_fy2022_pre_investigation_undetermined
+label_status: confirmed
+verified_via: synthetic_stress_test  # ⚠ 실제 공시 내용이 아님 — 아래 notes 필독
+expected_verdict: shortfall_confirmed
+expected_g_min: 10966.361238
+expected_g_max: 10966.361238  # 미확인 변수 없음(가정상 가용액=0으로 '확정') — 뺄셈 오기 수정(2026-12-05)
+inputs:
+  d_value: 40364.761144  # 실제 수치(FY2022, 실제 공시)
+  cash_value: 29398.399906  # 실제 수치(FY2022, 실제 공시)
+  resolved:
+    credit_line_availability: 0.0  # ⚠ 가정값 — 실제로는 30,600.0이 가용했음(아래 참고)
+currency: KRW
+unit: 백만원
+evidence:
+  - accession: "SYNTHETIC — 실제 공시 아님"
+    form: null
+    filed_at: null
+    period_end: null
+    claim: >
+      "신용한도가 이 시점에 전액 소진돼 가용액이 0이었다면"이라는 가정
+      스트레스 시나리오 — kukdo_fy2022_investigated_confirmed가 보여주는
+      실제 결과(가용액 30,600.0, 충족확정)의 반대 극단을 가정한 것일 뿐,
+      국도화학의 실제 상황이 아니다.
+notes: >
+  ⚠ 부족확정(shortfall_confirmed) 경로를 채점 로직에서 검증하기 위한
+  합성 스트레스 변형이다. D·현금은 실제 FY2022 공시 수치 그대로 쓰되,
+  신용한도만 "만약 그때 이미 전액 소진돼 있었다면"으로 바꿨다 — 실제
+  국도화학은 이 신용한도를 쓰지 않고 있었다(kukdo_fy2022_investigated_confirmed
+  참고). 채점 시 real_call 사례와 절대 혼동하면 안 됨(verified_via 필드로
+  구분).

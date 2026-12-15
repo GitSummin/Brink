@@ -1,0 +1,124 @@
+{% extends "base.html" %}
+{% block title %}공시 반영 — Brink{% endblock %}
+{% block extra_head %}
+<style>
+/* 2026-12-11 신규 — "지금 보는 판정이 그 뒤에 나온 공시를 반영한 것인가".
+   서식 체계는 /methodology·/validation·/questions와 동일. */
+.c-section { padding-top: 42px; padding-bottom: 42px; }
+.c-section + .c-section { border-top: 1px solid var(--rule-soft); }
+.c-section:first-of-type { padding-top: 6px; }
+.c-section .section-label {
+  font-size: 13px; font-weight: 800; letter-spacing: .04em;
+  color: var(--brand); margin-bottom: 8px; text-transform: none;
+}
+.c-section .section-heading {
+  font-size: 25px; font-weight: 800; letter-spacing: -.015em;
+  color: var(--text); text-transform: none; margin: 0 0 10px; line-height: 1.3;
+  max-width: 36ch; text-wrap: balance; word-break: keep-all;
+}
+.c-section .section-sub { max-width: 72ch; text-wrap: balance; word-break: keep-all; }
+.sub-heading {
+  font-size: 17.5px; font-weight: 700; color: var(--text);
+  margin: 32px 0 10px; letter-spacing: -.01em;
+}
+
+/* 숫자판 */
+.stat-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 22px; }
+.stat-cell { background: var(--bg-alt); border-radius: 12px; padding: 18px 18px 16px; }
+.stat-cell.flag { background: var(--brand-tint); }
+.stat-val { font-size: 23px; font-weight: 800; color: var(--text); font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+.stat-cell.flag .stat-val { color: var(--brand); }
+.stat-val .unit { font-size: 14px; font-weight: 700; margin-left: 2px; }
+.stat-val.small { font-size: 16px; letter-spacing: 0; }
+.stat-cap { font-size: 12px; color: var(--text-muted); margin-top: 5px; line-height: 1.55; word-break: keep-all; }
+
+/* 재검토 대상 — 있을 때만 보인다. 있으면 가장 먼저, 눈에 띄게. */
+.review-list { display: flex; flex-direction: column; gap: 12px; margin-top: 8px; }
+.review-item {
+  border: 1px solid var(--brand); border-radius: 14px; padding: 18px 20px; background: var(--bg-card);
+  display: grid; grid-template-columns: minmax(160px, 240px) 1fr; gap: 8px 22px;
+}
+.review-item .who { font-size: 14.5px; font-weight: 700; color: var(--text); word-break: keep-all; }
+.review-item .meta { font-size: 11.5px; color: var(--text-muted); margin-top: 3px; }
+.review-item .what { font-size: 13.5px; color: var(--text); line-height: 1.7; word-break: keep-all; }
+.review-item .what b { color: var(--brand); }
+
+/* 반영 완료 표 */
+.cov-table { width: 100%; border-collapse: collapse; font-size: 13.5px; margin-top: 14px; }
+.cov-table th, .cov-table td { text-align: left; padding: 11px 10px; border-bottom: 1px solid var(--rule-soft); }
+.cov-table th { color: var(--text-muted); font-weight: 600; font-size: 12.5px; }
+.cov-table td.date { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--text-muted); }
+.cov-table td.name { color: var(--text); }
+.cov-table td.tick { color: var(--text-muted); font-size: 12.5px; white-space: nowrap; }
+.cov-ok { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--text-muted); white-space: nowrap; }
+.cov-ok::before { content: ""; width: 8px; height: 8px; border-radius: 999px; background: var(--verdict-ok-fill); }
+
+.c-note {
+  margin-top: 18px; padding: 15px 18px; background: var(--bg-alt); border-radius: 10px;
+  font-size: 13px; line-height: 1.75; color: var(--text-muted);
+  word-break: keep-all; text-wrap: balance;
+  /* 배경은 위 카드 줄과 끝을 맞추고(풀폭), 글줄만 76ch로 제한한다.
+     max-width를 박스에 걸면 배경까지 줄어 오른쪽 끝이 어긋나고,
+     풀폭으로 두면 한 줄이 70자를 넘는다 — padding으로 글줄만 민다. */
+  padding-right: max(18px, calc(100% - 76ch - 18px));
+}
+.c-note strong { color: var(--text); }
+/* 확인 대상에서 빠진 건 — 섹션이 아니라 표 아래 한 줄. */
+.c-excluded {
+  font-size: 12.5px; color: var(--text-muted); line-height: 1.7; margin-top: 16px;
+  max-width: 76ch; word-break: keep-all; text-wrap: balance;
+}
+.c-excluded b { color: var(--text); font-weight: 600; }
+
+@media (max-width: 860px) {
+  .stat-row { grid-template-columns: 1fr; }
+  .review-item { grid-template-columns: 1fr; }
+  .cov-table { display: block; overflow-x: auto; }
+}
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="wrap">
+  <div class="page-head">
+    <h1 class="page-title">분석 기준일 이후 공시 점검</h1>
+    {# "주기적으로"라고 쓰지 않는다 — 스케줄러가 없고 수동 실행이다.
+       화면이 확인 시각을 함께 보여주므로, 언제 기준인지는 거기서 읽힌다. #}
+    <p class="page-lede">분석은 특정 시점의 공시를 근거로 합니다. 그 뒤에 새 공시가 올라오면
+    결론이 달라질 수 있습니다. 그래서 저장된 모든 발행사를 대상으로
+    <b>분석 기준일 이후 접수된 공시가 있는지</b>를 전수 다시 확인합니다 —
+    공시 목록만 조회하므로 비용이 들지 않습니다.</p>
+  </div>
+</div>
+
+<section class="c-section wrap">
+  <div class="section-label">현재 상태</div>
+  <h2 class="section-heading">마지막 확인 결과</h2>
+  <div class="stat-row" id="stat-row">
+    <div class="stat-cell"><div class="stat-val">—</div><div class="stat-cap">불러오는 중</div></div>
+  </div>
+  <p class="c-note" id="summary-note" style="display:none;"></p>
+</section>
+
+<section class="c-section wrap" id="review-section" style="display:none;">
+  <div class="section-label">재검토 대상</div>
+  <h2 class="section-heading">분석 이후 새 공시가 올라온 발행사</h2>
+  <p class="section-sub">아래 발행사는 저장된 판정의 기준일 이후에 접수된 공시가 있습니다.
+  자동으로 다시 돌리지 않습니다 — 실제 비용이 드는 실행은 사람이 결정합니다.</p>
+  <div class="review-list" id="review-list"></div>
+</section>
+
+<section class="c-section wrap">
+  <div class="section-label">반영 완료</div>
+  <h2 class="section-heading">기준일 이후 새 공시가 없는 발행사</h2>
+  <p class="section-sub">기준일이 오래된 순으로 정렬했습니다 — 가장 먼저 낡을 수 있는 쪽이 위입니다.</p>
+  <div id="covered-box"><div class="loading-box">불러오는 중...</div></div>
+  {# 제외된 발행사는 별도 섹션으로 나열하지 않고 한 줄로만 밝힌다
+     (2026-12-11) — 2건뿐인데 섹션을 따로 두면 "못 끝낸 일"처럼 읽힌다. #}
+  <p class="c-excluded" id="excluded-note" style="display:none;"></p>
+</section>
+{% endblock %}
+
+{% block extra_scripts %}
+<script src="/assets/js/coverage.js?v={{ commit or 'dev' }}"></script>
+{% endblock %}

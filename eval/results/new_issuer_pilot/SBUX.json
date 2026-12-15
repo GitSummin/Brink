@@ -1,0 +1,261 @@
+{
+  "state": {
+    "ticker": "SBUX",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "4d4d41c5-8155-4520-892c-8de457533ddd",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0000829224",
+    "filing_accession": "0000829224-26-000162",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-11-12",
+    "filing_primary_document": "sbux-20260927.htm",
+    "issuer_id": "0000829224",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0000829224-26-000162",
+      "form_label": "10-K",
+      "filed_at": "2026-11-12",
+      "report_date": "2026-09-27",
+      "raw": {
+        "primary_document": "sbux-20260927.htm",
+        "cik": "0000829224"
+      }
+    },
+    "d_value": 1500.0,
+    "cash_value": 3679.9,
+    "cash_period_end": "2026-09-27",
+    "_balance_sheet_value": 1499000000.0,
+    "_maturity_value": 1500000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "2025_credit_facility_0",
+        "label": "2025 credit facility",
+        "resource_type": "revolving",
+        "description": "2025 credit facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "2025 credit facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K '2025 credit facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "revolving",
+          "2025 credit",
+          "facility"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "match",
+      "epsilon": 18000000.0,
+      "pct_of_beginning": 0.0011197650981660736,
+      "debt_scope": "장기부채 합계(유동성 대체분 포함)",
+      "source": "xbrl",
+      "reasons": [],
+      "basis": [
+        {
+          "label": "LongTermDebtNoncurrent",
+          "value": 11777900000.0,
+          "period_end": "2026-09-27"
+        },
+        {
+          "label": "LongTermDebtCurrent",
+          "value": 1499000000.0,
+          "period_end": "2026-09-27"
+        },
+        {
+          "label": "LongTermDebtNoncurrent(기초)",
+          "value": 14575900000.0,
+          "period_end": "2025-09-28"
+        },
+        {
+          "label": "LongTermDebtCurrent(기초)",
+          "value": 1498900000.0,
+          "period_end": "2025-09-28"
+        },
+        {
+          "label": "ProceedsFromIssuanceOfLongTermDebt",
+          "value": 0.0,
+          "period_end": "2026-09-27"
+        },
+        {
+          "label": "RepaymentsOfLongTermDebt",
+          "value": 2815900000.0,
+          "period_end": "2026-09-27"
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "243c2f63-c549-4874-a278-a86eb587dbe9",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0000829224-26-000162",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "1c351e7f-52c1-4984-9794-c182180e5234",
+        "description": "현금성 자산",
+        "accession": "0000829224-26-000162",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "352e47ad-26de-4850-abc2-bc4fa598e5ec",
+        "description": "대차대조표 유동성 분류 태그 (비교용)",
+        "accession": "0000829224-26-000162",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "6f05ce46-0af5-4222-a48d-50d1e1c77886",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000829224-26-000162",
+        "source": "full_text"
+      },
+      {
+        "span_id": "41d53fca-6082-4983-9cad-974a66a18414",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000829224-26-000162",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=1,500.0, 현금=3,679.9 — 신용시설 가용액 아직 미확인 (아키타입: 현금풍부형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 1건 발견: '2025 credit facility'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "6f05ce46-0af5-4222-a48d-50d1e1c77886",
+          "41d53fca-6082-4983-9cad-974a66a18414"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[일치] 비교 범위: 장기부채 합계(유동성 대체분 포함) (잔차 ε=18,000,000.0, 기초 대비 0.1%)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 1건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -2179.9,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "recompute",
+        "description": "0/1개 자원 반영 후 재계산 — 남은 미확인(2025 credit facility)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -2179.9,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "falsify_conclusion",
+        "description": "as_of(2026-12-10) 이전에 접수된 후속 10-Q 없음 — 반증 대상 없이 판정 유지",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": null,
+        "g_max": -2179.9,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 10,
+    "llm_calls_used": 1,
+    "cost_usd_used": 0.002807,
+    "pre_g_min": null,
+    "pre_g_max": -2179.9,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "2025_credit_facility_0"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -2179.9,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 2407,
+    "output_tokens": 80,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T15:53:20.635017+00:00",
+    "commit": "c4049ec",
+    "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+  },
+  "company": "STARBUCKS CORP"
+}

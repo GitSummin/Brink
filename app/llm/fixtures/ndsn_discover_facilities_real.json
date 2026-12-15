@@ -1,0 +1,25 @@
+{
+  "_comment": "실제 Nordson FY2025 10-K(accession 0000072331-25-000144) 원문 그대로 — 3개 시설: 364-Day Term Loan Facility(2023년 ARAG 인수 브릿지론, 원문이 'was subsequently paid off in September 2023'라고 명시), Term Loan Facility(약정 $300,000천, 2026-06 만기), Revolving Facility(약정 $922,500천, 2024-06 증액 개정). 2026-12-07 고정 입력 회귀(tests/test_ndsn_candidate_order.py)에서 세 가지 후보 순서 시나리오에 공통으로 쓴다.",
+  "parsed": {
+    "facilities": [
+      {
+        "facility_name": "364-Day Term Loan Facility",
+        "facility_type": "delayed_draw_term_loan",
+        "currency": "EUR",
+        "distinct_keywords": ["364-day", "delayed draw", "term loan"]
+      },
+      {
+        "facility_name": "Term Loan Facility",
+        "facility_type": "term_loan",
+        "currency": "USD",
+        "distinct_keywords": ["Term Loan", "Facility"]
+      },
+      {
+        "facility_name": "Revolving Facility",
+        "facility_type": "revolving",
+        "currency": "USD",
+        "distinct_keywords": ["Revolving", "Facility"]
+      }
+    ]
+  }
+}

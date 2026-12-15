@@ -1,0 +1,492 @@
+{
+  "state": {
+    "ticker": "011790",
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "case_id": "5e522572-48e5-4ff9-80e0-e83fffbe267f",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 20,
+    "max_llm_calls": 14,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "00139889",
+    "filing_accession": "20260610000521",
+    "filing_form": "[기재정정]사업보고서 (2025.12)",
+    "filing_filed_at": "2026-06-10",
+    "issuer_id": "00139889",
+    "market": "kr-dart",
+    "filing_ref": {
+      "id": "20260610000521",
+      "form_label": "[기재정정]사업보고서 (2025.12)",
+      "filed_at": "2026-06-10",
+      "report_date": null,
+      "raw": {
+        "corp_code": "00139889",
+        "corp_name": "SKC",
+        "stock_code": "011790"
+      }
+    },
+    "d_value": 1176505.206999,
+    "cash_value": 783286.75241,
+    "d_tag": "단기차입금",
+    "candidate_upper_bounds": {
+      "overdraft_commitment_5": 350547.0,
+      "payment_guarantee_commitment_1": 50000.0,
+      "letter_of_credit_transaction_commitment_4": 50000.0,
+      "borrowing_commitment_0": 2918000.0,
+      "securitization_loan_commitment_2": 50000.0
+    },
+    "d_value_anchor": 1176505.206999,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": null,
+    "credit_facility_candidates": [
+      {
+        "name": "borrowing_commitment_0",
+        "label": "차입약정 (Borrowing Commitment)",
+        "resource_type": "term_loan",
+        "description": "차입약정 (Borrowing Commitment)(term_loan) 가용(미인출) 금액 미확인",
+        "query": "차입약정 (Borrowing Commitment) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '차입약정 (Borrowing Commitment)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "차입",
+          "약정"
+        ]
+      },
+      {
+        "name": "payment_guarantee_commitment_1",
+        "label": "지급보증 약정 (Payment Guarantee Commitment)",
+        "resource_type": "letter_of_credit",
+        "description": "지급보증 약정 (Payment Guarantee Commitment)(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "지급보증 약정 (Payment Guarantee Commitment) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '지급보증 약정 (Payment Guarantee Commitment)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "지급보증",
+          "약정"
+        ]
+      },
+      {
+        "name": "securitization_loan_commitment_2",
+        "label": "유동화대출 약정 (Securitization Loan Commitment)",
+        "resource_type": "accounts_receivable_securitization",
+        "description": "유동화대출 약정 (Securitization Loan Commitment)(accounts_receivable_securitization) 가용(미인출) 금액 미확인",
+        "query": "유동화대출 약정 (Securitization Loan Commitment) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '유동화대출 약정 (Securitization Loan Commitment)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "유동화",
+          "대출",
+          "약정"
+        ]
+      },
+      {
+        "name": "accounts_receivable_collateralized_borrowing_commitment_3",
+        "label": "외상매출금 담보차입 약정 (Accounts Receivable Collateralized Borrowing Commitment)",
+        "resource_type": "accounts_receivable_securitization",
+        "description": "외상매출금 담보차입 약정 (Accounts Receivable Collateralized Borrowing Commitment)(accounts_receivable_securitization) 가용(미인출) 금액 미확인",
+        "query": "외상매출금 담보차입 약정 (Accounts Receivable Collateralized Borrowing Commitment) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '외상매출금 담보차입 약정 (Accounts Receivable Collateralized Borrowing Commitment)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "외상매출금",
+          "담보",
+          "차입",
+          "약정"
+        ]
+      },
+      {
+        "name": "letter_of_credit_transaction_commitment_4",
+        "label": "신용장 거래 약정 (Letter of Credit Transaction Commitment)",
+        "resource_type": "letter_of_credit",
+        "description": "신용장 거래 약정 (Letter of Credit Transaction Commitment)(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "신용장 거래 약정 (Letter of Credit Transaction Commitment) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '신용장 거래 약정 (Letter of Credit Transaction Commitment)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "신용장",
+          "거래",
+          "약정"
+        ]
+      },
+      {
+        "name": "overdraft_commitment_5",
+        "label": "당좌차월 약정 (Overdraft Commitment)",
+        "resource_type": "revolving",
+        "description": "당좌차월 약정 (Overdraft Commitment)(revolving) 가용(미인출) 금액 미확인",
+        "query": "당좌차월 약정 (Overdraft Commitment) 약정한도 사용액 미사용 가용",
+        "required_data": "최신 A '당좌차월 약정 (Overdraft Commitment)' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "당좌차월",
+          "약정"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "장기차입금 합계(유동성 대체분 포함, 사채 제외)",
+      "source": "account_fact",
+      "reasons": [
+        "기초(전기) 비교 금액을 같은 응답에서 찾지 못함(frmtrm_amount 없음)"
+      ],
+      "basis": [
+        {
+          "label": "장기차입금",
+          "value": 1670448.029213,
+          "period_end": "2025-12-31",
+          "tag": "장기차입금",
+          "accession": "20260610000521"
+        },
+        {
+          "label": "유동성장기부채",
+          "value": null,
+          "period_end": null,
+          "tag": "유동성장기부채",
+          "accession": null
+        }
+      ],
+      "materiality_applied": false,
+      "flag": null,
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "6e735d53-b5f8-4329-a82c-9fdd2f790104",
+        "description": "12개월 내 상환 원금 (대차대조표 유동성 분류 태그 — 만기 스케줄 태그 없음)",
+        "accession": "20260610000521",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "fb25c441-5fc7-46c6-8bae-c1218a5c55ba",
+        "description": "현금성 자산",
+        "accession": "20260610000521",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "6a81ce1d-a066-4cac-93e9-1015d8a92940",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "20260610000521",
+        "source": "full_text"
+      },
+      {
+        "span_id": "63baafcd-055e-473f-a1e7-de1c0a8fb1c0",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "20260610000521",
+        "source": "full_text"
+      },
+      {
+        "span_id": "dabfc7b7-3e94-4885-97cf-e302a49a3aff",
+        "description": "당좌차월 약정 (Overdraft Commitment) 가용액 (원문)",
+        "accession": "20260610000521",
+        "source": "full_text"
+      },
+      {
+        "span_id": "8e76337b-565b-433a-b3b9-71ea0c0b8980",
+        "description": "당좌차월 약정 (Overdraft Commitment) 가용액 (원문)",
+        "accession": "20260610000521",
+        "source": "full_text"
+      },
+      {
+        "span_id": "b6e2abde-e627-4dd1-a795-ee6ba7c63446",
+        "description": "지급보증 약정 (Payment Guarantee Commitment) 가용액 (원문)",
+        "accession": "20260610000521",
+        "source": "full_text"
+      },
+      {
+        "span_id": "3a6d0c98-48b2-49bc-b743-96d40079fab2",
+        "description": "신용장 거래 약정 (Letter of Credit Transaction Commitment) 가용액 (원문)",
+        "accession": "20260610000521",
+        "source": "full_text"
+      },
+      {
+        "span_id": "67ceac63-520f-4557-b627-8b1d50696f5f",
+        "description": "차입약정 (Borrowing Commitment) 가용액 (원문)",
+        "accession": "20260610000521",
+        "source": "full_text"
+      },
+      {
+        "span_id": "f3dca157-474c-4838-8f0a-dcd823557d8b",
+        "description": "유동화대출 약정 (Securitization Loan Commitment) 가용액 (원문)",
+        "accession": "20260610000521",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=1,176,505.2, 현금=783,286.8 — 신용시설 가용액 아직 미확인 (아키타입: 조사필요형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 6건 발견: '차입약정 (Borrowing Commitment)', '지급보증 약정 (Payment Guarantee Commitment)', '유동화대출 약정 (Securitization Loan Commitment)', '외상매출금 담보차입 약정 (Accounts Receivable Collateralized Borrowing Commitment)', '신용장 거래 약정 (Letter of Credit Transaction Commitment)', '당좌차월 약정 (Overdraft Commitment)'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "6a81ce1d-a066-4cac-93e9-1015d8a92940",
+          "63baafcd-055e-473f-a1e7-de1c0a8fb1c0"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 장기차입금 합계(유동성 대체분 포함, 사채 제외)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 6건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": 393218.454589,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "rank_unknowns",
+        "description": "[라운드 1] '당좌차월 약정 (Overdraft Commitment)' 선택 — overdraft_commitment_5(당좌차월 약정, revolving 유형)는 과거 이력상 252건 중 173건(69%)에서 판정을 뒤집은 바 있어 다른 후보(전부 0% 반전율)와 비교해 압도적으로 반전 가능성이 높습니다. 또한 평균 조사 비용도 $0.0215로 전체 후보 중 가장 낮아 조사 효율(π=32.0)이 가장 뛰어납니다. 나머지 후보들(term_loan, letter_of_credit, accounts_receivable_securitization 유형)은 과거 조사에서 단 한 번도 판정을 뒤집지 못했고(0%), 비용도 상대적으로 높아 우선순위가 낮습니다. 따라서 현재 부족액 범위가 임계값 0 부근에서 미결인 상황을 해소하기 위해, 반전 가능성과 비용 효율이 모두 가장 우수한 overdraft_commitment_5를 최우선으로 조사해야 합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 교차검증 불일치] '당좌차월 약정 (Overdraft Commitment)' 추출값 350,547.0에 대한 독립 재검증 불일치 — 발췌문에서 '350,547,000'이라는 숫자는 당좌차월 약정의 미사용액이 아니라, 그 앞에 나오는 다른 표(아마도 차입약정 또는 총 대출약정금액)의 수치로 보이며, 바로 뒤에 '18,000,000'과 '약정액한도액, USD [USD, 천] 0 / 미사용액, USD [USD, 천] 0'이 이어집니다. 이후 '전기' 표에서는 '당좌차월 약정' 항목이 명확히 'KRW 18,000,000 / 미사용액 18,000,000'으로 나타나고, 차입약정(KRW)의 총 대출약정금액이 1,350,000,000, 미사용액이 339,500,000로 되어 있습니다. 즉 '350,547,000'은 당기(당기말) 표의 특정 약정유형(순서상 D/A,D/P 또는 당좌차월)의 총 대출약정금액으로 추정되나, 이 숫자가 '당좌차월 약정'의 '미사용액'인지 '총 대출약정금액'인지, 혹은 다른 약정유형(D/A,D/P)의 수치인지 발췌문만으로는 명확히 구분되지 않습니다. 당기 표의 약정 유형 순서(D/A,D/P, 당좌차월 약정, 차입약정, 외상매출금 담보차입 약정)와 금융기관(하나은행; 신한은행,농협은행,우리은행 등; 신한은행,농협은행,우리은행 등; 농협은행)을 고려할 때, 350,547,000은 당좌차월 약정이 아닌 차입약정의 총 대출약정금액일 가능성이 높아 보입니다. 따라서 후보 수치가 '당좌차월 약정의 미사용액'이라는 근거가 불명확하여 동의할 수 없고, 명확한 대체값도 특정할 수 없습니다. — 미확인으로 유지 (다만 약정한도 350,547.0는 공시로 확인돼 상한으로 반영) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "dabfc7b7-3e94-4885-97cf-e302a49a3aff",
+          "8e76337b-565b-433a-b3b9-71ea0c0b8980"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "rank_unknowns",
+        "description": "[라운드 2] '지급보증 약정 (Payment Guarantee Commitment)' 선택 — 모든 후보의 과거 이력상 판정 반전 비율은 0%로 동일하여 차별화 요인이 되지 못한다. 이 경우 조사 비용이 낮은 후보를 우선해야 하는데, letter_of_credit 유형인 payment_guarantee_commitment_1과 letter_of_credit_transaction_commitment_4가 평균 비용 $0.0415로 가장 낮고(동률), 평균 호출 횟수도 2.0회로 가장 적어 조사 효율이 좋다. 둘 중에서는 '지급보증 약정'이 일반적으로 공시상 가용 한도(미인출 금액)가 신용장 거래 약정보다 더 명확하고 단순하게 구조화되어 공시에서 직접 확인하기 쉬운 경향이 있어, 추가 확인 비용(호출 추가 소요) 가능성이 상대적으로 낮다고 판단된다. 또한 금액 규모 면에서도 지급보증 약정은 통상 차입약정(term_loan)이나 유동화 관련 약정보다 현금-부채 격차(현재 부족액 범위 상한 393,218.45백만 달러)에 영향을 줄 수 있는 미인출 가용금액의 변동 폭이 커서, 확인 시 판정 구간을 좁히거나 뒤집을 잠재력이 상대적으로 높다고 추정된다. 따라서 비용 대비 효과(π) 측면에서 동일 조건의 letter_of_credit 유형 중 payment_guarantee_commitment_1을 최우선 조사 대상으로 선택한다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 8,
+        "stage": "investigate",
+        "description": "[추출 실패] '지급보증 약정 (Payment Guarantee Commitment)' 조사했으나 가용액을 특정하지 못함(value_status=unknown) — 다만 약정한도 50,000.0는 공시로 확인돼 이 자원의 상한으로 반영(가용액 ≤ 한도) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "b6e2abde-e627-4dd1-a795-ee6ba7c63446"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 9,
+        "stage": "rank_unknowns",
+        "description": "[라운드 3] '신용장 거래 약정 (Letter of Credit Transaction Commitment)' 선택 — 네 후보 모두 과거 판정 반전 이력이 0%로 동일하여 이력만으로는 차별화되지 않으므로, 평균 조사 비용을 기준으로 판단했습니다. letter_of_credit_transaction_commitment_4의 평균 비용($0.0410)은 securitization_loan_commitment_2 및 accounts_receivable_collateralized_borrowing_commitment_3($0.0610)보다 낮고, borrowing_commitment_0($0.0679)보다도 낮아 조사 비용이 가장 저렴합니다. 또한 평균 호출 횟수(2.0회)도 네 후보 중 가장 적어 확인 절차가 상대적으로 간단할 것으로 예상됩니다. 신용장 거래 약정은 통상 공시에서 가용(미인출) 한도가 별도 항목으로 명확히 기재되는 경우가 많아 직접 확인이 용이하다는 점도 고려했습니다. 기대 비용 대비 효율(π=뒤집을 확률/비용) 수치 자체는 모두 0으로 동일하지만, 동일 조건에서는 비용이 가장 낮고 확인이 쉬운 자원을 우선 조사하는 것이 전체 조사 비용을 최소화하면서 부족액 범위를 좁히는 데 가장 효율적입니다. 따라서 letter_of_credit_transaction_commitment_4를 다음 조사 대상으로 선택합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 10,
+        "stage": "investigate",
+        "description": "[추출 실패] '신용장 거래 약정 (Letter of Credit Transaction Commitment)' 조사했으나 가용액을 특정하지 못함(value_status=unknown) — 다만 약정한도 50,000.0는 공시로 확인돼 이 자원의 상한으로 반영(가용액 ≤ 한도) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "3a6d0c98-48b2-49bc-b743-96d40079fab2"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 11,
+        "stage": "rank_unknowns",
+        "description": "[라운드 4] '차입약정 (Borrowing Commitment)' 선택 — 세 후보 모두 과거 이력상 판정을 뒤집은 비율이 0%로 동일하지만(π=0.0), 평균 조사 비용 측면에서 borrowing_commitment_0(term_loan)은 $0.0679로 다른 두 후보(accounts_receivable_securitization 유형, $0.0610)보다 다소 높습니다. 다만 비용 차이가 크지 않고, 세 변수 모두 '가용(미인출) 금액'이라는 동일한 성격의 단일 수치를 공시에서 직접 확인하면 되므로 조사 난이도는 유사합니다.\n\n선택 기준을 비용뿐 아니라 '판정 반전 가능성'에 초점을 맞추면: 현재 부족액 상한이 393,218.45백만 달러로 매우 크고, D-현금=393,218.4백만 달러의 격차를 좁히려면 상당히 큰 가용 한도가 필요합니다. term_loan 성격의 차입약정은 통상 일시불 인출 구조로 설정금액이 크게 책정되는 경우가 많아, 가용(미인출)액이 존재한다면 부족액 범위를 즉시 큰 폭으로 줄이거나 임계값(τ=0.0) 아래로 반전시킬 잠재력이 가장 큽니다. 반면 유동화/매출채권 담보 약정 두 건은 통상 한도 자체가 작고 회전구조라 개별 기여도가 제한적입니다.\n\n따라서 같은 반전 이력(0%)이라도, 공시에서 확인이 용이하고(단일 '가용금액' 문구) 금액 규모 상 판정을 뒤집을 잠재력이 가장 큰 term_loan 성격의 borrowing_commitment_0을 우선 조사합니다. 또한 평균 호출 횟수(2.2회)도 다른 후보와 비슷해 조사 비용 측면에서도 불리하지 않습니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 12,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 교차검증 불일치] '차입약정 (Borrowing Commitment)' 추출값 474,300.0에 대한 독립 재검증 불일치 (제안값 591,829,066.0) — 발췌문에서 전기(前期) 차입약정 KRW 미사용액은 474,300,000천원이지만, 당기(當期) 차입약정 KRW 미사용액은 591,829,066천원입니다. 질의에서 특정 기간(당기/전기) 구분이 없으나, 일반적으로 '당기말 현재' 기준이 기본값이므로 가장 최근 보고 시점인 당기 수치(591,829,066)가 더 적합합니다. 후보값 474,300(단위 누락 가능성 있음, 실제는 474,300,000)은 전기 수치이므로 당기 항목 값으로는 부적절합니다.\" — 미확인으로 유지 (다만 약정한도 2,918,000.0는 공시로 확인돼 상한으로 반영) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "67ceac63-520f-4557-b627-8b1d50696f5f"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 13,
+        "stage": "rank_unknowns",
+        "description": "[라운드 5] '유동화대출 약정 (Securitization Loan Commitment)' 선택 — 두 후보 모두 동일 유형('accounts_receivable_securitization')으로, 과거 이력상 12건 조사 중 판정을 뒤집은 사례가 0건(0%)이며 평균 비용도 $0.0610으로 동일합니다. 즉 반전 가능성과 조사 비용 측면에서 두 후보 간 객관적 차이가 없습니다.\n\n이런 동률 상황에서는 두 가지 근거로 securitization_loan_commitment_2를 우선합니다:\n1) 명칭상 '유동화대출 약정'은 일반적으로 공시서류(신용공여 한도, 약정 잔액 주석)에서 가용(미인출) 금액이 더 표준화된 형식으로 기재되는 경우가 많아, 동일 비용 가정 하에서 확인 절차가 상대적으로 간단할 가능성이 있습니다.\n2) 어느 한 후보를 먼저 조사해 '가용 금액' 데이터를 확보하면, 동일 유형인 다른 후보(accounts_receivable_collateralized_borrowing_commitment_3)에 대한 참고치나 공시 패턴을 유추하는 데 도움이 되어 후속 조사 비용을 낮출 수 있습니다.\n\n다만 과거 이력상 이 유형은 판정을 뒤집은 적이 없어(0%), 조사 결과가 현재의 부족액 범위([-inf, 393218.454589], τ=0.0) 판정을 반전시킬 가능성은 낮다고 추정됩니다. 그럼에도 불구하고 남은 미결 상태를 해소하기 위해 비용이 동일하고 상대적으로 접근성이 좋아 보이는 이 변수를 먼저 확인하는 것이 합리적입니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 14,
+        "stage": "investigate",
+        "description": "[근거검증 탈락: 교차검증 불일치] '유동화대출 약정 (Securitization Loan Commitment)' 추출값 8,000.0에 대한 독립 재검증 불일치 (제안값 8,000,000.0) — 발췌문의 단위는 천원이며, 미사용액(KRW) 목록에서 유동화대출 약정에 해당하는 값은 '8,000,000'(천원)으로 표기되어 있습니다. 약정 유형 순서가 차입약정, 지급보증약정, 유동화대출약정, 외상매출금 담보차입약정, 신용장거래약정, 당좌차월약정으로 나열되고, KRW 미사용액 행은 591,829,066 / 30,000,000 / 38,000,000 / 8,000,000 순서로 대응되는데, 총 대출약정금액 행이 2,918,000,000, 48,000, 50,000,000, 94,500,000, 8,000,000로 5개 값(USD 포함)이 나열된 것과 비교하면 유동화대출약정의 KRW 금액은 50,000,000(당기) / 50,000,000(전기)이고, 미사용액 KRW는 38,000,000(당기)에 해당합니다. 후보 수치 8,000.0은 단위가 틀렸거나(실제는 8,000,000) 다른 항목(외상매출금 담보차입약정 또는 신용장거래약정)의 수치와 혼동되었을 가능성이 있습니다. 유동화대출약정 미사용액은 38,000,000(천원)으로 보는 것이 더 타당합니다. — 미확인으로 유지 (다만 약정한도 50,000.0는 공시로 확인돼 상한으로 반영) — 남은 후보 조사로 이어짐",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "f3dca157-474c-4838-8f0a-dcd823557d8b"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 15,
+        "stage": "rank_unknowns",
+        "description": "[라운드 6] '외상매출금 담보차입 약정 (Accounts Receivable Collateralized Borrowing Commitment)' 선택 — 현재 미확인 후보가 이 변수 하나뿐이므로 선택의 여지는 없으나, 판단 근거를 명확히 하면 다음과 같습니다.\n\n이 변수의 유형(accounts_receivable_securitization)에 대한 과거 이력을 보면, 13건 조사 중 판정을 뒤집은 사례가 0건(0%)으로 반전 가능성이 매우 낮고, 평균 비용도 $0.0601로 발행사 아키타입 전체 평균($0.0344)보다 다소 높은 편입니다. 참고 지표 π(뒤집은 비율/평균비용)=0.0으로, 이는 비용 대비 반전 기대효과가 사실상 없음을 시사합니다.\n\n그럼에도 불구하고 이 변수를 조사해야 하는 이유는:\n1) 현재 부족액 상한이 393,218.454589백만 달러로 추정되어 있고, 임계값 τ=0.0을 기준으로 부족 여부가 미결 상태입니다. 외상매출금 담보차입 약정의 '가용(미인출) 금액'은 유동성 보강 자원으로 직접 현금성 자원에 가산될 수 있어, 부족액 산정식에 직접적으로 영향을 미치는 항목입니다.\n2) 비록 과거 이력상 반전율이 0%로 낮지만, 이는 표본 수(13건)가 제한적이며, 다른 대안 후보가 전혀 제시되지 않은 상황이므로 유일하게 확인 가능한 변수입니다.\n3) 공시 문서에서 담보차입 약정의 가용 한도는 대체로 약정 공시 문구에서 직접 추출 가능한 수치로, 조사 비용이 상대적으로 낮고 절차가 단순합니다(평균 호출 2.1회로 명확히 완료 가능).\n4) 발행사 아키타입이 '다중시설혼재형'으로 전체 반전율이 44%에 달해 복합적 유동성 구조를 가지고 있을 가능성이 높으므로, 개별 자원 항목을 직접 확인해 실제 가용 유동성을 재계산할 필요가 있습니다.\n\n따라서 유일한 미확인 변수인 이 항목을 조사하여 가용 금액을 확정하고, 이를 현금성 자원에 반영해 부족액 범위를 재산정하는 것이 다음 조사 우선순위로 타당합니다.",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 16,
+        "stage": "terminal",
+        "description": "최종 판정: undetermined (종료 사유: budget_exhausted, 반증탐색: not_run)",
+        "g_min": null,
+        "g_max": 393218.454589,
+        "verdict": "undetermined",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 19,
+    "llm_calls_used": 15,
+    "cost_usd_used": 0.23962700000000006,
+    "pre_g_min": null,
+    "pre_g_max": 393218.454589,
+    "pre_verdict": "undetermined",
+    "remaining_candidates": [
+      "accounts_receivable_collateralized_borrowing_commitment_3"
+    ],
+    "investigated_names": [
+      "overdraft_commitment_5",
+      "payment_guarantee_commitment_1",
+      "letter_of_credit_transaction_commitment_4",
+      "borrowing_commitment_0",
+      "securitization_loan_commitment_2"
+    ],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 6,
+    "current_unknown_name": "accounts_receivable_collateralized_borrowing_commitment_3",
+    "current_unknown_reason": "현재 미확인 후보가 이 변수 하나뿐이므로 선택의 여지는 없으나, 판단 근거를 명확히 하면 다음과 같습니다.\n\n이 변수의 유형(accounts_receivable_securitization)에 대한 과거 이력을 보면, 13건 조사 중 판정을 뒤집은 사례가 0건(0%)으로 반전 가능성이 매우 낮고, 평균 비용도 $0.0601로 발행사 아키타입 전체 평균($0.0344)보다 다소 높은 편입니다. 참고 지표 π(뒤집은 비율/평균비용)=0.0으로, 이는 비용 대비 반전 기대효과가 사실상 없음을 시사합니다.\n\n그럼에도 불구하고 이 변수를 조사해야 하는 이유는:\n1) 현재 부족액 상한이 393,218.454589백만 달러로 추정되어 있고, 임계값 τ=0.0을 기준으로 부족 여부가 미결 상태입니다. 외상매출금 담보차입 약정의 '가용(미인출) 금액'은 유동성 보강 자원으로 직접 현금성 자원에 가산될 수 있어, 부족액 산정식에 직접적으로 영향을 미치는 항목입니다.\n2) 비록 과거 이력상 반전율이 0%로 낮지만, 이는 표본 수(13건)가 제한적이며, 다른 대안 후보가 전혀 제시되지 않은 상황이므로 유일하게 확인 가능한 변수입니다.\n3) 공시 문서에서 담보차입 약정의 가용 한도는 대체로 약정 공시 문구에서 직접 추출 가능한 수치로, 조사 비용이 상대적으로 낮고 절차가 단순합니다(평균 호출 2.1회로 명확히 완료 가능).\n4) 발행사 아키타입이 '다중시설혼재형'으로 전체 반전율이 44%에 달해 복합적 유동성 구조를 가지고 있을 가능성이 높으므로, 개별 자원 항목을 직접 확인해 실제 가용 유동성을 재계산할 필요가 있습니다.\n\n따라서 유일한 미확인 변수인 이 항목을 조사하여 가용 금액을 확정하고, 이를 현금성 자원에 반영해 부족액 범위를 재산정하는 것이 다음 조사 우선순위로 타당합니다.",
+    "round_start_tool_calls_used": 18,
+    "round_start_llm_calls_used": 14,
+    "round_start_cost_usd_used": 0.22121600000000005,
+    "ready_for_recompute": false,
+    "_route_after_investigate": "rank_unknowns",
+    "final_g_min": null,
+    "final_g_max": 393218.454589,
+    "final_verdict": "undetermined",
+    "terminal_reason": "budget_exhausted",
+    "model_id": "claude-sonnet-5",
+    "input_tokens": 53220,
+    "output_tokens": 6089,
+    "falsification_status": "not_run",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-11",
+    "tau": 0.0,
+    "generated_at": "2026-12-11T01:52:12.927072+00:00",
+    "commit": "51d02df",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.2396)"
+  },
+  "company": "SKC"
+}

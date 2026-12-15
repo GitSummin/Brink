@@ -1,0 +1,262 @@
+{
+  "state": {
+    "ticker": "DVN",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "e1924148-f19a-4f2f-88f4-fbd7ca5fad15",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0001090012",
+    "filing_accession": "0001193125-26-056485",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-18",
+    "filing_primary_document": "dvn-20251231.htm",
+    "issuer_id": "0001090012",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0001193125-26-056485",
+      "form_label": "10-K",
+      "filed_at": "2026-02-18",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "dvn-20251231.htm",
+        "cik": "0001090012"
+      }
+    },
+    "d_value": 1000.0,
+    "cash_value": 1384.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": 998000000.0,
+    "_maturity_value": 1000000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "term_loan_credit_agreement_0",
+        "label": "Term Loan Credit Agreement",
+        "resource_type": "delayed_draw_term_loan",
+        "description": "Term Loan Credit Agreement(delayed_draw_term_loan) 가용(미인출) 금액 미확인",
+        "query": "Term Loan Credit Agreement available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Term Loan Credit Agreement' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Term Loan",
+          "delayed draw",
+          "Credit Agreement"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "match",
+      "epsilon": -9000000.0,
+      "pct_of_beginning": 0.0010131712259371835,
+      "debt_scope": "장기부채 합계(유동성 대체분 포함)",
+      "source": "xbrl",
+      "reasons": [],
+      "basis": [
+        {
+          "label": "LongTermDebtNoncurrent",
+          "value": 7391000000.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "LongTermDebtCurrent",
+          "value": 998000000.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "LongTermDebtNoncurrent(기초)",
+          "value": 8398000000.0,
+          "period_end": "2024-12-31"
+        },
+        {
+          "label": "LongTermDebtCurrent(기초)",
+          "value": 485000000.0,
+          "period_end": "2024-12-31"
+        },
+        {
+          "label": "ProceedsFromIssuanceOfLongTermDebt",
+          "value": 0.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "RepaymentsOfLongTermDebt",
+          "value": 485000000.0,
+          "period_end": "2025-12-31"
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "11b088bd-92b9-453d-a0f4-593f0ef3fe62",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0001193125-26-056485",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "a28a1fb0-eeee-4838-9dc7-de4836506d65",
+        "description": "현금성 자산",
+        "accession": "0001193125-26-056485",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "23ab0b0a-4138-4d0a-baf1-86c9c3e72d3e",
+        "description": "대차대조표 유동성 분류 태그 (비교용)",
+        "accession": "0001193125-26-056485",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "288fd532-5095-4a0d-8e19-addd7a014255",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001193125-26-056485",
+        "source": "full_text"
+      },
+      {
+        "span_id": "aef1ce03-785e-4df5-8866-a280a9c0a8db",
+        "description": "반증 탐색: 10-Q 2026-11-06 신용시설 가용액 재확인",
+        "accession": "0001193125-26-451216",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=1,000.0, 현금=1,384.0 — 신용시설 가용액 아직 미확인 (아키타입: 현금풍부형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 1건 발견: 'Term Loan Credit Agreement'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "288fd532-5095-4a0d-8e19-addd7a014255"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[일치] 비교 범위: 장기부채 합계(유동성 대체분 포함) (잔차 ε=-9,000,000.0, 기초 대비 0.1%)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 1건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -384.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "recompute",
+        "description": "0/1개 자원 반영 후 재계산 — 남은 미확인(Term Loan Credit Agreement)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -384.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "falsify_conclusion",
+        "description": "[참고] '10-Q 2026-11-06'에 신규 차입·코베넌트 관련 서술이 있음 — 금액은 자동 산출하지 않으며 판정에도 반영하지 않음(검토 힌트)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "074003bb-69f1-403c-9117-149b1de0dba7"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": null,
+        "g_max": -384.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 12,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.005184,
+    "pre_g_min": null,
+    "pre_g_max": -384.0,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "term_loan_credit_agreement_0"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -384.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 3739,
+    "output_tokens": 289,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T16:02:13.530950+00:00",
+    "commit": "c4049ec",
+    "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+  },
+  "company": "DEVON ENERGY CORP/DE"
+}

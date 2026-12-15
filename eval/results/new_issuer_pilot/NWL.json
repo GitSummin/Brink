@@ -1,0 +1,258 @@
+{
+  "state": {
+    "ticker": "NWL",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "426c85e3-eaac-4502-9730-05249ebce8c9",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0000814453",
+    "filing_accession": "0000814453-26-000008",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-13",
+    "filing_primary_document": "nwl-20251231.htm",
+    "issuer_id": "0000814453",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0000814453-26-000008",
+      "form_label": "10-K",
+      "filed_at": "2026-02-13",
+      "report_date": "2025-12-31",
+      "raw": {
+        "primary_document": "nwl-20251231.htm",
+        "cik": "0000814453"
+      }
+    },
+    "d_value": 130.0,
+    "cash_value": 203.0,
+    "cash_period_end": "2025-12-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": 130000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "credit_revolver_0",
+        "label": "Credit Revolver",
+        "resource_type": "revolving",
+        "description": "Credit Revolver(revolving) 가용(미인출) 금액 미확인",
+        "query": "Credit Revolver available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Credit Revolver' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Revolving",
+          "Credit Revolver",
+          "revolving credit facility"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "mismatch",
+      "epsilon": -1200000000.0,
+      "pct_of_beginning": 0.26619343389529726,
+      "debt_scope": "비유동 장기부채만(유동성 대체분 미보고 — 장기부채 합계 중 일부만 비교)",
+      "source": "xbrl",
+      "reasons": [
+        "참고: ['LongTermDebtNoncurrent']만으로 비교(두 해 모두 동일) — ['LongTermDebtCurrent'] 미보고, 총부채 중 일부만 포함할 수 있음"
+      ],
+      "basis": [
+        {
+          "label": "LongTermDebtNoncurrent",
+          "value": 4543000000.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "LongTermDebtCurrent",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "LongTermDebtNoncurrent(기초)",
+          "value": 4508000000.0,
+          "period_end": "2024-12-31"
+        },
+        {
+          "label": "LongTermDebtCurrent(기초)",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "ProceedsFromIssuanceOfLongTermDebt",
+          "value": 1235000000.0,
+          "period_end": "2025-12-31"
+        },
+        {
+          "label": "RepaymentsOfLongTermDebt",
+          "value": 0.0,
+          "period_end": "2025-12-31"
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "80fd3886-fec1-42b2-aea4-b7fdc29acf43",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0000814453-26-000008",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "e0014a1a-fd60-4950-afeb-abe96d979173",
+        "description": "현금성 자산",
+        "accession": "0000814453-26-000008",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "1171d24a-14d0-4ad2-a318-b2fd9b110e09",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000814453-26-000008",
+        "source": "full_text"
+      },
+      {
+        "span_id": "e0c80836-c67b-4a37-ae9b-07852b96035f",
+        "description": "반증 탐색: 10-Q 2026-10-30 신용시설 가용액 재확인",
+        "accession": "0000814453-26-000038",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=130.0, 현금=203.0 — 신용시설 가용액 아직 미확인 (아키타입: 현금풍부형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 1건 발견: 'Credit Revolver'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "1171d24a-14d0-4ad2-a318-b2fd9b110e09"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[불일치] 비교 범위: 비유동 장기부채만(유동성 대체분 미보고 — 장기부채 합계 중 일부만 비교) (잔차 ε=-1,200,000,000.0, 기초 대비 26.6%)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 1건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -73.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "recompute",
+        "description": "0/1개 자원 반영 후 재계산 — 남은 미확인(Credit Revolver)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -73.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "falsify_conclusion",
+        "description": "[비교 불가] '10-Q 2026-10-30' 확인 — 단위 선언을 찾지 못했고 추출값(480.0)이 기존 확정값과 스케일이 맞지 않아 비교 불가 — 금액 크기로 단위를 추정하지 않음 (기존 잠정 판정 유지, 미검증 표시)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "e0c80836-c67b-4a37-ae9b-07852b96035f"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: incomplete_evidence_error)",
+        "g_min": null,
+        "g_max": -73.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 10,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.005489000000000001,
+    "pre_g_min": null,
+    "pre_g_max": -73.0,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "credit_revolver_0"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -73.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 4069,
+    "output_tokens": 284,
+    "falsification_status": "incomplete_evidence_error",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T16:03:56.624330+00:00",
+    "commit": "c4049ec",
+    "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+  },
+  "company": "NEWELL BRANDS INC."
+}

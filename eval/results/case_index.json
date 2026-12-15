@@ -1,0 +1,3565 @@
+{
+  "tickers": {
+    "MSFT": {
+      "ticker": "MSFT",
+      "company": "MICROSOFT CORP",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2026-06-30",
+          "accession": "0001193125-26-323660",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -11685.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.0054009999999999996,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/MSFT.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-10T06:59:49.553708+00:00",
+            "commit": "14502bc",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0054)"
+          },
+          "rerun_inputs": {
+            "ticker": "MSFT",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "XOM": {
+      "ticker": "XOM",
+      "company": "Exxon Mobil Corporation",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0000034088-26-000045",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "not_run",
+          "g_max": null,
+          "terminal_reason": "data_missing",
+          "cost_usd": 0.0,
+          "resolved_resources": null,
+          "source": "eval/results/new_issuer_pilot/XOM.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T15:48:02.924356+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "XOM",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "ABBV": {
+      "ticker": "ABBV",
+      "company": "AbbVie Inc.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0001551152-26-000008",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -2229.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.078525,
+          "resolved_resources": {
+            "3_0_billion_five_year_revolving_credit_facility_maturity_january_2030_0": 3000.0
+          },
+          "source": "eval/results/new_issuer_pilot/ABBV.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T02:28:53.281134+00:00",
+            "commit": "40b5f82",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0785)"
+          },
+          "rerun_inputs": {
+            "ticker": "ABBV",
+            "market": "us-gaap",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "KO": {
+      "ticker": "KO",
+      "company": "COCA COLA CO",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0001628280-26-010047",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -8448.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.006084,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/KO.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T15:48:19.434562+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "KO",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "ORCL": {
+      "ticker": "ORCL",
+      "company": "ORACLE CORP",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2026-05-31",
+          "accession": "0001193125-26-277521",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -24079.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.005069000000000001,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/ORCL.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T15:48:37.074786+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "ORCL",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "INTC": {
+      "ticker": "INTC",
+      "company": "Intel Corporation",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-27",
+          "accession": "0000050863-26-000011",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -11765.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.006598,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/INTC.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T15:48:51.532249+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "INTC",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "AMGN": {
+      "ticker": "AMGN",
+      "company": "Amgen Inc.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0000318154-26-000010",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -4558.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.0050880000000000005,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/AMGN.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T15:49:01.032899+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "AMGN",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "DIS": {
+      "ticker": "DIS",
+      "company": "WALT DISNEY CO",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-09-27",
+          "accession": "0001744489-25-000155",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "recall5",
+          "status": "완료",
+          "label": "Recall@5 검색 적중 측정(일부 추출 정확도 포함)",
+          "source": "eval/results/recall5/recall5_final.json"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "undetermined",
+          "g_max": 720.0,
+          "terminal_reason": "evidence_exhausted",
+          "cost_usd": 0.06412799999999999,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/DIS.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-10T07:17:16.138351+00:00",
+            "commit": "a3b8c1f",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0641)"
+          },
+          "rerun_inputs": {
+            "ticker": "DIS",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "PEP": {
+      "ticker": "PEP",
+      "company": "PEPSICO INC",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-27",
+          "accession": "0000077476-26-000007",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -2298.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.0054009999999999996,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/PEP.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T15:50:08.291506+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "PEP",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "VZ": {
+      "ticker": "VZ",
+      "company": "Verizon Communications Inc.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0000732712-26-000007",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "roll_forward",
+          "status": "완료",
+          "label": "부채 증감 검증 — 검증 불가",
+          "classification": "verification_impossible",
+          "pct_of_beginning": null,
+          "note": null,
+          "verification_source": "filing_text",
+          "source": "eval/results/roll_forward/"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -1781.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.005622,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/VZ.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T02:29:21.300501+00:00",
+            "commit": "40b5f82",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0056)"
+          },
+          "rerun_inputs": {
+            "ticker": "VZ",
+            "market": "us-gaap",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "MCD": {
+      "ticker": "MCD",
+      "company": "McDONALD'S CORPORATION",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0000063908-26-000035",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -774.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.0058779999999999995,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/MCD.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T02:29:05.834512+00:00",
+            "commit": "40b5f82",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0059)"
+          },
+          "rerun_inputs": {
+            "ticker": "MCD",
+            "market": "us-gaap",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "UNP": {
+      "ticker": "UNP",
+      "company": "UNION PACIFIC CORP",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0000100885-26-000037",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -1745.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.045742000000000005,
+          "resolved_resources": {
+            "revolving_credit_facility_0": 2000.0
+          },
+          "source": "eval/results/new_issuer_pilot/UNP.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-10T07:20:29.010766+00:00",
+            "commit": "a3b8c1f",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0457)"
+          },
+          "rerun_inputs": {
+            "ticker": "UNP",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "NEE": {
+      "ticker": "NEE",
+      "company": "NEXTERA ENERGY INC",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0000753308-26-000015",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "recall5",
+          "status": "완료",
+          "label": "Recall@5 검색 적중 측정(일부 추출 정확도 포함)",
+          "source": "eval/results/recall5/recall5_final.json"
+        },
+        {
+          "type": "roll_forward",
+          "status": "완료",
+          "label": "부채 증감 검증 — 일치",
+          "classification": "match",
+          "pct_of_beginning": 0.54,
+          "note": null,
+          "verification_source": "xbrl",
+          "source": "eval/results/roll_forward/"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "undetermined",
+          "g_max": 687.0,
+          "terminal_reason": "evidence_exhausted",
+          "cost_usd": 0.11536699999999998,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/NEE.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T02:04:32.008469+00:00",
+            "commit": "51d02df",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.1154)"
+          },
+          "rerun_inputs": {
+            "ticker": "NEE",
+            "market": "us-gaap",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "PFE": {
+      "ticker": "PFE",
+      "company": "PFIZER INC",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0000078003-26-000026",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "recall5",
+          "status": "완료",
+          "label": "Recall@5 검색 적중 측정(일부 추출 정확도 포함)",
+          "source": "eval/results/recall5/recall5_final.json"
+        },
+        {
+          "type": "roll_forward",
+          "status": "완료",
+          "label": "부채 증감 검증 — 일치",
+          "classification": "match",
+          "pct_of_beginning": 0.92,
+          "note": null,
+          "verification_source": "xbrl",
+          "source": "eval/results/roll_forward/"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "undetermined",
+          "g_max": 1855.0,
+          "terminal_reason": "budget_exhausted",
+          "cost_usd": 0.096501,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/PFE.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-10T06:58:20.359816+00:00",
+            "commit": "14502bc",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0965)"
+          },
+          "rerun_inputs": {
+            "ticker": "PFE",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "T": {
+      "ticker": "T",
+      "company": "AT&T INC.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0000732717-26-000120",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -9582.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.005434,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/T.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T15:51:52.615464+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "T",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "BA": {
+      "ticker": "BA",
+      "company": "THE BOEING COMPANY",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0001628280-26-004357",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -2570.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.005027,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/BA.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T15:52:06.155668+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "BA",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "MO": {
+      "ticker": "MO",
+      "company": "Altria Group, Inc.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0000764180-26-000017",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -2905.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.004958000000000001,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/MO.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T15:52:15.648081+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "MO",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "BMY": {
+      "ticker": "BMY",
+      "company": "BRISTOL-MYERS SQUIBB COMPANY",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0000014272-26-000004",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -8209.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.005941999999999999,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/BMY.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T15:52:25.961691+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "BMY",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "LOW": {
+      "ticker": "LOW",
+      "company": "LOWES COMPANIES INC",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2026-01-30",
+          "accession": "0000060667-26-000029",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -634.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.115588,
+          "resolved_resources": {
+            "2025_credit_agreement_0": 2.0,
+            "2023_credit_agreement_1": 2000.0
+          },
+          "source": "eval/results/new_issuer_pilot/LOW.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T15:53:14.039017+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "LOW",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "SBUX": {
+      "ticker": "SBUX",
+      "company": "Starbucks Corporation",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-09-28",
+          "accession": "0000829224-25-000114",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -2179.9,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.002807,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/SBUX.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T15:53:20.635017+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "SBUX",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "CVS": {
+      "ticker": "CVS",
+      "company": "CVS HEALTH Corp",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0000064803-26-000010",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -4446.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.005673,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/CVS.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T15:53:35.256330+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "CVS",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "MAR": {
+      "ticker": "MAR",
+      "company": "MARRIOTT INTERNATIONAL INC",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0001048286-26-000007",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "recall5",
+          "status": "완료",
+          "label": "Recall@5 검색 적중 측정(일부 추출 정확도 포함)",
+          "source": "eval/results/recall5/recall5_final.json"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "undetermined",
+          "g_max": 851.0,
+          "terminal_reason": "evidence_exhausted",
+          "cost_usd": 0.027846,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/MAR.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T02:03:30.624239+00:00",
+            "commit": "51d02df",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0278)"
+          },
+          "rerun_inputs": {
+            "ticker": "MAR",
+            "market": "us-gaap",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "DUK": {
+      "ticker": "DUK",
+      "company": "Duke Energy CORP",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0001326160-26-000014",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "recall5",
+          "status": "완료",
+          "label": "Recall@5 검색 적중 측정(일부 추출 정확도 포함)",
+          "source": "eval/results/recall5/recall5_final.json"
+        },
+        {
+          "type": "roll_forward",
+          "status": "완료",
+          "label": "부채 증감 검증 — 일치",
+          "classification": "match",
+          "pct_of_beginning": 0.35,
+          "note": null,
+          "verification_source": "xbrl",
+          "source": "eval/results/roll_forward/"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -890.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.04546,
+          "resolved_resources": {
+            "master_credit_facility_0": 7768.0
+          },
+          "source": "eval/results/new_issuer_pilot/DUK.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T15:54:30.541886+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "DUK",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "HCA": {
+      "ticker": "HCA",
+      "company": "HCA Healthcare, Inc.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0001193125-26-044769",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "roll_forward",
+          "status": "완료",
+          "label": "부채 증감 검증 — 불일치(범위 제한 있음)",
+          "classification": "mismatch",
+          "pct_of_beginning": 5.7,
+          "note": "비유동 장기부채 합계만 비교(유동성 대체분 미보고)",
+          "verification_source": "xbrl",
+          "source": "eval/results/roll_forward/"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "undetermined",
+          "g_max": 3849.0,
+          "terminal_reason": "budget_exhausted",
+          "cost_usd": 0.191462,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/HCA.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T02:03:08.109134+00:00",
+            "commit": "51d02df",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.1915)"
+          },
+          "rerun_inputs": {
+            "ticker": "HCA",
+            "market": "us-gaap",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "WMB": {
+      "ticker": "WMB",
+      "company": "WILLIAMS COMPANIES, INC.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0000107263-26-000006",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "recall5",
+          "status": "완료",
+          "label": "Recall@5 검색 적중 측정(일부 추출 정확도 포함)",
+          "source": "eval/results/recall5/recall5_final.json"
+        },
+        {
+          "type": "roll_forward",
+          "status": "완료",
+          "label": "부채 증감 검증 — 검증 불가",
+          "classification": "verification_impossible",
+          "pct_of_beginning": null,
+          "note": "모회사·보증 자회사 현금흐름표가 섞여 검색이 자회사 쪽을 집어옴",
+          "verification_source": "filing_text",
+          "source": "eval/results/roll_forward/"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -1768.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.04885,
+          "resolved_resources": {
+            "williams_credit_agreement_0": 3050.0
+          },
+          "source": "eval/results/new_issuer_pilot/WMB.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T15:55:42.950328+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "WMB",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "FCX": {
+      "ticker": "FCX",
+      "company": "Freeport-McMoRan Inc.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0000831259-26-000012",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -3324.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.005941999999999999,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/FCX.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T15:55:59.282553+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "FCX",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "CMCSA": {
+      "ticker": "CMCSA",
+      "company": "Comcast Corporation",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": null,
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -3681.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.006984000000000001,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/CMCSA.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T15:56:14.438032+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "CMCSA",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "CHTR": {
+      "ticker": "CHTR",
+      "company": "Charter Communications, Inc.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0001091667-26-000017",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "recall5",
+          "status": "완료",
+          "label": "Recall@5 검색 적중 측정(일부 추출 정확도 포함)",
+          "source": "eval/results/recall5/recall5_final.json"
+        },
+        {
+          "type": "roll_forward",
+          "status": "완료",
+          "label": "부채 증감 검증 — 일치",
+          "classification": "match",
+          "pct_of_beginning": 0.14,
+          "note": null,
+          "verification_source": "xbrl",
+          "source": "eval/results/roll_forward/"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "undetermined",
+          "g_max": 578.0,
+          "terminal_reason": "evidence_exhausted",
+          "cost_usd": 0.056996,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/CHTR.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T01:58:36.359765+00:00",
+            "commit": "51d02df",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0570)"
+          },
+          "rerun_inputs": {
+            "ticker": "CHTR",
+            "market": "us-gaap",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "LUMN": {
+      "ticker": "LUMN",
+      "company": "Lumen Technologies, Inc.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": null,
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -915.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.006573000000000001,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/LUMN.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T15:57:04.668688+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "LUMN",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "KHC": {
+      "ticker": "KHC",
+      "company": "The Kraft Heinz Company",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-27",
+          "accession": null,
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -736.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.005468,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/KHC.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T15:57:21.098847+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "KHC",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "DLTR": {
+      "ticker": "DLTR",
+      "company": "Dollar Tree, Inc.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2026-01-31",
+          "accession": null,
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -717.8,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.006654,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/DLTR.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T15:57:48.047847+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "DLTR",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "M": {
+      "ticker": "M",
+      "company": "Macy's, Inc.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2026-01-31",
+          "accession": null,
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -1212.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.005977,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/M.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T15:58:01.311420+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "M",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "KSS": {
+      "ticker": "KSS",
+      "company": "Kohl's Corporation",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2026-01-31",
+          "accession": null,
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -674.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.004941,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/KSS.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T15:58:17.566843+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "KSS",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "CCL": {
+      "ticker": "CCL",
+      "company": "Carnival Corporation",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-11-30",
+          "accession": "0000815097-26-000007",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "roll_forward",
+          "status": "완료",
+          "label": "부채 증감 검증 — 검증 불가",
+          "classification": "verification_impossible",
+          "pct_of_beginning": null,
+          "note": null,
+          "verification_source": "filing_text",
+          "source": "eval/results/roll_forward/"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -3813.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.045755,
+          "resolved_resources": {
+            "multicurrency_revolving_credit_facility_0": 4500.0
+          },
+          "source": "eval/results/new_issuer_pilot/CCL.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T15:58:51.605868+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "CCL",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "RCL": {
+      "ticker": "RCL",
+      "company": "Royal Caribbean Cruises Ltd.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0000884887-26-000007",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "roll_forward",
+          "status": "완료",
+          "label": "부채 증감 검증 — 검증 불가",
+          "classification": "verification_impossible",
+          "pct_of_beginning": null,
+          "note": null,
+          "verification_source": "filing_text",
+          "source": "eval/results/roll_forward/"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "shortfall_confirmed",
+          "g_max": 2355.4,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.029272,
+          "resolved_resources": {
+            "unsecured_revolving_credit_facilities_0": 6.6
+          },
+          "source": "eval/results/new_issuer_pilot/RCL.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T16:46:53.424905+00:00",
+            "commit": "84dd30a",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0293, 조사예산 상향(도구 30회/LLM 18회))"
+          },
+          "rerun_inputs": {
+            "ticker": "RCL",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "NCLH": {
+      "ticker": "NCLH",
+      "company": "Norwegian Cruise Line Holdings Ltd.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0001104659-26-022067",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "roll_forward",
+          "status": "완료",
+          "label": "부채 증감 검증 — 검증 불가",
+          "classification": "verification_impossible",
+          "pct_of_beginning": null,
+          "note": null,
+          "verification_source": "filing_text",
+          "source": "eval/results/roll_forward/"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "undetermined",
+          "g_max": 666.006,
+          "terminal_reason": "evidence_exhausted",
+          "cost_usd": 0.02123,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/NCLH.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-10T06:57:40.227616+00:00",
+            "commit": "14502bc",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0212)"
+          },
+          "rerun_inputs": {
+            "ticker": "NCLH",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "AAL": {
+      "ticker": "AAL",
+      "company": "American Airlines Group Inc.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0000006201-26-000014",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "roll_forward",
+          "status": "완료",
+          "label": "부채 증감 검증 — 검증 불가",
+          "classification": "verification_impossible",
+          "pct_of_beginning": null,
+          "note": null,
+          "verification_source": "filing_text",
+          "source": "eval/results/roll_forward/"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "undetermined",
+          "g_max": 2585.0,
+          "terminal_reason": "evidence_exhausted",
+          "cost_usd": 0.08501199999999999,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/AAL.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-10T07:16:47.078364+00:00",
+            "commit": "a3b8c1f",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0850)"
+          },
+          "rerun_inputs": {
+            "ticker": "AAL",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "UAL": {
+      "ticker": "UAL",
+      "company": "United Airlines Holdings, Inc.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": null,
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -1846.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.006403,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/UAL.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T16:01:11.932494+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "UAL",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "DAL": {
+      "ticker": "DAL",
+      "company": "Delta Air Lines, Inc.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": null,
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -2943.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.006496,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/DAL.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T16:01:30.618615+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "DAL",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "HLT": {
+      "ticker": "HLT",
+      "company": "Hilton Worldwide Holdings Inc.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": null,
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -893.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.005214,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/HLT.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T16:01:46.985588+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "HLT",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "OXY": {
+      "ticker": "OXY",
+      "company": "Occidental Petroleum Corporation",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": null,
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -195.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.004954999999999999,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/OXY.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T16:02:03.754047+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "OXY",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "DVN": {
+      "ticker": "DVN",
+      "company": "Devon Energy Corporation",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0001193125-26-056485",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -384.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.005184,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/DVN.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T16:02:13.530950+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "DVN",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "KMI": {
+      "ticker": "KMI",
+      "company": "Kinder Morgan, Inc.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0001506307-26-000011",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -2314.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.047423999999999994,
+          "resolved_resources": {
+            "revolving_credit_facility_0": 3477.0
+          },
+          "source": "eval/results/new_issuer_pilot/KMI.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T16:02:44.636981+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "KMI",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "VTRS": {
+      "ticker": "VTRS",
+      "company": "Viatris Inc.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0001792044-26-000013",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -2892.3999999999996,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.063709,
+          "resolved_resources": {
+            "2024_revolving_facility_1": 3500.0
+          },
+          "source": "eval/results/new_issuer_pilot/VTRS.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T16:03:10.230052+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "VTRS",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "BAX": {
+      "ticker": "BAX",
+      "company": "Baxter International Inc.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": null,
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -1966.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.006029,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/BAX.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T16:03:24.606193+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "BAX",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "RRX": {
+      "ticker": "RRX",
+      "company": "Regal Rexnord Corporation",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0000082811-26-000054",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "recall5",
+          "status": "완료",
+          "label": "Recall@5 검색 적중 측정(일부 추출 정확도 포함)",
+          "source": "eval/results/recall5/recall5_final.json"
+        },
+        {
+          "type": "roll_forward",
+          "status": "완료",
+          "label": "부채 증감 검증 — 일치",
+          "classification": "match",
+          "pct_of_beginning": 0.74,
+          "note": null,
+          "verification_source": "xbrl",
+          "source": "eval/results/roll_forward/"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -897.6000000000001,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.026064000000000004,
+          "resolved_resources": {
+            "revolving_facility_availability": 1500.0
+          },
+          "source": "eval/results/new_issuer_pilot/RRX.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T16:03:46.815148+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "RRX",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        },
+        {
+          "type": "dedicated_demo",
+          "status": "완료",
+          "label": "전용 데모 탭 — 공통 파이프라인 전체 분석(12건 등록, 10건 블라인드 재검증 완료)",
+          "scope_note": "cohort_data(자료 확보만)·roll_forward(부채 증감 검증 단일 체크)와 별개 — investigate/falsify_conclusion/sweep_debt_like 등 전체 분석 과제를 covered(아래 tasks).",
+          "registered": 12,
+          "real_call": 10,
+          "fixture": 1,
+          "blind_verified": 10,
+          "tasks": [
+            "draft_dd_questions",
+            "extraction_guard",
+            "falsify_conclusion",
+            "initial_solve",
+            "investigate",
+            "replay_8k",
+            "sweep_debt_like"
+          ],
+          "verdict": "sufficiency_confirmed",
+          "source": "eval/cases/*.yaml + eval/run_blind_pilot.py"
+        }
+      ]
+    },
+    "STZ": {
+      "ticker": "STZ",
+      "company": "Constellation Brands, Inc.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2026-02-28",
+          "accession": "0000016918-26-000011",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -1464.9,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.025097,
+          "resolved_resources": {
+            "2025_credit_agreement_revolving_credit_facility_0": 1966.6
+          },
+          "source": "eval/results/new_issuer_pilot/STZ.json",
+          "run_metadata": {
+            "as_of": "2026-12-03",
+            "tau": 0.0,
+            "generated_at": "2026-12-06T15:34:11.172177+00:00",
+            "commit": "5edbfb8",
+            "source": "new_issuer_blind_pilot_post_fix_validation"
+          },
+          "rerun_inputs": {
+            "ticker": "STZ",
+            "market": "us-gaap",
+            "as_of": "2026-12-03",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "NWL": {
+      "ticker": "NWL",
+      "company": "Newell Brands Inc.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": null,
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -73.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.005489000000000001,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/NWL.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T16:03:56.624330+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "NWL",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "WHR": {
+      "ticker": "WHR",
+      "company": "Whirlpool Corporation",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0000106640-26-000009",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -83.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.005748,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/WHR.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T16:04:06.517408+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "WHR",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "GT": {
+      "ticker": "GT",
+      "company": "The Goodyear Tire & Rubber Company",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": "0001628280-26-006708",
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "undetermined",
+          "g_max": 382.0,
+          "terminal_reason": "evidence_exhausted",
+          "cost_usd": 0.135332,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/GT.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T02:01:53.475198+00:00",
+            "commit": "51d02df",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.1353)"
+          },
+          "rerun_inputs": {
+            "ticker": "GT",
+            "market": "us-gaap",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "AA": {
+      "ticker": "AA",
+      "company": "Alcoa Corporation",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": null,
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -1596.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.005534,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/AA.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T16:05:21.430036+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "AA",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "CLF": {
+      "ticker": "CLF",
+      "company": "Cleveland-Cliffs Inc.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "cohort_data",
+          "status": "자료 확보",
+          "label": "52개사 코호트 — XBRL 원자료만 확보(Brink 미실행)",
+          "fiscal_year_end": "2025-12-31",
+          "accession": null,
+          "source": "brink_cohort_52/data/cohort.csv"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -57.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.005011,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/CLF.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T16:05:41.956060+00:00",
+            "commit": "c4049ec",
+            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+          },
+          "rerun_inputs": {
+            "ticker": "CLF",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "NDSN": {
+      "ticker": "NDSN",
+      "company": "NORDSON CORP",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "roll_forward",
+          "status": "완료",
+          "label": "부채 증감 검증 — 일치",
+          "classification": "match",
+          "pct_of_beginning": 0.69,
+          "note": null,
+          "verification_source": "xbrl",
+          "source": "eval/results/roll_forward/"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -580.942,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.024234000000000002,
+          "resolved_resources": {
+            "revolving_facility_2": 787.5
+          },
+          "source": "eval/results/new_issuer_pilot/NDSN.json",
+          "run_metadata": {
+            "as_of": "2026-12-03",
+            "tau": 0.0,
+            "generated_at": "2026-12-06T13:02:31.791661+00:00",
+            "commit": "f392a29",
+            "source": "common_pilot_rerun",
+            "known_issues": [
+              "falsify_conclusion trace(step 8)의 '가용액 미확인 (...)' 문구는 2026-12-06 '[비교 불가]' 표기 개선 이전 실행 기록입니다(이 파일은 그 개선 전에 생성됨). 현재 코드로 같은 시나리오(동일 10-Q, 동일 추출값 1,008.0)를 격리 재현한 결과, falsification_status='incomplete_evidence_error', 트레이스가 '[비교 불가] ... 추출값(1,008.0)이 원문 리터럴 근거 검증을 통과하지 못해 비교 불가'로 표시됨을 확인했습니다 — final_verdict/final_g_max(-580.942)/resolved_resources($787.5M)는 영향받지 않습니다(판정 유지). 이 파일 자체는 재직렬화 손실 위험 때문에 손으로 고치지 않았습니다(2026-12-06 작업 기록)."
+            ]
+          },
+          "rerun_inputs": {
+            "ticker": "NDSN",
+            "market": "us-gaap",
+            "as_of": "2026-12-03",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "ROP": {
+      "ticker": "ROP",
+      "company": "ROPER TECHNOLOGIES INC",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "roll_forward",
+          "status": "완료",
+          "label": "부채 증감 검증 — 검증 불가",
+          "classification": "verification_impossible",
+          "pct_of_beginning": null,
+          "note": "증감 구성요소(발행·상환) 집계 공시 없음",
+          "verification_source": "filing_text",
+          "source": "eval/results/roll_forward/"
+        },
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -2235.6000000000004,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.024099000000000002,
+          "resolved_resources": {
+            "unsecured_credit_facility_0": 2644.0
+          },
+          "source": "eval/results/new_issuer_pilot/ROP.json",
+          "run_metadata": {
+            "as_of": "2026-12-03",
+            "tau": 0.0,
+            "generated_at": "2026-12-06T13:09:17.451788+00:00",
+            "commit": "49a4228",
+            "source": "common_pilot_rerun"
+          },
+          "rerun_inputs": {
+            "ticker": "ROP",
+            "market": "us-gaap",
+            "as_of": "2026-12-03",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "002380": {
+      "ticker": "002380",
+      "company": "케이씨씨",
+      "market": "kr-dart",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -434926.17172999994,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.012949,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/002380.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T01:43:27.410105+00:00",
+            "commit": "51d02df",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0129)"
+          },
+          "rerun_inputs": {
+            "ticker": "002380",
+            "market": "kr-dart",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "002790": {
+      "ticker": "002790",
+      "company": "아모레퍼시픽홀딩스",
+      "market": "kr-dart",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -340377.790436,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.018636,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/002790.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T01:43:48.151385+00:00",
+            "commit": "51d02df",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0186)"
+          },
+          "rerun_inputs": {
+            "ticker": "002790",
+            "market": "kr-dart",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "004000": {
+      "ticker": "004000",
+      "company": "롯데정밀화학",
+      "market": "kr-dart",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -171196.01970300003,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.010509000000000001,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/004000.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T01:44:00.188843+00:00",
+            "commit": "51d02df",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0105)"
+          },
+          "rerun_inputs": {
+            "ticker": "004000",
+            "market": "kr-dart",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "004020": {
+      "ticker": "004020",
+      "company": "현대제철",
+      "market": "kr-dart",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -126990.89747199998,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.00907,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/004020.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T01:44:11.598725+00:00",
+            "commit": "51d02df",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0091)"
+          },
+          "rerun_inputs": {
+            "ticker": "004020",
+            "market": "kr-dart",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "004430": {
+      "ticker": "004430",
+      "company": "송원산업",
+      "market": "kr-dart",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "undetermined",
+          "g_max": 12151.0,
+          "terminal_reason": "budget_exhausted",
+          "cost_usd": 0.25296199999999996,
+          "resolved_resources": {
+            "facility_3": 19000.0
+          },
+          "source": "eval/results/new_issuer_pilot/004430.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T01:45:25.409853+00:00",
+            "commit": "51d02df",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.2530)"
+          },
+          "rerun_inputs": {
+            "ticker": "004430",
+            "market": "kr-dart",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "004980": {
+      "ticker": "004980",
+      "company": "성신양회",
+      "market": "kr-dart",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "undetermined",
+          "g_max": 239923.89285499998,
+          "terminal_reason": "evidence_exhausted",
+          "cost_usd": 0.12730599999999997,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/004980.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T01:46:09.922741+00:00",
+            "commit": "51d02df",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.1273)"
+          },
+          "rerun_inputs": {
+            "ticker": "004980",
+            "market": "kr-dart",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "008730": {
+      "ticker": "008730",
+      "company": "율촌화학",
+      "market": "kr-dart",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "undetermined",
+          "g_max": 90129.114664,
+          "terminal_reason": "evidence_exhausted",
+          "cost_usd": 0.28947599999999996,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/008730.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T01:47:35.676638+00:00",
+            "commit": "51d02df",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.2895)"
+          },
+          "rerun_inputs": {
+            "ticker": "008730",
+            "market": "kr-dart",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "009830": {
+      "ticker": "009830",
+      "company": "한화솔루션",
+      "market": "kr-dart",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "undetermined",
+          "g_max": 4654862.0,
+          "terminal_reason": "budget_exhausted",
+          "cost_usd": 0.156782,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/009830.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T01:48:34.866694+00:00",
+            "commit": "51d02df",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.1568)"
+          },
+          "rerun_inputs": {
+            "ticker": "009830",
+            "market": "kr-dart",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "010140": {
+      "ticker": "010140",
+      "company": "삼성중공업",
+      "market": "kr-dart",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "shortfall_confirmed",
+          "g_max": 681875.0014229999,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.008564,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/010140.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-10T16:16:09.353977+00:00",
+            "commit": "e25d14f",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0086)"
+          },
+          "rerun_inputs": {
+            "ticker": "010140",
+            "market": "kr-dart",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "011170": {
+      "ticker": "011170",
+      "company": "롯데케미칼",
+      "market": "kr-dart",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "undetermined",
+          "g_max": 2572019.816509,
+          "terminal_reason": "evidence_exhausted",
+          "cost_usd": 0.47902400000000006,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/011170.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T01:50:23.796638+00:00",
+            "commit": "51d02df",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.4790)"
+          },
+          "rerun_inputs": {
+            "ticker": "011170",
+            "market": "kr-dart",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "011790": {
+      "ticker": "011790",
+      "company": "SKC",
+      "market": "kr-dart",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "undetermined",
+          "g_max": 393218.454589,
+          "terminal_reason": "budget_exhausted",
+          "cost_usd": 0.23962700000000006,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/011790.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T01:52:12.927072+00:00",
+            "commit": "51d02df",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.2396)"
+          },
+          "rerun_inputs": {
+            "ticker": "011790",
+            "market": "kr-dart",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "014680": {
+      "ticker": "014680",
+      "company": "한솔케미칼",
+      "market": "kr-dart",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -92592.47469199999,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.012106,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/014680.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T01:52:26.127629+00:00",
+            "commit": "51d02df",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0121)"
+          },
+          "rerun_inputs": {
+            "ticker": "014680",
+            "market": "kr-dart",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "014820": {
+      "ticker": "014820",
+      "company": "동원시스템즈",
+      "market": "kr-dart",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "undetermined",
+          "g_max": 31251.887183999992,
+          "terminal_reason": "budget_exhausted",
+          "cost_usd": 0.333796,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/014820.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T01:54:15.426198+00:00",
+            "commit": "51d02df",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.3338)"
+          },
+          "rerun_inputs": {
+            "ticker": "014820",
+            "market": "kr-dart",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "069260": {
+      "ticker": "069260",
+      "company": "티케이지휴켐스",
+      "market": "kr-dart",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -137270.522518,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.007632999999999999,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/069260.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-10T16:16:50.158318+00:00",
+            "commit": "e25d14f",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0076)"
+          },
+          "rerun_inputs": {
+            "ticker": "069260",
+            "market": "kr-dart",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "084010": {
+      "ticker": "084010",
+      "company": "대한제강",
+      "market": "kr-dart",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -125059.194127,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.010276,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/084010.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T01:54:28.839330+00:00",
+            "commit": "51d02df",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0103)"
+          },
+          "rerun_inputs": {
+            "ticker": "084010",
+            "market": "kr-dart",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "091700": {
+      "ticker": "091700",
+      "company": "파트론",
+      "market": "kr-dart",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "shortfall_confirmed",
+          "g_max": 25329.651222999993,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.009138,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/091700.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T01:54:39.304115+00:00",
+            "commit": "51d02df",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0091)"
+          },
+          "rerun_inputs": {
+            "ticker": "091700",
+            "market": "kr-dart",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "093370": {
+      "ticker": "093370",
+      "company": "후성",
+      "market": "kr-dart",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "undetermined",
+          "g_max": 27690.116347999996,
+          "terminal_reason": "evidence_exhausted",
+          "cost_usd": 0.5847939999999999,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/093370.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T01:56:32.649426+00:00",
+            "commit": "51d02df",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.5848)"
+          },
+          "rerun_inputs": {
+            "ticker": "093370",
+            "market": "kr-dart",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "103140": {
+      "ticker": "103140",
+      "company": "풍산",
+      "market": "kr-dart",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -117993.89761,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.00711,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/103140.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T01:56:43.246143+00:00",
+            "commit": "51d02df",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0071)"
+          },
+          "rerun_inputs": {
+            "ticker": "103140",
+            "market": "kr-dart",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "161000": {
+      "ticker": "161000",
+      "company": "애경케미칼",
+      "market": "kr-dart",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "undetermined",
+          "g_max": 202349.108,
+          "terminal_reason": "evidence_exhausted",
+          "cost_usd": 0.263255,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/161000.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T01:58:09.765626+00:00",
+            "commit": "51d02df",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.2633)"
+          },
+          "rerun_inputs": {
+            "ticker": "161000",
+            "market": "kr-dart",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "ALK": {
+      "ticker": "ALK",
+      "company": "ALASKA AIR GROUP, INC.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -73.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.005398,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/ALK.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T16:17:48.999049+00:00",
+            "commit": "2db7c7b",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0054)"
+          },
+          "rerun_inputs": {
+            "ticker": "ALK",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "AOS": {
+      "ticker": "AOS",
+      "company": "SMITH A O CORP",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -132.2,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.005235999999999999,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/AOS.json",
+          "run_metadata": {
+            "as_of": "2026-12-03",
+            "tau": 0.0,
+            "generated_at": "2026-12-06T13:11:35.887910+00:00",
+            "commit": "49a4228",
+            "source": "common_pilot_rerun"
+          },
+          "rerun_inputs": {
+            "ticker": "AOS",
+            "market": "us-gaap",
+            "as_of": "2026-12-03",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "CAG": {
+      "ticker": "CAG",
+      "company": "CONAGRA BRANDS INC.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -1439.2,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.048889,
+          "resolved_resources": {
+            "third_amended_and_restated_revolving_credit_agreement_amended_revolving_credit_agreement_0": 2000.0
+          },
+          "source": "eval/results/new_issuer_pilot/CAG.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-10T07:11:36.730880+00:00",
+            "commit": "14502bc",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0489)"
+          },
+          "rerun_inputs": {
+            "ticker": "CAG",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "DBD": {
+      "ticker": "DBD",
+      "company": "DIEBOLD NIXDORF, Inc",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "not_run",
+          "g_max": null,
+          "terminal_reason": "data_missing",
+          "cost_usd": 0.0,
+          "resolved_resources": null,
+          "source": "eval/results/new_issuer_pilot/DBD.json",
+          "run_metadata": {
+            "as_of": "2026-12-03",
+            "tau": 0.0,
+            "generated_at": "2026-12-06T13:12:22.497009+00:00",
+            "commit": "49a4228",
+            "source": "common_pilot_rerun"
+          },
+          "rerun_inputs": {
+            "ticker": "DBD",
+            "market": "us-gaap",
+            "as_of": "2026-12-03",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "DOW": {
+      "ticker": "DOW",
+      "company": "DOW INC.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -3594.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.006231,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/DOW.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T16:20:51.050844+00:00",
+            "commit": "2db7c7b",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0062)"
+          },
+          "rerun_inputs": {
+            "ticker": "DOW",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "DTE": {
+      "ticker": "DTE",
+      "company": "DTE ENERGY CO",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "undetermined",
+          "g_max": 1069.0,
+          "terminal_reason": "budget_exhausted",
+          "cost_usd": 0.31106199999999995,
+          "resolved_resources": {
+            "unsecured_letter_of_credit_facility_automatic_renewal_dte_energy_4": 75.0
+          },
+          "source": "eval/results/new_issuer_pilot/DTE.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T02:00:28.442887+00:00",
+            "commit": "51d02df",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.3111)"
+          },
+          "rerun_inputs": {
+            "ticker": "DTE",
+            "market": "us-gaap",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "EQT": {
+      "ticker": "EQT",
+      "company": "EQT Corp",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "undetermined",
+          "g_max": 396.324,
+          "terminal_reason": "evidence_exhausted",
+          "cost_usd": 0.029453999999999998,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/EQT.json",
+          "run_metadata": {
+            "as_of": "2026-12-11",
+            "tau": 0.0,
+            "generated_at": "2026-12-11T02:00:53.619999+00:00",
+            "commit": "51d02df",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0295)"
+          },
+          "rerun_inputs": {
+            "ticker": "EQT",
+            "market": "us-gaap",
+            "as_of": "2026-12-11",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "FE": {
+      "ticker": "FE",
+      "company": "FIRSTENERGY CORP",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -59.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.057499999999999996,
+          "resolved_resources": {
+            "fe_amended_credit_facility_0": 722.0
+          },
+          "source": "eval/results/new_issuer_pilot/FE.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T16:12:52.810220+00:00",
+            "commit": "2db7c7b",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0575)"
+          },
+          "rerun_inputs": {
+            "ticker": "FE",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "FLS": {
+      "ticker": "FLS",
+      "company": "FLOWSERVE CORP",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -710.552,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.005968,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/FLS.json",
+          "run_metadata": {
+            "as_of": "2026-12-03",
+            "tau": 0.0,
+            "generated_at": "2026-12-06T13:10:26.081743+00:00",
+            "commit": "49a4228",
+            "source": "common_pilot_rerun"
+          },
+          "rerun_inputs": {
+            "ticker": "FLS",
+            "market": "us-gaap",
+            "as_of": "2026-12-03",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "KDP": {
+      "ticker": "KDP",
+      "company": "Keurig Dr Pepper Inc.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -131.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.006287,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/KDP.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T16:18:07.922249+00:00",
+            "commit": "2db7c7b",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0063)"
+          },
+          "rerun_inputs": {
+            "ticker": "KDP",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "LVS": {
+      "ticker": "LVS",
+      "company": "LAS VEGAS SANDS CORP",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -1934.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.007195,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/LVS.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T16:20:23.744335+00:00",
+            "commit": "2db7c7b",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0072)"
+          },
+          "rerun_inputs": {
+            "ticker": "LVS",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "MGM": {
+      "ticker": "MGM",
+      "company": "MGM Resorts International",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -912.9940000000001,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.005026,
+          "resolved_resources": {},
+          "source": "eval/results/new_issuer_pilot/MGM.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T16:20:06.402657+00:00",
+            "commit": "2db7c7b",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0050)"
+          },
+          "rerun_inputs": {
+            "ticker": "MGM",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "PK": {
+      "ticker": "PK",
+      "company": "Park Hotels & Resorts Inc.",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -431.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.09107199999999999,
+          "resolved_resources": {
+            "revolver_0": 1000.0,
+            "2025_delayed_draw_term_loan_2": 800.0
+          },
+          "source": "eval/results/new_issuer_pilot/PK.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T16:13:42.912327+00:00",
+            "commit": "2db7c7b",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0911)"
+          },
+          "rerun_inputs": {
+            "ticker": "PK",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "R": {
+      "ticker": "R",
+      "company": "RYDER SYSTEM INC",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -143.0,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.046413,
+          "resolved_resources": {
+            "revolving_credit_facility_0": 735.0
+          },
+          "source": "eval/results/new_issuer_pilot/R.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T16:16:26.648813+00:00",
+            "commit": "2db7c7b",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0464)"
+          },
+          "rerun_inputs": {
+            "ticker": "R",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "SLG": {
+      "ticker": "SLG",
+      "company": "SL GREEN REALTY CORP",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -103.09900000000005,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.053907,
+          "resolved_resources": {
+            "2021_credit_facility_revolving_credit_facility_0": 602.5
+          },
+          "source": "eval/results/new_issuer_pilot/SLG.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T16:15:49.842952+00:00",
+            "commit": "2db7c7b",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0539)"
+          },
+          "rerun_inputs": {
+            "ticker": "SLG",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "TAP": {
+      "ticker": "TAP",
+      "company": "MOLSON COORS BEVERAGE CO",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "common_pilot",
+          "status": "완료",
+          "label": "공통 EDGAR 경로 — 전체 분석(신규 발행사 블라인드 파일럿)",
+          "verdict": "sufficiency_confirmed",
+          "g_max": -473.5,
+          "terminal_reason": "verdict_stable",
+          "cost_usd": 0.092916,
+          "resolved_resources": {
+            "multi_currency_revolving_credit_facility_0": 1.7,
+            "commercial_paper_facility_1": 2000.0
+          },
+          "source": "eval/results/new_issuer_pilot/TAP.json",
+          "run_metadata": {
+            "as_of": "2026-12-10",
+            "tau": 0.0,
+            "generated_at": "2026-12-09T16:59:23.778027+00:00",
+            "commit": "84dd30a",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0929, 조사예산 상향(도구 30회/LLM 18회))"
+          },
+          "rerun_inputs": {
+            "ticker": "TAP",
+            "market": "us-gaap",
+            "as_of": "2026-12-10",
+            "tau": 0.0
+          }
+        }
+      ]
+    },
+    "007690": {
+      "ticker": "007690",
+      "company": "국도화학 (KukDo Chemical)",
+      "market": "kr-dart",
+      "entries": [
+        {
+          "type": "dedicated_demo",
+          "status": "완료",
+          "label": "전용 데모 탭 — 공통 파이프라인 전체 분석(11건 등록, 8건 블라인드 재검증 완료)",
+          "scope_note": "cohort_data(자료 확보만)·roll_forward(부채 증감 검증 단일 체크)와 별개 — investigate/falsify_conclusion/sweep_debt_like 등 전체 분석 과제를 covered(아래 tasks).",
+          "registered": 11,
+          "real_call": 8,
+          "fixture": 2,
+          "blind_verified": 8,
+          "tasks": [
+            "draft_dd_questions",
+            "extraction_guard",
+            "falsify_conclusion",
+            "initial_solve",
+            "investigate",
+            "sweep_debt_like"
+          ],
+          "verdict": "sufficiency_confirmed",
+          "source": "eval/cases/*.yaml + eval/run_blind_pilot.py"
+        }
+      ]
+    },
+    "TUP": {
+      "ticker": "TUP",
+      "company": "Tupperware Brands",
+      "market": "us-gaap",
+      "entries": [
+        {
+          "type": "dedicated_demo",
+          "status": "완료",
+          "label": "전용 데모 탭 — 공통 파이프라인 전체 분석(10건 등록, 8건 블라인드 재검증 완료)",
+          "scope_note": "cohort_data(자료 확보만)·roll_forward(부채 증감 검증 단일 체크)와 별개 — investigate/falsify_conclusion/sweep_debt_like 등 전체 분석 과제를 covered(아래 tasks).",
+          "registered": 10,
+          "real_call": 8,
+          "fixture": 2,
+          "blind_verified": 8,
+          "tasks": [
+            "draft_dd_questions",
+            "falsify_conclusion",
+            "initial_solve",
+            "investigate",
+            "replay_8k",
+            "sweep_debt_like"
+          ],
+          "verdict": "shortfall_confirmed",
+          "source": "eval/cases/*.yaml + eval/run_blind_pilot.py"
+        }
+      ]
+    }
+  },
+  "precision_set": {
+    "target": 72,
+    "registered": 33,
+    "by_verification": {
+      "real_call": 26,
+      "fixture": 5,
+      "synthetic_stress_test": 1,
+      "both": 1
+    },
+    "blind_verified": 26,
+    "source": "eval/cases/*.yaml (eval/cases/README.md 14차 갱신 기준)",
+    "per_issuer": [
+      {
+        "ticker": "007690",
+        "company": "국도화학 (KukDo Chemical)",
+        "market": "국내·OpenDART",
+        "registered": 11,
+        "real_call": 8,
+        "fixture": 2,
+        "synthetic_stress_test": 1,
+        "both": 0,
+        "blind_verified": 8,
+        "tasks": [
+          "draft_dd_questions",
+          "extraction_guard",
+          "falsify_conclusion",
+          "initial_solve",
+          "investigate",
+          "sweep_debt_like"
+        ],
+        "representative_verdict": "sufficiency_confirmed"
+      },
+      {
+        "ticker": "RRX",
+        "company": "Regal Rexnord Corporation",
+        "market": "미국·SEC EDGAR",
+        "registered": 12,
+        "real_call": 10,
+        "fixture": 1,
+        "synthetic_stress_test": 0,
+        "both": 1,
+        "blind_verified": 10,
+        "tasks": [
+          "draft_dd_questions",
+          "extraction_guard",
+          "falsify_conclusion",
+          "initial_solve",
+          "investigate",
+          "replay_8k",
+          "sweep_debt_like"
+        ],
+        "representative_verdict": "sufficiency_confirmed"
+      },
+      {
+        "ticker": "TUP",
+        "company": "Tupperware Brands",
+        "market": "미국·SEC EDGAR",
+        "registered": 10,
+        "real_call": 8,
+        "fixture": 2,
+        "synthetic_stress_test": 0,
+        "both": 0,
+        "blind_verified": 8,
+        "tasks": [
+          "draft_dd_questions",
+          "falsify_conclusion",
+          "initial_solve",
+          "investigate",
+          "replay_8k",
+          "sweep_debt_like"
+        ],
+        "representative_verdict": "shortfall_confirmed"
+      }
+    ]
+  }
+}

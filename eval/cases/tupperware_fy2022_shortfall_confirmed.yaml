@@ -1,0 +1,87 @@
+case_id: tupperware_fy2022_shortfall_confirmed
+issuer: "Tupperware Brands Corp (TUP)"
+market: US
+as_of: "2023-10-16"  # 10-K 접수 바로 다음
+tau: 0.0
+task: investigate  # XBRL 단일 집계값($120.1M)을 그대로 쓰면 틀림 — 원문 조사로
+  # 약정/비약정을 분리하고 인출 제약된 약정분을 제외해야 정확(아래 참고)
+variant_of: null
+label_status: confirmed
+verified_via: real_call  # 실제 SEC EDGAR XBRL + 원문 조사, 실제 파이프라인(case_pipeline_tup.py) 재현 완료(2026-12-05)
+expected_verdict: shortfall_confirmed  # 이번 정답셋 최초의 real 부족확정 사례 — 재검산 후에도 유지
+expected_g_min: 585.9  # 709.8 - 110.1 - 13.8 (아래 "재검산 결과" 참고 — 기존 479.6에서 수정)
+expected_g_max: 585.9  # 미확인 변수 없음 — 두 값 모두 동일(확정)
+inputs:
+  d_value: 709.8  # XBRL 태그 DebtCurrent(원 단위->백만달러)
+  cash_value: 110.1  # CashAndCashEquivalentsAtCarryingValue
+  resolved:
+    credit_line_availability: 13.8  # 미사용 한도 120.1 중 비약정(uncommitted)분만 — 약정(Credit Agreement) 106.3은 인출 제약으로 제외
+  unresolved: []
+currency: USD
+unit: 백만 달러
+evidence:
+  - accession: "0001008654-23-000079"
+    form: 10-K
+    filed_at: "2023-10-13"
+    period_end: "2022-12-31"
+    claim: >
+      XBRL 태그 DebtCurrent=$709,800,000(2022-12-31). CashAndCashEquivalents
+      AtCarryingValue=$110,100,000. 원문(두 곳에서 동일하게 확인): "As of
+      December 31, 2022, the Company had $120.1 million of unused lines of
+      credit, including $106.3 million under the committed, secured Credit
+      Agreement, and $13.8 million available under various uncommitted lines
+      around the world." 바로 이어서(같은 10-K, Note 16 Debt): "The Company
+      had no availability to borrow further under its Revolver until August
+      2, 2023" — 약정(Credit Agreement) 측 $106.3M은 코베넌트 위반으로 인출
+      자체가 막혀 있었다. 같은 10-K에 "substantial doubt about its ability to
+      continue as a going concern" 명시(2024-09 Chapter 11 신청으로 실제
+      현실화).
+notes: >
+  **재검산 결과(2026-12-05, 원문·실제 파이프라인 재현으로 수정)**:
+
+  1. **$120.1M을 그대로 쓰면 틀림**: 기존 라벨(G=479.6)은 XBRL의
+     `LineOfCreditFacilityRemainingBorrowingCapacity`=$120.1M 전액을 가용자원
+     으로 썼다. 그런데 같은 10-K 원문이 이 중 $106.3M(약정, Credit Agreement
+     소속)은 "인출 불가" 상태였다고 직접 명시한다(코베넌트 위반 — 2023-08-02
+     Debt Restructuring Agreement 전까지 리볼버 인출 자체가 막혀 있었음).
+     이 프로젝트의 "근거 없으면 unknown, 조용히 안 채움" 원칙을 그대로
+     적용하면 약정분은 제외해야 하고, 원문에 "available"이라고 직접 쓰인
+     비약정(uncommitted) $13.8M만 가용자원으로 반영해야 한다. 수정된
+     G = 709.8 - 110.1 - 13.8 = **585.9**(기존 479.6보다 부족액이 더 큼 —
+     판정(부족확정)은 바뀌지 않지만 수치는 더 보수적으로 정확해짐).
+
+  2. **$709.3M vs $709.8M 해소**: $709.3M = "Term Loans $377.0M + Revolver
+     $332.3M"(Credit Agreement 차입금 합계만). $709.8M(XBRL DebtCurrent,
+     채택값) = $709.3M + $0.5M(같은 재무상태표 줄의 금융리스 현재분) — 더
+     포괄적인 숫자라 $709.8M을 쓰는 것이 맞다(원래 판단 유지).
+
+  3. **기준시점/12개월 상환 기간**: 수치 기준일(period_end)=2022-12-31,
+     공시 접수일(filed_at)=2023-10-13 — 약 10개월의 지연 접수 자체가
+     distress 신호다(대형 가속신고자 기준 통상 60~75일 이내). 원문의
+     Contractual Maturities 표는 $709.8M 전액을 "2023 or on demand"로
+     표시 — 정상적인 분할상환 스케줄이 아니라 코베넌트 위반에 따른
+     상환청구(demand) 위험으로 현재(current) 분류된 것이다. 숫자(12개월 내
+     의무)는 맞지만 "왜 현재인지"는 질적으로 다르다는 점을 기록해 둔다.
+
+  4. **채무 재조정**: 2023-08-02 Debt Restructuring Agreement는 period_end
+     (2022-12-31) 이후·filed_at(2023-10-13) 이전의 후속사건으로, 같은 10-K의
+     MD&A에 공시돼 있다. 이 케이스의 과제는 investigate(해당 시점 자체의
+     판정)이고, 후속사건 반영은 falsify_conclusion 범주에 속한다 — RRX의
+     investigate/falsify_conclusion 과제 분리와 동일한 설계. 이번 케이스는
+     investigate 범위로 한정했다(falsify_conclusion은 별도 변형으로 남겨둠).
+
+  5. **아키텍처 한계 — 일부 해소**: `app/orchestration/case_pipeline_tup.py`를
+     새로 만들어 이 케이스를 **실제 파이프라인으로 재현 완료**(국도화학·
+     8-K 재생과 같은 "발행사별 curated 전용 모듈" 패턴). graph.py/
+     case_pipeline_kr.py의 일반적인 다중발행사 하드코딩 한계 자체는 그대로
+     남아있지만, 이 케이스 하나는 더 이상 "원문만 독립 검증"이 아니라
+     "실제 코드 파이프라인 실행"으로 검증된다.
+
+  6. **실제로 발견·수정한 추출 버그**: 같은 문단 근처에 시점이 다른 숫자
+     ($120.1M[2022-12-31], $16.3M[2023-09-30], $21.0M[2023-08-02 이후]
+     Debt Restructuring)가 섞여 있어, 일반 LLM 추출을 그대로 썼을 때 실제로
+     $21.0M(잘못된 시점의 진짜 숫자)을 골랐다 — 가드는 "지어낸 값"만
+     막고 "시점이 다른 진짜 값"은 막지 못한다. RRX 8-K 재생의 "여러 시설 중
+     틀린 것을 고르는" 문제와 같은 종류 — period_end에 명시적으로 고정된
+     문장만 정규식으로 파싱하도록 고쳐 해결(LLM은 그 정규식이 실패할 때만
+     폴백).

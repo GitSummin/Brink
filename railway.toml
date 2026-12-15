@@ -1,0 +1,45 @@
+# Railway 배포 설정 — 이 파일은 "Dockerfile이 저장소 루트가 아니라
+# docker/ 밑에 있다"는 사실과 헬스체크 경로만 Railway에 알려준다.
+# 그 자체로는 아무것도 배포하지 않는다(계정 연결·볼륨 생성·환경변수
+# 입력은 대시보드에서 한다). 실제 배포 절차는 DEMO_GUIDE.md의
+# "Railway 배포 체크리스트" 절 참고.
+#
+# 참고: config-as-code는 2027-01-01에 레거시 지원이 끝난다(그때까지는
+# 그대로 동작한다 — 이번 제출 일정에는 영향 없음).
+
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "docker/Dockerfile"
+
+[deploy]
+healthcheckPath = "/healthz"
+healthcheckTimeout = 30
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 3
+
+# ⚠ 영속 볼륨은 **이 파일로 만들 수 없다** — Railway 대시보드에서
+# 직접 생성해야 한다(Service -> Settings -> Volumes -> New Volume,
+# Mount path `/app/data`). 2026-12-16 공식 config-as-code 레퍼런스 확인:
+# [build]·[deploy]·[environments]만 유효하고 volumes 키는 존재하지 않는다.
+# 여기 `[[deploy.volumes]]`를 적어 뒀었는데, 미지원 키의 동작이 문서에
+# 명시돼 있지 않아 첫 배포를 깨뜨릴 위험이 있어 제거했다.
+#
+# 볼륨이 왜 필요한가: DUCKDB_PATH(기본 ./data/brink.duckdb)와
+# CHECKPOINT_SQLITE_PATH가 모두 /app/data 밑이다. 볼륨이 없으면 재배포·
+# 재시작마다 회원·세션·내 분석 이력·일일 과금 원장이 전부 초기화된다.
+# Free 플랜도 볼륨을 지원한다(0.5GB) — 실측 DuckDB 파일은 1MB 수준이라
+# 충분하다.
+
+# 배포 시 반드시 Railway 환경변수로 넣어야 하는 값(이 파일에 비밀값을 적지
+# 않는다 — 저장소에 올라간다):
+#   ANTHROPIC_API_KEY, OPENDART_API_KEY
+#   DEMO_BASIC_AUTH_USER / DEMO_BASIC_AUTH_PASS  (.env.example 기본값 changeme 금지)
+#   CHECKPOINT_BACKEND=sqlite   (기본값 memory는 프로세스 재시작 시 소실)
+#   EDGAR_USER_AGENT="<서비스명> <연락 가능한 실제 이메일>"
+#     — 기본값은 contact@example.com 자리표시자다. SEC는 연락 불가한
+#       User-Agent를 클라우드 IP에서 보내면 차단·스로틀링한다.
+#   GLOBAL_DAILY_BUDGET_USD   (실제 잔액에 맞춰 설정)
+#   SESSION_COOKIE_SECURE=true
+#     — 세션·CSRF 쿠키에 Secure 플래그를 붙인다. 기본값 false는 http
+#       localhost 개발용이다. HTTPS로 배포하면서 이 값을 켜지 않으면
+#       세션 쿠키가 평문 http 요청에도 실려 나갈 수 있다(2026-12-11).

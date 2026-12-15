@@ -1,0 +1,60 @@
+{
+  "state": {
+    "ticker": "XOM",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "95e31a54-fc6f-4b71-ae0e-93b157a54294",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "0002115436",
+    "issuer_id": "0002115436",
+    "market": "us-gaap",
+    "include_quasi_debt": false,
+    "provenance": [],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "CIK 0002115436(ticker XOM로 SEC가 현재 매핑 중)에 10-K 제출 기록 없음 — 최근 기업 구조 개편으로 티커가 아직 보고 이력이 없는 CIK로 재배정됐을 가능성(입력 범위 미지원)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "terminal",
+        "description": "필수 정형 데이터 누락으로 분석 중단(입력 범위 미지원)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 1,
+    "llm_calls_used": 0,
+    "cost_usd_used": 0.0,
+    "final_verdict": "not_run",
+    "terminal_reason": "data_missing"
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T15:48:02.924356+00:00",
+    "commit": "c4049ec",
+    "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+  },
+  "company": "ExxonMobil Holdings Corp"
+}

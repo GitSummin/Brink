@@ -1,0 +1,29 @@
+case_id: rrx_8k_replay_after_honest
+issuer: RRX
+market: US
+as_of: "2025-11-26"  # 8-K 접수 바로 다음날
+tau: 0.0
+task: replay_8k
+variant_of: rrx_8k_replay_before
+label_status: confirmed
+verified_via: real_call
+expected_verdict: undetermined  # 가용액 미확인 — 보수적으로 판정 유보
+expected_g_min: -.inf
+expected_g_max: 602.4  # D - 현금 (리볼버·Term 둘 다 미확인 취급)
+inputs:
+  d_value: 1124.1
+  cash_value: 521.7
+  resolved: {}
+  unresolved:
+    - revolving_facility_availability  # 약정액만 공시, 가용 여부 불명
+    - term_facility_availability
+evidence:
+  - accession: "0000082811-25-000220"
+    form: 8-K
+    filed_at: "2025-11-25"
+    period_end: null  # 8-K는 보고기간 개념이 없음(사건 발생일 2025-11-21)
+    claim: "신규 리볼버 약정 한도 $1,500,000,000만 공시 — 인출/가용 현황은 원문에 없음"
+notes: >
+  '엄격하게' 보면(가정 없이) 판정이 confirmed -> undetermined로 실제로
+  바뀜(verdict_changed=true) — 8-K 직후 시점에는 약정만 있고 가용 여부는
+  아직 근거가 없다는 게 정직한 결론. rrx_8k_replay_after_scenario와 대조.

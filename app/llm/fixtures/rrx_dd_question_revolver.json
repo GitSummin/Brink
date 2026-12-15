@@ -1,0 +1,8 @@
+{
+  "_comment": "고정 테스트 응답 — draft_dd_question 문구 작성(1라운드, 리볼버 조사 실패 시). 손익분기 값(602.4)은 코드가 계산해 LLM에 넘긴 값이며 LLM은 문구만 작성한다.",
+  "parsed": {
+    "question_text": "2025 Revolving Facility의 확정(검증된) 가용 금액이 602.4백만 달러 이상입니까?",
+    "if_yes_implication": "예 — 이 자원만으로 12개월 부족액 범위의 상한이 임계값(τ=0) 이하로 내려가 충족확정으로 종결됩니다.",
+    "if_no_implication": "아니오 — 이 자원만으로는 부족을 배제할 수 없습니다. 2025 Term Facility (Delayed Draw Term Loan)가 아직 미확인 상태이므로 그쪽에서 해소될 수 있어 즉시 부족확정은 아니며 추가 확인이 필요합니다."
+  }
+}

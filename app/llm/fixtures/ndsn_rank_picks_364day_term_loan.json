@@ -1,0 +1,7 @@
+{
+  "_comment": "364-Day Term Loan Facility를 먼저 조사 대상으로 선택 — 투자 단계에서 원문이 명시한 상환 사실(_excerpt_states_facility_terminated 코드 백스톱, 2026-12-07)에 걸려 추출을 시도하지도 않고 실패 처리되는 경로를 고정하는 데 쓴다.",
+  "parsed": {
+    "selected_name": "364_day_term_loan_facility_0",
+    "reason": "이름만으로는 조사 비용이 가장 낮아 보여 우선 선택."
+  }
+}

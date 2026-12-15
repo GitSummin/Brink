@@ -1,0 +1,17 @@
+{
+  "_comment": "고정 테스트 응답. 값은 Regal Rexnord FY2025 10-K(accession 0000082811-26-000054) 실제 원문 — 'As of December 31, 2025, the Company had no borrowings under the 2025 Revolving Facility, and had $1,500.0 million of available borrowing capacity.' 실제 Claude 응답이 들어오면 같은 CREDIT_FACILITY_TOOL_SCHEMA로 이 값과 비교 검증.",
+  "parsed": {
+    "facility_name": "2025 Revolving Facility",
+    "committed_amount": 1500.0,
+    "drawn_amount": 0.0,
+    "available_amount": 1500.0,
+    "maturity_date": null,
+    "currency": "USD",
+    "value_status": "disclosed",
+    "confidence": 0.95,
+    "ambiguity": {
+      "is_ambiguous": false,
+      "branches": []
+    }
+  }
+}

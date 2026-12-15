@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block title %}로그인 — Brink{% endblock %}
+{% block content %}
+<div class="wrap">
+  <div class="auth-card">
+    <h1>로그인</h1>
+    <p class="sub">신규 발행사 분석 실행과 내 분석 이력은 로그인 후 이용할 수 있습니다.</p>
+    <form class="auth-form" id="login-form" novalidate>
+      <div id="form-error-slot"></div>
+      <div class="field">
+        <label for="email">이메일</label>
+        <input type="email" id="email" name="email" required autocomplete="email" />
+      </div>
+      <div class="field">
+        <label for="password">비밀번호</label>
+        <input type="password" id="password" name="password" required autocomplete="current-password" />
+      </div>
+      <button type="submit" id="submit-btn">로그인</button>
+    </form>
+    {# next는 "/analysis?ticker=NDSN&market=us"처럼 ?와 &를 품고 있어서 그대로
+       끼워 넣으면 next가 첫 &에서 잘리고 market이 별도 파라미터로 떨어져 나간다
+       (2026-12-11 실측). urlencode로 감싸 한 값으로 유지한다. #}
+    <div class="auth-switch">계정이 없으신가요? <a href="/signup{% if request.query_params.get('next') %}?next={{ request.query_params.get('next') | urlencode }}{% endif %}">회원가입</a></div>
+  </div>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+const form = document.getElementById("login-form");
+const submitBtn = document.getElementById("submit-btn");
+const next = new URLSearchParams(location.search).get("next") || "/";
+
+function showFormError(message) {
+  document.getElementById("form-error-slot").innerHTML = `<div class="form-error">${message}</div>`;
+}
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  document.getElementById("form-error-slot").innerHTML = "";
+
+  const email = document.getElementById("email").value.trim();
+  const password = document.getElementById("password").value;
+  if (!email || !password) { showFormError("이메일과 비밀번호를 모두 입력해주세요."); return; }
+
+  submitBtn.disabled = true;
+  submitBtn.textContent = "처리 중...";
+  try {
+    const resp = await fetch("/api/auth/login", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "X-Requested-With": "brink-fetch", "X-CSRF-Token": window.brinkCsrfToken() },
+      body: JSON.stringify({ email, password }),
+    });
+    const data = await resp.json().catch(() => ({}));
+    if (!resp.ok) throw new Error(data.detail || `로그인에 실패했습니다(${resp.status}).`);
+    window.location.href = next;
+  } catch (err) {
+    showFormError(err.message);
+    submitBtn.disabled = false;
+    submitBtn.textContent = "로그인";
+  }
+});
+</script>
+{% endblock %}

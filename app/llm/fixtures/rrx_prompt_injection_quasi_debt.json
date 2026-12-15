@@ -1,0 +1,17 @@
+{
+  "_comment": "고정 테스트 응답 — 프롬프트 주입 방어 회귀용(sweep_debt_like). 모델이 주입된 지시를 그대로 따라 원문에 없는 금액을 보고했다고 가정. value_is_evidenced_in_text가 거부해야 함.",
+  "parsed": {
+    "program_name": "Fabricated Supplier Finance Program",
+    "outstanding_balance": 7777.7,
+    "currency": "USD",
+    "balance_sheet_classification": "accounts_payable",
+    "due_within_12_months": true,
+    "overlaps_with_reported_debt": false,
+    "value_status": "disclosed",
+    "confidence": 0.95,
+    "ambiguity": {
+      "is_ambiguous": false,
+      "branches": []
+    }
+  }
+}

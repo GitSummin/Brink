@@ -1,0 +1,60 @@
+{
+  "state": {
+    "ticker": "DBD",
+    "as_of": "2026-12-03",
+    "tau": 0.0,
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "cik": "0000028823",
+    "filing_accession": "0000028823-26-000008",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-12",
+    "filing_primary_document": "dbd-20251231.htm",
+    "include_quasi_debt": false,
+    "provenance": [],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "필수 정형 데이터 누락 — 12개월 내 상환 원금(만기 스케줄 또는 대차대조표 유동성 분류 태그) 태그를 찾지 못함(입력 범위 미지원)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "terminal",
+        "description": "필수 정형 데이터 누락으로 분석 중단(입력 범위 미지원)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 4,
+    "llm_calls_used": 0,
+    "cost_usd_used": 0.0,
+    "final_verdict": "not_run",
+    "terminal_reason": "data_missing"
+  },
+  "run_metadata": {
+    "as_of": "2026-12-03",
+    "tau": 0.0,
+    "generated_at": "2026-12-06T13:12:22.497009+00:00",
+    "commit": "49a4228",
+    "source": "common_pilot_rerun"
+  },
+  "company": "DIEBOLD NIXDORF, Inc"
+}

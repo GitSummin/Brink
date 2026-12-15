@@ -1,0 +1,7 @@
+{
+  "_comment": "고정 테스트 응답 — 고도화 4단계 Phase B(한국 공통 그래프 통합) 테스트 전용. 후보가 '원화대출한도' 1개뿐이라 선택은 자명하다.",
+  "parsed": {
+    "selected_name": "credit_line_availability",
+    "reason": "미확인 후보가 '원화대출한도' 1건뿐이라 바로 조사한다."
+  }
+}

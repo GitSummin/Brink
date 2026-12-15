@@ -1,0 +1,53 @@
+case_id: tupperware_q1_2023_draft_dd_question_evidence_withheld
+issuer: "Tupperware Brands Corp (TUP)"
+market: US
+as_of: "2024-04-01"
+tau: 0.0
+task: draft_dd_questions  # 72건 그리드의 "Tupperware T2 × draft_dd_questions" 칸 —
+  # compute_breakeven + draft_dd_question(범용 함수) 직접 재사용
+variant_of: tupperware_q1_2023_shortfall_confirmed
+label_status: confirmed
+verified_via: fixture  # ⚠ 아래 notes 참고 — 공개 근거는 실제로 존재함(인위적으로 가린 것)
+expected_verdict: undetermined
+expected_g_min: -.inf
+expected_g_max: 630.4  # D - 현금, 신용한도 미확인(이번엔 '가린' 상태)
+inputs:
+  d_value: 747.1
+  cash_value: 116.7
+  resolved: {}
+  unresolved:
+    - credit_line_availability
+currency: USD
+unit: 백만 달러
+evidence:
+  - accession: "0001008654-24-000033"
+    form: 10-Q
+    filed_at: "2024-03-29"
+    period_end: "2023-04-01"
+    claim: "D/현금은 원 케이스(tupperware_q1_2023_shortfall_confirmed)와 동일(실제) — 신용한도 조사는 인위적으로 '근거 소진' 상황만 재현(실제로는 그 케이스가 원문에서 약정+비약정 전액 $37.6M을 확인함)"
+notes: >
+  ⚠ 중요한 구분: Tupperware 2023 Q1의 신용한도는 실제로는 원문에 존재한다
+  (tupperware_q1_2023_shortfall_confirmed 참고 — 약정+비약정 전액 $37.6M,
+  이 시점은 인출제약 유효기간 밖이라 전액 가용) — 이 케이스는
+  draft_dd_questions 경로 자체를 검증하기 위해 근거 조회를 인위적으로
+  가린 것이다(자연발생 사례 아님).
+
+  **이 칸이 RRX T1·국도화학 T2와 다른 이유(둘 다 비적용으로 처리한 것과
+  대조)**: RRX T1(FY2024, D=5.0 cash=393.5)과 국도화학 T2(FY2023,
+  D=22360.2 cash=44664.7)는 **현금만으로 이미 D를 압도**해 신용한도
+  조사 전부터 pre_verdict가 sufficiency_confirmed로 확정돼 있다 — 근거를
+  가려도("신용한도 미확인") 손익분기(breakeven = D - 현금)가 이미 음수라
+  "가용액이 그 이상인가?"라는 질의 자체가 성립하지 않는다(이미 항상
+  충족). Tupperware 2023 Q1(D=747.1 cash=116.7)은 breakeven=630.4로
+  **양수** — 신용한도가 실제로 판정을 가르는 변수라 "근거를 가렸다"는
+  가정이 성립한다. 즉 이 칸을 채울 수 있었던 건 Tupperware가 유일하게
+  이 시점에 현금만으로는 D를 못 덮는 real 상태였기 때문이다 — RRX
+  T1·국도화학 T2는 fixture로도 채울 수 없는 구조적 비적용 칸으로 분류했다
+  (`eval/cases/README.md`, `eval/AGENT_BEHAVIOR_QUESTIONS.md` 참고).
+
+  미확인 자원이 1개뿐이라 "아니오"가 바로 부족확정으로 귀결된다(국도화학
+  T1·Tupperware T1과 같은 결론적 분기).
+
+  손익분기값 630.4백만 달러(= D - 현금, τ=0)는 코드가 계산
+  (compute_breakeven), LLM(claude-sonnet-5)은 질의 문구만 작성 — 실제
+  호출로 검증(2026-12-06), cost_usd=0.007563.

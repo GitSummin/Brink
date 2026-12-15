@@ -1,0 +1,261 @@
+{
+  "state": {
+    "ticker": "M",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "268628c3-51d8-4ee7-83cb-aa93f51d8353",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0000794367",
+    "filing_accession": "0001628280-26-021721",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-03-27",
+    "filing_primary_document": "m-20260131.htm",
+    "issuer_id": "0000794367",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0001628280-26-021721",
+      "form_label": "10-K",
+      "filed_at": "2026-03-27",
+      "report_date": "2026-01-31",
+      "raw": {
+        "primary_document": "m-20260131.htm",
+        "cik": "0000794367"
+      }
+    },
+    "d_value": 34.0,
+    "cash_value": 1246.0,
+    "cash_period_end": "2026-01-31",
+    "_balance_sheet_value": null,
+    "_maturity_value": 34000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "amended_extended_abl_credit_facility_0",
+        "label": "Amended & Extended ABL Credit Facility",
+        "resource_type": "revolving",
+        "description": "Amended & Extended ABL Credit Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "Amended & Extended ABL Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Amended & Extended ABL Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Amended",
+          "Extended",
+          "ABL"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "확인 안 됨",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 기말 총부채(= LongTermDebtNoncurrent + LongTermDebtCurrent) 태그 둘 다 없음",
+        "[XBRL] 기말 기준일을 확정할 수 없어 기초 잔액 조회 불가",
+        "[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 발행: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 상환: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)",
+        "[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "발행",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기타 조정",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.006839
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "c3dd45ab-f0ad-431c-ba5d-0243a1519a64",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0001628280-26-021721",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "8aa7661a-c536-4cf1-aa92-6e84a140fe93",
+        "description": "현금성 자산",
+        "accession": "0001628280-26-021721",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "8c0683b7-195d-487c-859f-f89855f1192c",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001628280-26-021721",
+        "source": "full_text"
+      },
+      {
+        "span_id": "c163d7d9-24cd-463b-8e1d-5bb5316227a5",
+        "description": "반증 탐색: 10-Q 2026-12-02 신용시설 가용액 재확인",
+        "accession": "0001628280-26-076721",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=34.0, 현금=1,246.0 — 신용시설 가용액 아직 미확인 (아키타입: 현금풍부형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 1건 발견: 'Amended & Extended ABL Credit Facility'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "8c0683b7-195d-487c-859f-f89855f1192c"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 확인 안 됨",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 1건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -1212.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "recompute",
+        "description": "0/1개 자원 반영 후 재계산 — 남은 미확인(Amended & Extended ABL Credit Facility)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -1212.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "falsify_conclusion",
+        "description": "'10-Q 2026-12-02' 확인 — 가용액 1,952.0 (원래 미확인), 감소 근거 없음 — 판정 유지",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "c163d7d9-24cd-463b-8e1d-5bb5316227a5"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": null,
+        "g_max": -1212.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 10,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.005977,
+    "pre_g_min": null,
+    "pre_g_max": -1212.0,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "amended_extended_abl_credit_facility_0"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -1212.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 4042,
+    "output_tokens": 387,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T15:58:01.311420+00:00",
+    "commit": "c4049ec",
+    "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+  },
+  "company": "Macy's, Inc."
+}

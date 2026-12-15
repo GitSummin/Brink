@@ -1,0 +1,35 @@
+case_id: rrx_falsify_real_reduction
+issuer: RRX
+market: US
+as_of: "2026-12-03"
+tau: 0.0
+task: falsify_conclusion
+variant_of: rrx_base_revolver_confirmed
+label_status: confirmed
+verified_via: real_call  # 실제 EDGAR 조회 + 실제 Q3 2026 10-Q 원문으로 검증(이번 세션 재확인)
+expected_verdict: sufficiency_confirmed
+expected_g_min: -.inf
+expected_g_max: -628.8
+inputs:
+  d_value: 1124.1
+  cash_value: 521.7
+  resolved:
+    revolving_facility_availability: 1231.2  # 1,500.0 -> 1,231.2로 실제 감소 반영
+  unresolved:
+    - term_facility_availability
+evidence:
+  - accession: "0000082811-26-000054"
+    form: 10-K
+    filed_at: "2026-02-20"
+    period_end: "2025-12-31"
+    claim: "D=1,124.1 / 현금=521.7 (원 케이스와 동일 — 고정)"
+  - accession: "0000082811-26-000238"
+    form: 10-Q
+    filed_at: "2026-11-03"
+    period_end: "2026-09-30"
+    claim: "후속 10-Q가 리볼버 가용액을 $1,231.2 million으로 실제 보고(감소) — falsify_conclusion이 반영"
+notes: >
+  원본 케이스(rrx_base_revolver_confirmed)와 D/현금은 동일, 리볼버만
+  후속 10-Q 실제 수치로 교체. falsification_status=passed(판정 유지,
+  범위만 좁아짐) — 반전(reversed) 사례는 별도 합성 테스트로만 존재
+  (실제 공시에서는 재현되지 않음, 아래 참고).

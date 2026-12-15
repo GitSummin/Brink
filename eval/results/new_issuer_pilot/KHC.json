@@ -1,0 +1,274 @@
+{
+  "state": {
+    "ticker": "KHC",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "4b05af79-3492-49a7-96cd-1579cf79b48d",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": true,
+    "cik": "0001637459",
+    "filing_accession": "0001637459-26-000009",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-02-12",
+    "filing_primary_document": "khc-20251227.htm",
+    "issuer_id": "0001637459",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0001637459-26-000009",
+      "form_label": "10-K",
+      "filed_at": "2026-02-12",
+      "report_date": "2025-12-27",
+      "raw": {
+        "primary_document": "khc-20251227.htm",
+        "cik": "0001637459"
+      }
+    },
+    "d_value": 1879.0,
+    "cash_value": 2615.0,
+    "cash_period_end": "2025-12-27",
+    "_balance_sheet_value": null,
+    "_maturity_value": 1879000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "senior_credit_facility_0",
+        "label": "Senior Credit Facility",
+        "resource_type": "revolving",
+        "description": "Senior Credit Facility(revolving) 가용(미인출) 금액 미확인",
+        "query": "Senior Credit Facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Senior Credit Facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Senior",
+          "Credit",
+          "Revolving"
+        ]
+      },
+      {
+        "name": "letter_of_credit_sub_facility_1",
+        "label": "Letter of Credit Sub-facility",
+        "resource_type": "letter_of_credit",
+        "description": "Letter of Credit Sub-facility(letter_of_credit) 가용(미인출) 금액 미확인",
+        "query": "Letter of Credit Sub-facility available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Letter of Credit Sub-facility' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Letter of Credit",
+          "Sub-facility"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "verification_impossible",
+      "epsilon": null,
+      "pct_of_beginning": null,
+      "debt_scope": "확인 안 됨",
+      "source": "filing_text",
+      "reasons": [
+        "[XBRL] 기말 총부채(= LongTermDebtNoncurrent + LongTermDebtCurrent) 태그 둘 다 없음",
+        "[XBRL] 기말 기준일을 확정할 수 없어 기초 잔액 조회 불가",
+        "[원문] 기초 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기말 잔액: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 발행: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 상환: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 기타 조정: 해당 구간에서 위치를 찾지 못함",
+        "[원문] 대차대조표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)",
+        "[원문] 현금흐름표 쪽 단위 선언 없음 — 금액 크기로 단위를 추정하지 않음(사용자 지침)"
+      ],
+      "basis": [
+        {
+          "label": "기초 잔액",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "발행",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "상환",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기타 조정",
+          "value": null,
+          "period_end": null
+        },
+        {
+          "label": "기말 잔액",
+          "value": null,
+          "period_end": null
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 2,
+      "cost_usd": 0.008586
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "f1b83465-b0f5-47f2-9f0c-79f98ba9fecf",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0001637459-26-000009",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "8f00dd81-867e-4ec3-bf56-33890942fd55",
+        "description": "현금성 자산",
+        "accession": "0001637459-26-000009",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "db190472-f36e-4926-bed5-38dbc875fc61",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0001637459-26-000009",
+        "source": "full_text"
+      },
+      {
+        "span_id": "bd5553d5-1105-4e9d-841c-7d9d33de037b",
+        "description": "반증 탐색: 10-Q 2026-11-04 신용시설 가용액 재확인",
+        "accession": "0001637459-26-000081",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=1,879.0, 현금=2,615.0 — 신용시설 가용액 아직 미확인 (아키타입: 현금풍부형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 2건 발견: 'Senior Credit Facility', 'Letter of Credit Sub-facility'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "db190472-f36e-4926-bed5-38dbc875fc61"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[검증 불가] 비교 범위: 확인 안 됨",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 2건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -736.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "recompute",
+        "description": "0/2개 자원 반영 후 재계산 — 남은 미확인(Senior Credit Facility, Letter of Credit Sub-facility)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -736.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "falsify_conclusion",
+        "description": "[참고] '10-Q 2026-11-04'에 신규 차입·코베넌트 관련 서술이 있음 — 금액은 자동 산출하지 않으며 판정에도 반영하지 않음(검토 힌트)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "e49c6ef6-192d-4141-985d-309303c8bcbf"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": null,
+        "g_max": -736.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 12,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.005468,
+    "pre_g_min": null,
+    "pre_g_max": -736.0,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "senior_credit_facility_0",
+      "letter_of_credit_sub_facility_1"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -736.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 3813,
+    "output_tokens": 331,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T15:57:21.098847+00:00",
+    "commit": "c4049ec",
+    "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+  },
+  "company": "Kraft Heinz Co"
+}

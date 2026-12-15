@@ -1,0 +1,7 @@
+{
+  "_comment": "Term Loan Facility(약정 $300,000천, 가용 $35,000천=$35M)를 조사 대상으로 선택.",
+  "parsed": {
+    "selected_name": "term_loan_facility_1",
+    "reason": "Term Loan Facility는 공시에 가용액이 명확히 계산 가능해 우선 선택."
+  }
+}

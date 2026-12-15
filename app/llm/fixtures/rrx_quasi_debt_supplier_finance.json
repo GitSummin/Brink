@@ -1,0 +1,17 @@
+{
+  "_comment": "고정 테스트 응답 — Regal Rexnord FY2025 10-K 실제 원문 'Supplier Finance Program' 주석. 'classified within Accounts Payable' + 'Balance as of December 31, 2025 $42.0' (롤포워드: 41.0+173.0-172.0=42.0, XBRL 태그 SupplierFinanceProgramObligation=42,000,000와 일치). 송장 만기 기준 단기 결제 구조라 12개월 내 지급으로 판단, 기존 부채(LongTermDebt* 태그)와 별개 분류라 중복 아님.",
+  "parsed": {
+    "program_name": "Supplier Finance Program (Bank of America)",
+    "outstanding_balance": 42.0,
+    "currency": "USD",
+    "balance_sheet_classification": "accounts_payable",
+    "due_within_12_months": true,
+    "overlaps_with_reported_debt": false,
+    "value_status": "disclosed",
+    "confidence": 0.9,
+    "ambiguity": {
+      "is_ambiguous": false,
+      "branches": []
+    }
+  }
+}

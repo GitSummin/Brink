@@ -1,0 +1,296 @@
+{
+  "state": {
+    "ticker": "INTC",
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "case_id": "09204f63-7b77-4c87-b042-0270b12bdc3b",
+    "fixture_plan": null,
+    "approved": true,
+    "max_tool_calls": 12,
+    "max_llm_calls": 6,
+    "max_cost_usd": 3.0,
+    "is_first_real_run": false,
+    "cik": "0000050863",
+    "filing_accession": "0000050863-26-000011",
+    "filing_form": "10-K",
+    "filing_filed_at": "2026-01-23",
+    "filing_primary_document": "intc-20251227.htm",
+    "issuer_id": "0000050863",
+    "market": "us-gaap",
+    "filing_ref": {
+      "id": "0000050863-26-000011",
+      "form_label": "10-K",
+      "filed_at": "2026-01-23",
+      "report_date": "2025-12-27",
+      "raw": {
+        "primary_document": "intc-20251227.htm",
+        "cik": "0000050863"
+      }
+    },
+    "d_value": 2500.0,
+    "cash_value": 14265.0,
+    "cash_period_end": "2025-12-27",
+    "_balance_sheet_value": 2499000000.0,
+    "_maturity_value": 2500000000.0,
+    "credit_facility_candidates": [
+      {
+        "name": "364_day_credit_facility_agreement_0",
+        "label": "364-day Credit Facility Agreement",
+        "resource_type": "revolving",
+        "description": "364-day Credit Facility Agreement(revolving) 가용(미인출) 금액 미확인",
+        "query": "364-day Credit Facility Agreement available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K '364-day Credit Facility Agreement' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "364-day",
+          "Credit Facility",
+          "Agreement"
+        ]
+      },
+      {
+        "name": "5_year_revolving_credit_facility_agreement_1",
+        "label": "5-year Revolving Credit Facility Agreement",
+        "resource_type": "revolving",
+        "description": "5-year Revolving Credit Facility Agreement(revolving) 가용(미인출) 금액 미확인",
+        "query": "5-year Revolving Credit Facility Agreement available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K '5-year Revolving Credit Facility Agreement' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "5-year",
+          "Revolving",
+          "Facility"
+        ]
+      },
+      {
+        "name": "commercial_paper_program_2",
+        "label": "Commercial Paper Program",
+        "resource_type": "other",
+        "description": "Commercial Paper Program(other) 가용(미인출) 금액 미확인",
+        "query": "Commercial Paper Program available borrowing capacity undrawn",
+        "required_data": "최신 10-Q/8-K 'Commercial Paper Program' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Commercial Paper",
+          "Program"
+        ]
+      }
+    ],
+    "roll_forward_verification": {
+      "classification": "match",
+      "epsilon": 324000000.0,
+      "pct_of_beginning": 0.006478574713563016,
+      "debt_scope": "장기부채 합계(유동성 대체분 포함)",
+      "source": "xbrl",
+      "reasons": [],
+      "basis": [
+        {
+          "label": "LongTermDebtNoncurrent",
+          "value": 44086000000.0,
+          "period_end": "2025-12-27"
+        },
+        {
+          "label": "LongTermDebtCurrent",
+          "value": 2499000000.0,
+          "period_end": "2025-12-27"
+        },
+        {
+          "label": "LongTermDebtNoncurrent(기초)",
+          "value": 46282000000.0,
+          "period_end": "2024-12-28"
+        },
+        {
+          "label": "LongTermDebtCurrent(기초)",
+          "value": 3729000000.0,
+          "period_end": "2024-12-28"
+        },
+        {
+          "label": "ProceedsFromIssuanceOfLongTermDebt",
+          "value": 0.0,
+          "period_end": "2025-12-27"
+        },
+        {
+          "label": "RepaymentsOfLongTermDebt",
+          "value": 3750000000.0,
+          "period_end": "2025-12-27"
+        }
+      ],
+      "tool_calls": 1,
+      "llm_calls": 0,
+      "cost_usd": 0.0
+    },
+    "include_quasi_debt": false,
+    "constraint_flags": [],
+    "provenance": [
+      {
+        "span_id": "1b5111b2-64c0-49da-9545-1277b487584c",
+        "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
+        "accession": "0000050863-26-000011",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "8fcccf07-9654-4442-8110-c7e29662043a",
+        "description": "현금성 자산",
+        "accession": "0000050863-26-000011",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "080f092a-5a16-41e8-96a1-76716a11af34",
+        "description": "대차대조표 유동성 분류 태그 (비교용)",
+        "accession": "0000050863-26-000011",
+        "source": "xbrl_tag"
+      },
+      {
+        "span_id": "a24e0c5a-68c1-4a3b-87b9-d7fcc1322db8",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000050863-26-000011",
+        "source": "full_text"
+      },
+      {
+        "span_id": "94b0b29a-8e3e-4d67-ae8a-d0e4f16398cf",
+        "description": "신용시설 후보 탐색(discover_facilities) 원문",
+        "accession": "0000050863-26-000011",
+        "source": "full_text"
+      },
+      {
+        "span_id": "e2b2729a-4600-48d5-a1b8-981c3299d590",
+        "description": "반증 탐색: 10-Q 2026-10-30 신용시설 가용액 재확인",
+        "accession": "0000050863-26-000191",
+        "source": "full_text"
+      }
+    ],
+    "trace": [
+      {
+        "step": 1,
+        "stage": "ingest",
+        "description": "D(12개월 상환 의무)=2,500.0, 현금=14,265.0 — 신용시설 가용액 아직 미확인 (아키타입: 현금풍부형)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 2,
+        "stage": "discover_facilities",
+        "description": "신용시설 후보 3건 발견: '364-day Credit Facility Agreement', '5-year Revolving Credit Facility Agreement', 'Commercial Paper Program'",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "a24e0c5a-68c1-4a3b-87b9-d7fcc1322db8",
+          "94b0b29a-8e3e-4d67-ae8a-d0e4f16398cf"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 3,
+        "stage": "verify_roll_forward",
+        "description": "부채 증감 검증[일치] 비교 범위: 장기부채 합계(유동성 대체분 포함) (잔차 ε=324,000,000.0, 기초 대비 0.6%)",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 4,
+        "stage": "initial_solve",
+        "description": "미확인 자원 3건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "g_min": null,
+        "g_max": -11765.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 5,
+        "stage": "recompute",
+        "description": "0/3개 자원 반영 후 재계산 — 남은 미확인(364-day Credit Facility Agreement, 5-year Revolving Credit Facility Agreement, Commercial Paper Program)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "g_min": null,
+        "g_max": -11765.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 6,
+        "stage": "falsify_conclusion",
+        "description": "'10-Q 2026-10-30' 확인 — 가용액 미확인 (원래 미확인), 감소 근거 없음 — 판정 유지",
+        "g_min": null,
+        "g_max": null,
+        "verdict": null,
+        "evidence_span_ids": [
+          "e2b2729a-4600-48d5-a1b8-981c3299d590"
+        ],
+        "g_min_unbounded": false,
+        "g_min_label": null,
+        "g_max_unbounded": false,
+        "g_max_label": null
+      },
+      {
+        "step": 7,
+        "stage": "terminal",
+        "description": "최종 판정: sufficiency_confirmed (종료 사유: verdict_stable, 반증탐색: passed)",
+        "g_min": null,
+        "g_max": -11765.0,
+        "verdict": "sufficiency_confirmed",
+        "evidence_span_ids": [],
+        "g_min_unbounded": true,
+        "g_min_label": "하한 미확정",
+        "g_max_unbounded": false,
+        "g_max_label": null
+      }
+    ],
+    "tool_calls_used": 10,
+    "llm_calls_used": 2,
+    "cost_usd_used": 0.006598,
+    "pre_g_min": null,
+    "pre_g_max": -11765.0,
+    "pre_verdict": "sufficiency_confirmed",
+    "remaining_candidates": [
+      "364_day_credit_facility_agreement_0",
+      "5_year_revolving_credit_facility_agreement_1",
+      "commercial_paper_program_2"
+    ],
+    "investigated_names": [],
+    "resolved_resources": {},
+    "resolved_spans": {},
+    "rank_round": 0,
+    "final_g_min": null,
+    "final_g_max": -11765.0,
+    "final_verdict": "sufficiency_confirmed",
+    "terminal_reason": "verdict_stable",
+    "model_id": "claude-haiku-4-5",
+    "input_tokens": 4293,
+    "output_tokens": 461,
+    "falsification_status": "passed",
+    "pre_g_min_unbounded": true,
+    "pre_g_min_label": "하한 미확정",
+    "pre_g_max_unbounded": false,
+    "pre_g_max_label": null,
+    "final_g_min_unbounded": true,
+    "final_g_min_label": "하한 미확정",
+    "final_g_max_unbounded": false,
+    "final_g_max_label": null
+  },
+  "run_metadata": {
+    "as_of": "2026-12-10",
+    "tau": 0.0,
+    "generated_at": "2026-12-09T15:48:51.532249+00:00",
+    "commit": "c4049ec",
+    "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+  },
+  "company": "INTEL CORP"
+}

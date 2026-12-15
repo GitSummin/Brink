@@ -1,0 +1,55 @@
+case_id: tupperware_draft_dd_question_evidence_withheld
+issuer: "Tupperware Brands Corp (TUP)"
+market: US
+as_of: "2023-10-16"
+tau: 0.0
+task: draft_dd_questions  # draft_dd_question_node 자체는 RRX 전용(_UNKNOWN_BY_NAME
+  # 조회)이라 그대로 못 씀 — 그 아래의 범용 함수(compute_breakeven, dd_questions.py의
+  # draft_dd_question)를 Tupperware 실제 D·현금에 직접 재사용(공통 함수 재사용)
+variant_of: tupperware_fy2022_shortfall_confirmed
+label_status: confirmed
+verified_via: fixture  # ⚠ 아래 notes 참고 — 공개 근거는 실제로 존재함(인위적으로 가린 것)
+expected_verdict: undetermined
+expected_g_min: -.inf
+expected_g_max: 599.7  # D - 현금, 신용한도 미확인(이번엔 '가린' 상태 — 실제론 $13.8M만 가용)
+inputs:
+  d_value: 709.8
+  cash_value: 110.1
+  resolved: {}
+  unresolved:
+    - credit_line_availability
+currency: USD
+unit: 백만 달러
+evidence:
+  - accession: "0001008654-23-000079"
+    form: 10-K
+    filed_at: "2023-10-13"
+    period_end: "2022-12-31"
+    claim: "D/현금은 원 케이스와 동일(실제) — 신용한도 조사는 인위적으로 '근거 소진' 상황만 재현(실제로는 tupperware_fy2022_shortfall_confirmed가 원문에서 비약정분 $13.8M만 확인)"
+notes: >
+  ⚠ 중요한 구분: Tupperware의 신용한도는 실제로는 원문에 존재한다
+  (tupperware_fy2022_shortfall_confirmed 참고 — 비약정 $13.8M만 가용, 약정
+  $106.3M은 코베넌트 위반으로 인출 불가) — 이 케이스는 draft_dd_questions
+  경로 자체를 검증하기 위해 근거 조회를 인위적으로 가린 것이다(자연발생
+  사례 아님) — RRX/국도화학과 같은 원칙.
+
+  **기본 사례와의 차이**: 기본 사례(tupperware_fy2022_shortfall_confirmed)
+  는 원문에서 비약정 $13.8M을 실제로 찾아 반영한 뒤에도 부족확정으로
+  끝난다(G=585.9). 이 변형은 "그 $13.8M조차 조회에 실패했다면" 가정한
+  것이라 breakeven이 다르다(599.7 = 709.8-110.1, 비약정분을 전혀 모르는
+  상태) — 같은 발행사·시점의 real 투자 데이터를 기반으로 하되 평가
+  대상(draft_dd_questions)만 인위적으로 분리한 것이다.
+
+  미확인 자원이 1개(신용한도 전체)뿐이라 "아니오"가 **바로 부족확정으로
+  귀결**된다(RRX의 2-자원 사례와 대조, 국도화학 변형과 같은 결론적 분기).
+
+  손익분기값 599.7백만 달러(= D - 현금, τ=0)는 코드가 계산
+  (compute_breakeven), LLM(claude-sonnet-5)은 질의 문구만 작성 — 실제
+  호출로 검증(2026-12-06), cost_usd=0.007302.
+
+  **아키텍처 메모**: `draft_dd_question_node`(app/orchestration/graph.py)
+  자체는 `_UNKNOWN_BY_NAME`(RRX 전용 2-자원 딕셔너리)을 조회해 그대로 재사용
+  할 수 없다. 대신 그 노드가 내부에서 쓰는 두 범용 함수
+  (`compute_breakeven`, `app/orchestration/dd_questions.py`의
+  `draft_dd_question`)를 직접 호출해 재현했다 — `sweep_debt_like`를
+  Tupperware에 직접 재사용한 것과 같은 패턴.

@@ -1,0 +1,78 @@
+[
+  {
+    "ticker": "RRX",
+    "recall_hit": true,
+    "num_windows": 3,
+    "extracted_available_amount": 1500.0,
+    "extracted_value_status": "disclosed",
+    "extracted_facility_name": "2025 Revolving Facility",
+    "cost_usd": 0.008352,
+    "extraction_correct": true
+  },
+  {
+    "ticker": "DUK",
+    "recall_hit": true,
+    "num_windows": 3,
+    "extracted_available_amount": 7768.0,
+    "extracted_value_status": "disclosed",
+    "extracted_facility_name": "Master Credit Facility",
+    "cost_usd": 0.005789,
+    "extraction_correct": true
+  },
+  {
+    "ticker": "CHTR",
+    "recall_hit": true,
+    "num_windows": 3,
+    "extracted_available_amount": 960.0,
+    "extracted_value_status": "disclosed",
+    "extracted_facility_name": "Charter Operating Revolving Loan B",
+    "cost_usd": 0.008479,
+    "extraction_correct": false
+  },
+  {
+    "ticker": "DIS",
+    "recall_hit": null,
+    "note": "XBRL 전용 — 원문 검색 대상 아님(분모 제외)"
+  },
+  {
+    "ticker": "PFE",
+    "recall_hit": true,
+    "num_windows": 3,
+    "extracted_available_amount": 7000.0,
+    "extracted_value_status": "disclosed",
+    "extracted_facility_name": "U.S. Revolving Credit Facility",
+    "cost_usd": 0.007743,
+    "extraction_correct": true
+  },
+  {
+    "ticker": "WMB",
+    "recall_hit": true,
+    "num_windows": 3,
+    "extracted_available_amount": 3050.0,
+    "extracted_value_status": "disclosed",
+    "extracted_facility_name": "Williams Credit Agreement (Revolving Credit Facility)",
+    "cost_usd": 0.00693,
+    "extraction_correct": true
+  },
+  {
+    "ticker": "NEE",
+    "recall_hit": true,
+    "num_windows": 1,
+    "extracted_available_amount": 13920.0,
+    "extracted_value_status": "disclosed",
+    "extracted_facility_name": "FPL and NEECH Syndicated Revolving Credit Facilities",
+    "cost_usd": 0.007391,
+    "extraction_correct": false
+  },
+  {
+    "ticker": "MAR",
+    "recall_hit": true,
+    "num_windows": 2,
+    "extracted_available_amount": null,
+    "extracted_value_status": "disclosed",
+    "extracted_facility_name": "Credit Facility",
+    "cost_usd": 0.005993,
+    "extraction_correct": true,
+    "note": "MAR: 미결 유지가 정답"
+  }
+]

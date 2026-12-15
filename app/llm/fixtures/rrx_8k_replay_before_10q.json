@@ -1,0 +1,30 @@
+{
+  "_comment": "고정 테스트 응답 — 8-K 재생 '접수 전' 값. 실제 Q3 2025 10-Q(accession 0000082811-25-000215, filed 2025-10-30) 원문 — 'As of September 30, 2025, the Company had no borrowings under the Term Facility or under the Multicurrency Revolving Facility, and had $1,570.0 million of available borrowing capacity.' 실제 Claude(claude-haiku-4-5) 응답으로 검증: available_amount=1570.0, confidence=0.85, 입력 1,247/출력 325 토큰, $0.002872 — ambiguity는 committed_amount를 두 시설에 어떻게 나눠 귀속할지에 대한 것으로, available_amount 자체는 애매하지 않음.",
+  "parsed": {
+    "facility_name": "Term Facility and Multicurrency Revolving Facility",
+    "committed_amount": 1570.0,
+    "drawn_amount": 0.0,
+    "available_amount": 1570.0,
+    "maturity_date": null,
+    "currency": "USD",
+    "value_status": "disclosed",
+    "confidence": 0.85,
+    "ambiguity": {
+      "is_ambiguous": true,
+      "branches": [
+        {
+          "branch_id": "1",
+          "description": "Combined facility interpretation: committed_amount = 1570.0 (treating available capacity as indicator of total commitment)",
+          "resolved_value": null,
+          "probability_prior": 0.5
+        },
+        {
+          "branch_id": "2",
+          "description": "Separate facilities: drawn_amount = 0 is clear, but committed_amount for each facility is not separately stated; 1570.0 represents only available capacity, not full commitment",
+          "resolved_value": null,
+          "probability_prior": 0.5
+        }
+      ]
+    }
+  }
+}

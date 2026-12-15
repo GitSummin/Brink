@@ -1,0 +1,7 @@
+{
+  "_comment": "고정 테스트 응답 — 라운드 2(2025 Term Facility만 남은 경우). 유일한 남은 후보를 선택.",
+  "parsed": {
+    "selected_name": "term_facility_availability",
+    "reason": "남은 미확인 자원이 2025 Term Facility 하나뿐이며, 1라운드 조사만으로 판정이 확정되지 않아 추가 조사가 필요하다."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "_comment": "고정 테스트 응답 — 단위 정규화의 대조군(sweep_debt_like, D-170). 실제 Pfizer를 본뜬 값: 백만 단위 표에 '574'로 적혀 있고 모델이 574.0을 돌려준다. 파이프라인 기준 단위가 이미 백만 달러이므로 코드는 나누면 안 된다 — 천 단위 케이스만 고치고 이쪽을 망가뜨리지 않았는지 확인하는 용도.",
+  "parsed": {
+    "program_name": "Supplier Finance Programs",
+    "outstanding_balance": 574.0,
+    "currency": "USD",
+    "balance_sheet_classification": "accounts_payable",
+    "due_within_12_months": true,
+    "overlaps_with_reported_debt": false,
+    "value_status": "disclosed",
+    "confidence": 0.92,
+    "ambiguity": {
+      "is_ambiguous": false,
+      "branches": []
+    }
+  }
+}

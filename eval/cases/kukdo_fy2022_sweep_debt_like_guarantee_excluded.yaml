@@ -1,0 +1,103 @@
+case_id: kukdo_fy2022_sweep_debt_like_guarantee_excluded
+issuer: "국도화학 (KukDo Chemical, 007690)"
+market: KR
+as_of: "2023-04-01"  # kukdo_fy2022_investigated_confirmed와 동일 시점
+tau: 0.0
+task: sweep_debt_like
+has_quasi_debt: false  # 탐지했으나 완전연결 종속기업 채무보증이라 올바르게 미반영
+  # (Tupperware의 quasi_debt_absent_confirmed와 같은 범주 — "과제를 실행했고
+  # 근거를 검토한 뒤 올바르게 미반영")
+variant_of: kukdo_fy2022_investigated_confirmed
+label_status: confirmed
+verified_via: real_call  # 실제 OpenDART 원문(document.xml) 직접 대조로 검증(2026-12-06) —
+  # 상세 독립 검산 기록은 eval/cases/KUKDO_FY2022_GUARANTEE_INVESTIGATION.md
+expected_verdict: sufficiency_confirmed  # 불변 — 지급보증 10건 전부 D에 가산하지 않음
+expected_g_min: -.inf
+expected_g_max: -19633.638762  # kukdo_fy2022_investigated_confirmed와 동일(변화 없음)
+inputs:
+  d_value_pre_quasi_debt: 40364.761144
+  d_value: 40364.761144  # 준부채 반영 없음
+  cash_value: 29398.399906
+  resolved:
+    credit_line_availability: 30600.0
+    guarantee_krw: 0.0  # 7건 합계 20,060.0백만원 탐지, D에는 미가산(사유: 아래)
+    guarantee_eur: 0.0  # EUR 10,000,000(India, 시설자금차입보증) 탐지, 미가산
+    guarantee_inr: 0.0  # INR 112,000,000(India, 운영자금차입보증) 탐지, 미가산
+    guarantee_usd: 0.0  # USD 1,300,000(India, 운영자금차입보증) 탐지, 미가산
+  unresolved: []
+currency: KRW
+unit: 백만원
+evidence:
+  - accession: "20230302000553"
+    form: "사업보고서"
+    filed_at: "2023-03-02"
+    period_end: "2022-12-31"
+    claim: >
+      별도재무제표 주석 25(8)/주석 2(다.): "당기말 현재 당사가 특수관계자를
+      위하여 제공한 지급보증의 내역" — 국도첨단소재(주)(지분율 100%) 7건
+      (KRW 2,400,000/6,000,000/4,800,000/540,000/840,000/1,080,000/
+      4,400,000천원), Kukdo Chemical India Pvt. Ltd.(지분율 100%) 3건
+      (EUR 10,000,000/INR 112,000,000/USD 1,300,000). 각주: "동 금액은
+      당사가 피보증인의 청구가 있을 경우 당사가 지급하여야 할 최대보증
+      금액 입니다" — 조건부(claim-contingent).
+    decisive: false
+  - accession: "20230302000553"
+    form: "사업보고서"
+    filed_at: "2023-03-02"
+    period_end: "2022-12-31"
+    claim: >
+      연결재무제표 주석 1.2(종속기업의 현황): 국도첨단소재(주)·Kukdo
+      Chemical India Pvt. Ltd. 모두 당기말·전기말 지분율 100% — 완전연결
+      대상. 연결재무제표 주석 27.2(신용위험 노출정도) 표에는 "금융보증
+      계약" 항목 자체가 없음(별도재무제표의 동일 성격 표에만
+      "금융보증계약(주2) 36,934,210천원"으로 존재) — 연결 관점에서는
+      이미 반영된 부채라는 결정적 근거.
+    decisive: true
+notes: >
+  **왜 미반영이 맞는가(독립 검산 전문은
+  eval/cases/KUKDO_FY2022_GUARANTEE_INVESTIGATION.md)**: 두 피보증
+  종속기업 모두 100% 지분으로 완전연결되므로, 그 차입금은 이미 국도화학의
+  연결재무상태표(D 조회 기준, fs_div="CFS")에 전액 반영돼 있다. 같은
+  필링 안에서 별도기준 신용위험표에는 "금융보증계약" 항목이 있지만
+  연결기준 신용위험표에는 그 항목 자체가 없다는 사실이, 연결 관점에서는
+  이 보증이 이미 반영된 부채에 대한 내부거래라는 것을 직접 보여준다
+  (교차검증: 연결 차입금의 통화 구성이 KRW/EUR/USD/INR로 명시돼 있어
+  보증 대상 통화와 정확히 일치). 보증 발동조건도 "피보증인의 청구가
+  있을 경우"로 조건부라 확정된 12개월 내 지급의무가 아니다.
+
+  **포함 vs 미반영 비교**: 미반영(결론) 시 G_max=-19,633.638762(불변).
+  만약(잘못된 가정으로) KRW 7건 전액을 가산했다면 G_max=+426.361238로
+  부호가 뒤집혔을 것이고, 별도기준 공시 총액(36,934.21백만원, FX 포함
+  근사)을 가산했다면 +17,300.571238까지 벌어졌을 것이다 — 이 변수가
+  "조사해 보니 중요하지 않더라"가 아니라 "조사해 보니 중요할 뻔했지만
+  이중계상이라는 근거로 배제했다"는, 판정 유지 사유가 분명한 사례다.
+
+  **현재 sweep_debt_like 추출 로직의 실제 한계(real 호출 2회로 확인,
+  2026-12-06)**: 지급보증 표만 단독으로 `extract_quasi_debt()`에 넣으면
+  (= `locate_sections`가 실제로 가져올 범위와 동일) 4건 중 3건
+  (KRW/INR/USD)이 `overlaps_with_reported_debt=false,
+  due_within_12_months=true`로 나와 **현재 게이트 로직대로라면 D에
+  잘못 가산됐을 것**이다(ambiguity.is_ambiguous=true로 불확실성은
+  인지하지만, 점추정값이 틀린 방향, 비용 $0.014279). 지분율표(100%)+
+  연결 신용위험표에 "금융보증계약" 항목이 없다는 사실까지 포함한 전체
+  교차근거를 함께 주자 같은 KRW 그룹에서 `overlaps_with_reported_debt`
+  가 **true로 반전**했다(confidence 0.85, 비용 $0.004482) — 판단 로직
+  (이번 발견을 반영해 2026-12-06에 `app/orchestration/case_pipeline_kr.py`
+  에 `guarantee_review` 단계를 실제로 구현했다 — LLM 판단에 의존하지
+  않고, 지분율을 코드로 직접 파싱해 과반이면 미반영 확정, 못 찾으면
+  "지급보증 확인 · D 반영 여부 미확인"으로 유보한다. 실제 FY2023
+  필링(이 케이스와는 다른 시점, 다른 수치)으로도 동일 로직이 올바르게
+  작동함을 real OpenDART 호출로 확인 — `tests/test_case_pipeline_kr.py`
+  의 `test_run_case_kr_guarantee_review_excludes_fully_consolidated_
+  subsidiary_debt`가 이 케이스의 G_max=-19,633.638762과 "전부 포함
+  시" G_max=+426.361238을 코드로도 정확히 재현함을 회귀 테스트로
+  고정한다 — 더 이상 "국도화학용 파이프라인 함수 없음"이 아니다.)
+  자체는 올바른데, 문제는 **검색 범위**다: `locate_sections`가 지급보증
+  단일 topic만 가져와 지분율·연결 신용위험표라는 다른 섹션의 교차근거를
+  놓친다. 이번 사례의 최종 라벨은 모델의 단일-발췌문 판단이 아니라
+  사람이 직접 세 섹션을 교차검증한 결론(위 §evidence)으로 동결했다 —
+  "근거가 부족하면 미확인으로 남긴다"는 원칙과 "현재 검색 범위가 이
+  판단에 필요한 근거를 전부 담지 못한다"는 발견은 서로 다른 것이며,
+  후자는 `sweep_debt_like`의 검색 쿼리 확장이라는 다음 Agent 개선 과제로
+  별도 기록한다(`eval/cases/README.md` "72건 그리드 공백 재분류" 절,
+  `eval/cases/KUKDO_FY2022_GUARANTEE_INVESTIGATION.md` 부록 참고).
