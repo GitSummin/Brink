@@ -11,9 +11,16 @@ API 키 없이 확인할 수 있는 것과, 키가 필요한 것을 구분해 �
 | 범위 승인 화면까지 (§5) | 없음 | 0 |
 | 새 발행사 실제 분석 (§6) | `ANTHROPIC_API_KEY` | 건당 중앙값 $0.01 |
 
+아래 명령은 **배포본에 그대로 붙여넣어** 확인할 수 있습니다.
+
 ```bash
-export U=$DEMO_BASIC_AUTH_USER P=$DEMO_BASIC_AUTH_PASS
-export B=http://localhost:8000
+# 배포본 — 인증 없이 바로 됩니다
+export B=https://brink.up.railway.app
+export A=""
+
+# 직접 띄운 서버로 확인한다면(기본값은 Basic Auth가 켜져 있습니다)
+# export B=http://localhost:8000
+# export A="-u $DEMO_BASIC_AUTH_USER:$DEMO_BASIC_AUTH_PASS"
 ```
 
 ---
@@ -39,7 +46,7 @@ export B=http://localhost:8000
 **API**
 
 ```bash
-curl -u $U:$P "$B/api/cases/catalog/010140/saved-result" | jq '.state | {
+curl $A "$B/api/cases/catalog/010140/saved-result" | jq '.state | {
   final_verdict, final_g_min, final_g_max, d_value, cash_value, filing_accession
 }'
 ```
@@ -84,7 +91,8 @@ curl -u $U:$P "$B/api/cases/catalog/010140/saved-result" | jq '.state | {
 때문이고, 템플릿이 아니라는 뜻입니다.
 
 ```bash
-curl -u $U:$P "$B/api/cases/open-questions" | jq '{undetermined_total, with_question}'
+curl $A "$B/api/cases/open-questions" \
+  | jq '{undetermined_total, with_question: (.with_question|length)}'
 # → { "undetermined_total": 20, "with_question": 17 }
 ```
 
@@ -102,7 +110,9 @@ curl -u $U:$P "$B/api/cases/open-questions" | jq '{undetermined_total, with_ques
 대조합니다. 공시 목록만 조회하므로 **비용이 들지 않습니다.**
 
 ```bash
-curl -u $U:$P "$B/api/cases/filing-coverage" | jq '{checked, covered, needs_review}'
+curl $A "$B/api/cases/filing-coverage" \
+  | jq '{checked, covered: (.covered|length), needs_review: (.needs_review|length)}'
+# → { "checked": 91, "covered": 89, "needs_review": 0 }
 ```
 
 직접 돌리려면:
@@ -125,16 +135,16 @@ API로 그 흐름을 직접 확인할 수 있습니다.
 
 ```bash
 # 1) 시작 — scope_approval에서 즉시 멈춘다 (비용 0)
-curl -u $U:$P -X POST "$B/api/cases" \
+curl $A -X POST "$B/api/cases" \
   -H "Content-Type: application/json" \
   -d '{"ticker":"RRX","as_of":"2026-12-03","tau":0.0}'
 # → {"case_id": "...", "status": "pending_approval", "interrupt": {...}}
 
 # 2) 재개 전 상태 — tool_calls_used 가 0이어야 한다
-curl -u $U:$P "$B/api/cases/<case_id>" | jq '{status, tool_calls_used, llm_calls_used}'
+curl $A "$B/api/cases/<case_id>" | jq '{status, tool_calls_used, llm_calls_used}'
 
 # 3) 승인 — 실제 호출은 여기서부터 시작된다
-curl -u $U:$P -X POST "$B/api/cases/<case_id>/approve" \
+curl $A -X POST "$B/api/cases/<case_id>/approve" \
   -H "Content-Type: application/json" -d '{"approved":true}'
 ```
 
