@@ -178,20 +178,20 @@
           "verdict": "sufficiency_confirmed",
           "g_max": -24079.0,
           "terminal_reason": "verdict_stable",
-          "cost_usd": 0.005069000000000001,
+          "cost_usd": 0.005723000000000001,
           "resolved_resources": {},
           "source": "eval/results/new_issuer_pilot/ORCL.json",
           "run_metadata": {
-            "as_of": "2026-12-10",
+            "as_of": "2026-12-17",
             "tau": 0.0,
-            "generated_at": "2026-12-09T15:48:37.074786+00:00",
-            "commit": "c4049ec",
-            "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+            "generated_at": "2026-12-16T20:21:26.110419+00:00",
+            "commit": "0397433",
+            "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0057)"
           },
           "rerun_inputs": {
             "ticker": "ORCL",
             "market": "us-gaap",
-            "as_of": "2026-12-10",
+            "as_of": "2026-12-17",
             "tau": 0.0
           }
         }
