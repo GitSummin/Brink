@@ -1,9 +1,9 @@
 {
   "state": {
     "ticker": "ORCL",
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-17",
     "tau": 0.0,
-    "case_id": "8f03e164-b289-476d-a511-e298b29d1b1f",
+    "case_id": "394718e6-d970-49be-b89f-02a4894b1b60",
     "fixture_plan": null,
     "approved": true,
     "max_tool_calls": 12,
@@ -29,6 +29,8 @@
     },
     "d_value": 7210.0,
     "cash_value": 31289.0,
+    "d_tag": "LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths",
+    "d_value_anchor": 7210.0,
     "cash_period_end": "2026-05-31",
     "_balance_sheet_value": null,
     "_maturity_value": 7210000000.0,
@@ -39,11 +41,22 @@
         "resource_type": "term_loan",
         "description": "Term Loan Credit Agreement 2(term_loan) 가용(미인출) 금액 미확인",
         "query": "Term Loan Credit Agreement 2 available borrowing capacity undrawn",
-        "required_data": "최신 10-Q/8-K 'Term Loan Credit Agreement 2' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "required_data": "최신 10-Q 'Term Loan Credit Agreement 2' 가용액 공시, 또는 발행사 IR 확인 회신",
         "name_keywords": [
           "Term Loan",
-          "Credit Agreement 2",
-          "Term Loan Credit Agreement"
+          "Credit Agreement 2"
+        ]
+      },
+      {
+        "name": "commercial_paper_program_1",
+        "label": "Commercial Paper Program",
+        "resource_type": "commercial_paper_backup",
+        "description": "Commercial Paper Program(commercial_paper_backup) 가용(미인출) 금액 미확인",
+        "query": "Commercial Paper Program available borrowing capacity undrawn",
+        "required_data": "최신 10-Q 'Commercial Paper Program' 가용액 공시, 또는 발행사 IR 확인 회신",
+        "name_keywords": [
+          "Commercial Paper",
+          "Program"
         ]
       }
     ],
@@ -68,58 +81,70 @@
         {
           "label": "기초 잔액",
           "value": null,
-          "period_end": null
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0001193125-26-277521"
         },
         {
           "label": "발행",
           "value": null,
-          "period_end": null
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0001193125-26-277521"
         },
         {
           "label": "상환",
           "value": null,
-          "period_end": null
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0001193125-26-277521"
         },
         {
           "label": "기타 조정",
           "value": null,
-          "period_end": null
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0001193125-26-277521"
         },
         {
           "label": "기말 잔액",
           "value": null,
-          "period_end": null
+          "period_end": null,
+          "tag": "filing_text",
+          "accession": "0001193125-26-277521"
         }
       ],
+      "materiality_applied": false,
+      "flag": null,
       "tool_calls": 1,
       "llm_calls": 2,
-      "cost_usd": 0.007196
+      "cost_usd": 0.011293000000000001
     },
     "include_quasi_debt": false,
     "constraint_flags": [],
     "provenance": [
       {
-        "span_id": "34d85428-488d-492d-a6be-c807773e567a",
+        "span_id": "c23247fb-7f2c-4214-8cb5-c3dfc39e895e",
         "description": "12개월 내 상환 원금 (만기 스케줄 태그)",
         "accession": "0001193125-26-277521",
         "source": "xbrl_tag"
       },
       {
-        "span_id": "be1ed536-14c5-45aa-87f8-a471a06921c6",
+        "span_id": "97621d1b-9dda-4fdb-977c-fc914580d5eb",
         "description": "현금성 자산",
         "accession": "0001193125-26-277521",
         "source": "xbrl_tag"
       },
       {
-        "span_id": "8bab2251-4b54-4982-9105-99943ea1ca10",
+        "span_id": "b73864a4-ba1c-4cdf-a6f5-3c45e8358c02",
         "description": "신용시설 후보 탐색(discover_facilities) 원문",
         "accession": "0001193125-26-277521",
         "source": "full_text"
       },
       {
-        "span_id": "673263da-8de4-47b4-994d-1b5de9e2e9df",
-        "description": "반증 탐색: 10-Q 2026-09-11 신용시설 가용액 재확인",
-        "accession": "0001193125-26-389274",
+        "span_id": "c4258368-3e6a-43e4-807b-b794eb328c3d",
+        "description": "반증 탐색: 10-Q 2026-12-15 신용시설 가용액 재확인",
+        "accession": "0001193125-26-497485",
         "source": "full_text"
       }
     ],
@@ -140,12 +165,12 @@
       {
         "step": 2,
         "stage": "discover_facilities",
-        "description": "신용시설 후보 1건 발견: 'Term Loan Credit Agreement 2'",
+        "description": "신용시설 후보 2건 발견: 'Term Loan Credit Agreement 2', 'Commercial Paper Program'",
         "g_min": null,
         "g_max": null,
         "verdict": null,
         "evidence_span_ids": [
-          "8bab2251-4b54-4982-9105-99943ea1ca10"
+          "b73864a4-ba1c-4cdf-a6f5-3c45e8358c02"
         ],
         "g_min_unbounded": false,
         "g_min_label": null,
@@ -168,7 +193,7 @@
       {
         "step": 4,
         "stage": "initial_solve",
-        "description": "미확인 자원 1건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
+        "description": "미확인 자원 2건(신용시설) 모두 상한 없이 범위 산출 (상한 미설정, 조작 없음)",
         "g_min": null,
         "g_max": -24079.0,
         "verdict": "sufficiency_confirmed",
@@ -181,7 +206,7 @@
       {
         "step": 5,
         "stage": "recompute",
-        "description": "0/1개 자원 반영 후 재계산 — 남은 미확인(Term Loan Credit Agreement 2)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
+        "description": "0/2개 자원 반영 후 재계산 — 남은 미확인(Term Loan Credit Agreement 2, Commercial Paper Program)을 가장 보수적으로 가정해도 판정이 이미 확정되어 추가 조사 불필요(조사 중단)",
         "g_min": null,
         "g_max": -24079.0,
         "verdict": "sufficiency_confirmed",
@@ -194,13 +219,11 @@
       {
         "step": 6,
         "stage": "falsify_conclusion",
-        "description": "'10-Q 2026-09-11' 확인 — 가용액 미확인 (원래 미확인), 감소 근거 없음 — 판정 유지",
+        "description": "'10-Q 2026-12-15'이 D 태그(LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths)를 보고하지 않아 상환의무 증가 방향은 대조 불가 — 다른 태그로 대체 비교하지 않음(측정치가 달라짐)",
         "g_min": null,
         "g_max": null,
         "verdict": null,
-        "evidence_span_ids": [
-          "673263da-8de4-47b4-994d-1b5de9e2e9df"
-        ],
+        "evidence_span_ids": [],
         "g_min_unbounded": false,
         "g_min_label": null,
         "g_max_unbounded": false,
@@ -222,12 +245,13 @@
     ],
     "tool_calls_used": 10,
     "llm_calls_used": 2,
-    "cost_usd_used": 0.005069000000000001,
+    "cost_usd_used": 0.005723000000000001,
     "pre_g_min": null,
     "pre_g_max": -24079.0,
     "pre_verdict": "sufficiency_confirmed",
     "remaining_candidates": [
-      "term_loan_credit_agreement_2_0"
+      "term_loan_credit_agreement_2_0",
+      "commercial_paper_program_1"
     ],
     "investigated_names": [],
     "resolved_resources": {},
@@ -238,8 +262,8 @@
     "final_verdict": "sufficiency_confirmed",
     "terminal_reason": "verdict_stable",
     "model_id": "claude-haiku-4-5",
-    "input_tokens": 3639,
-    "output_tokens": 286,
+    "input_tokens": 4113,
+    "output_tokens": 322,
     "falsification_status": "passed",
     "pre_g_min_unbounded": true,
     "pre_g_min_label": "하한 미확정",
@@ -251,11 +275,11 @@
     "final_g_max_label": null
   },
   "run_metadata": {
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-17",
     "tau": 0.0,
-    "generated_at": "2026-12-09T15:48:37.074786+00:00",
-    "commit": "c4049ec",
-    "source": "52개사 배치 근거 보완 재실행(2026-12-14, cohort_52_batch_runner.py --upgrade-evidence-only)"
+    "generated_at": "2026-12-16T20:21:26.110419+00:00",
+    "commit": "0397433",
+    "source": "52개사 배치 실행(cohort_52_batch_runner.py, 비용 $0.0057)"
   },
   "company": "ORACLE CORP"
 }
