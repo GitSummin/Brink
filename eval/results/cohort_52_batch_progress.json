@@ -39,15 +39,16 @@
     },
     "ORCL": {
       "status": "done",
-      "cost_usd": 0.005069000000000001,
+      "market": "us-gaap",
+      "cost_usd": 0.005723000000000001,
       "verdict": "sufficiency_confirmed",
       "terminal_reason": "verdict_stable",
       "tool_calls_used": 10,
       "llm_calls_used": 2,
-      "case_id": "8f03e164-b289-476d-a511-e298b29d1b1f",
+      "case_id": "394718e6-d970-49be-b89f-02a4894b1b60",
       "attempt": 1,
-      "elapsed_s": 17.6,
-      "ts": 1796831317.0806997
+      "elapsed_s": 33.2,
+      "ts": 1797452486.3262453
     },
     "INTC": {
       "status": "done",
