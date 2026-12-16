@@ -104,7 +104,7 @@ async function load() {
     </div>
     <div class="stat-cell">
       <div class="stat-val small">${escapeHtml(dayOf(data.generated_at))}</div>
-      <div class="stat-cap">마지막 점검일</div>
+      <div class="stat-cap">공시 대조 기준일</div>
     </div>`;
 
   const note = $("summary-note");
