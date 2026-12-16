@@ -1,8 +1,10 @@
 {
-  "generated_at": "2026-12-15T16:49:25.035887+00:00",
+  "generated_at": "2026-12-16T20:13:30.355406+00:00",
   "checked": 91,
-  "candidates": 0,
-  "candidate_tickers": [],
+  "candidates": 1,
+  "candidate_tickers": [
+    "ORCL"
+  ],
   "details": [
     {
       "ticker": "MSFT",
@@ -31,8 +33,11 @@
     {
       "ticker": "ORCL",
       "market": "us-gaap",
-      "status": "up_to_date",
-      "last_considered": "2026-12-10"
+      "status": "watchlist_candidate",
+      "last_considered": "2026-12-10",
+      "new_filing_form": "10-Q",
+      "new_filing_filed_at": "2026-12-15",
+      "new_filing_accession": "0001193125-26-497485"
     },
     {
       "ticker": "INTC",
