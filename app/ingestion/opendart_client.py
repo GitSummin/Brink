@@ -40,6 +40,30 @@ _BASE = "https://opendart.fss.or.kr/api"
 _CACHE_DIR = Path("data/filings")
 _CORP_CODE_CACHE = _CACHE_DIR / "opendart_corpcode.xml"
 
+
+def _raise_if_error_body(response: httpx.Response, endpoint: str, **context) -> None:
+    """OpenDART는 ZIP을 돌려주는 엔드포인트에서도 실패를 **HTTP 200 + XML
+    에러 본문**으로 알린다. 그걸 그대로 zipfile에 넘기면
+    `BadZipFile: File is not a zip file`이 되어 진짜 원인(키 문제인지
+    할당량 초과인지 시스템 점검인지)이 통째로 사라진다.
+
+    D-023이 바로 이것이었는데, 그때 `document.xml` 한 군데만 고치고
+    `corpCode.xml`을 빠뜨렸다. 로컬에는 30MB짜리 corpCode 캐시가 남아 있어
+    그 경로를 한 번도 타지 않았고, 캐시가 없는 **배포 환경에서만** 같은
+    예외로 재발했다(2026-12-17, 한국 신규 발행사 분석 전체 불능).
+    ZIP을 받는 호출은 전부 이 함수를 거치게 해, 세 번째 엔드포인트가
+    생겨도 같은 실수를 반복하지 않게 한다."""
+    if response.content[:5] != b"<?xml":
+        return  # 정상 응답은 ZIP 바이너리다.
+    status = re.search(r"<status>(\d+)</status>", response.text)
+    message = re.search(r"<message>(.*?)</message>", response.text, re.S)
+    where = ", ".join(f"{k}={v}" for k, v in context.items())
+    raise ValueError(
+        f"OpenDART {endpoint} 오류: {status.group(1) if status else '?'} "
+        f"{message.group(1).strip() if message else response.text[:200]}"
+        + (f" ({where})" if where else "")
+    )
+
 # 사업/반기/1분기/3분기보고서 — 수치 기준일(결산기준일) 역산용.
 _REPORT_PERIOD_END = {"11011": "-12-31", "11012": "-06-30", "11013": "-03-31", "11014": "-09-30"}
 
@@ -130,6 +154,7 @@ class OpenDartClient:
         캐시하고, 종목코드로 DART 내부 corp_code(8자리)를 조회한다."""
         if not _CORP_CODE_CACHE.exists():
             response = self._get("corpCode.xml")
+            _raise_if_error_body(response, "corpCode.xml", stock_code=stock_code)
             with zipfile.ZipFile(io.BytesIO(response.content)) as zf:
                 _CORP_CODE_CACHE.write_bytes(zf.read("CORPCODE.xml"))
         root = ElementTree.fromstring(_CORP_CODE_CACHE.read_bytes())
@@ -241,14 +266,7 @@ class OpenDartClient:
             return cache_path.read_text(encoding="utf-8")
 
         response = self._get("document.xml", rcept_no=rcept_no)
-        if response.content[:5] == b"<?xml":
-            # 정상 응답은 ZIP 바이너리다 — XML 선언으로 시작하면 에러 본문.
-            status = re.search(r"<status>(\d+)</status>", response.text)
-            message = re.search(r"<message>(.*?)</message>", response.text, re.S)
-            raise ValueError(
-                f"OpenDART document.xml 오류: {status.group(1) if status else '?'} "
-                f"{message.group(1).strip() if message else response.text[:200]} (rcept_no={rcept_no})"
-            )
+        _raise_if_error_body(response, "document.xml", rcept_no=rcept_no)
         texts: list[str] = []
         with zipfile.ZipFile(io.BytesIO(response.content)) as zf:
             for name in zf.namelist():
