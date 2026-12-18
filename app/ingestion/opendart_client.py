@@ -64,6 +64,35 @@ def _raise_if_error_body(response: httpx.Response, endpoint: str, **context) -> 
         + (f" ({where})" if where else "")
     )
 
+
+def _scan_corp_code_cache(stock_code: str) -> tuple[str, str] | None:
+    """캐시를 **스트리밍으로** 훑어 (corp_code, corp_name)을 돌려준다.
+
+    예전에는 `ElementTree.fromstring(캐시.read_bytes())`로 29MB XML을 통째로
+    DOM에 올렸다. 실측 피크가 **232MB**다(항목 120,151개). 컨테이너 기준선
+    280MB에 얹히면 Railway Free의 512MB를 정확히 때려 OOM으로 죽고, 그게
+    사용자에게는 `502 upstream error`로 보였다 — 한국 신규 발행사 분석이
+    배포 환경에서만 5분쯤 돌다 끊기던 원인이다(2026-12-18).
+
+    iterparse로 바꾸고 처리한 엘리먼트를 즉시 비운다. `elem.clear()`만으로는
+    루트에 빈 `<list>`가 12만 개 쌓이므로 루트도 같이 비워야 한다 — 그래야
+    피크가 파일 크기와 무관하게 평평해진다.
+    """
+    context = ElementTree.iterparse(_CORP_CODE_CACHE, events=("start", "end"))
+    _, root = next(context)
+    found: tuple[str, str] | None = None
+    for event, elem in context:
+        if event != "end" or elem.tag != "list":
+            continue
+        if (elem.findtext("stock_code") or "").strip() == stock_code:
+            found = ((elem.findtext("corp_code") or "").strip(),
+                     (elem.findtext("corp_name") or "").strip())
+            break
+        elem.clear()
+        root.clear()
+    return found
+
+
 # 사업/반기/1분기/3분기보고서 — 수치 기준일(결산기준일) 역산용.
 _REPORT_PERIOD_END = {"11011": "-12-31", "11012": "-06-30", "11013": "-03-31", "11014": "-09-30"}
 
@@ -149,19 +178,22 @@ class OpenDartClient:
         response.raise_for_status()
         return response
 
+    def _ensure_corp_code_cache(self, stock_code: str) -> None:
+        if _CORP_CODE_CACHE.exists():
+            return
+        response = self._get("corpCode.xml")
+        _raise_if_error_body(response, "corpCode.xml", stock_code=stock_code)
+        with zipfile.ZipFile(io.BytesIO(response.content)) as zf:
+            _CORP_CODE_CACHE.write_bytes(zf.read("CORPCODE.xml"))
+
     def get_corp_code_for_stock_code(self, stock_code: str) -> str:
-        """corpCode.xml(전체 상장사 목록 ZIP, ~100K건)을 1회 받아 디스크
+        """corpCode.xml(전체 상장사 목록 ZIP, ~120K건)을 1회 받아 디스크
         캐시하고, 종목코드로 DART 내부 corp_code(8자리)를 조회한다."""
-        if not _CORP_CODE_CACHE.exists():
-            response = self._get("corpCode.xml")
-            _raise_if_error_body(response, "corpCode.xml", stock_code=stock_code)
-            with zipfile.ZipFile(io.BytesIO(response.content)) as zf:
-                _CORP_CODE_CACHE.write_bytes(zf.read("CORPCODE.xml"))
-        root = ElementTree.fromstring(_CORP_CODE_CACHE.read_bytes())
-        for corp in root.findall("list"):
-            if (corp.findtext("stock_code") or "").strip() == stock_code:
-                return (corp.findtext("corp_code") or "").strip()
-        raise ValueError(f"OpenDART corp_code를 찾지 못함: stock_code={stock_code}")
+        self._ensure_corp_code_cache(stock_code)
+        found = _scan_corp_code_cache(stock_code)
+        if found is None:
+            raise ValueError(f"OpenDART corp_code를 찾지 못함: stock_code={stock_code}")
+        return found[0]
 
     def get_corp_name_for_stock_code(self, stock_code: str) -> str:
         """corpCode.xml이 들고 있는 정식 회사명(`corp_name`). 위
@@ -170,13 +202,9 @@ class OpenDartClient:
         2026-12-14 추가 — EdgarClient.get_company_name_for_ticker와 같은
         이유(배치 저장 결과의 `company`가 늘 빈 문자열이었음). 못 찾으면
         빈 문자열 — 예외로 배치를 깨지 않는다."""
-        if not _CORP_CODE_CACHE.exists():
-            self.get_corp_code_for_stock_code(stock_code)  # 캐시 생성만 재사용
-        root = ElementTree.fromstring(_CORP_CODE_CACHE.read_bytes())
-        for corp in root.findall("list"):
-            if (corp.findtext("stock_code") or "").strip() == stock_code:
-                return (corp.findtext("corp_name") or "").strip()
-        return ""
+        self._ensure_corp_code_cache(stock_code)
+        found = _scan_corp_code_cache(stock_code)
+        return "" if found is None else found[1]
 
     def get_disclosures(
         self, corp_code: str, as_of: date, *, bgn_de: date, report_type: str = "A",
