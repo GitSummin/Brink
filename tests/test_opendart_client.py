@@ -146,3 +146,72 @@ def test_document_text_error_body_still_reports_status(monkeypatch, tmp_path):
     assert "document.xml" in msg
     assert "014" in msg
     assert "20260312001037" in msg
+
+
+# corpCode 캐시 조회는 29MB XML을 통째로 DOM에 올렸다 — 실측 피크 261MB.
+# 컨테이너 기준선 280MB에 얹히면 Railway Free의 512MB를 정확히 때려
+# OOM으로 죽고, 사용자에게는 `502 upstream error`로 보였다. 한국 신규
+# 발행사 분석이 **배포 환경에서만** 5분쯤 돌다 끊기던 원인이다
+# (2026-12-18). 로컬에서는 메모리가 넉넉해 끝까지 드러나지 않았다.
+
+def _write_corpcode_cache(path, entries: int, target: str, target_name: str) -> None:
+    """실제 corpCode.xml과 같은 모양의 합성 캐시. 찾는 종목을 **맨 끝**에
+    두어, 전체를 훑어야만 찾도록 한다(일찍 break해서 통과하는 것 방지)."""
+    with path.open("w", encoding="utf-8") as f:
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n<result>\n')
+        for i in range(entries):
+            # 100000~999999만 쓴다 — 0으로 시작하는 실제 종목코드와 절대
+            # 겹치지 않게. (처음엔 i % 1000000으로 써서 i=51910이 찾는
+            # 종목과 충돌해 엉뚱한 항목을 집었다.)
+            f.write(f"<list><corp_code>{i:08d}</corp_code>"
+                    f"<corp_name>회사{i}</corp_name>"
+                    f"<stock_code>{i % 900000 + 100000:06d}</stock_code>"
+                    f"<modify_date>20260101</modify_date></list>\n")
+        f.write(f"<list><corp_code>00356361</corp_code>"
+                f"<corp_name>{target_name}</corp_name>"
+                f"<stock_code>{target}</stock_code>"
+                f"<modify_date>20260101</modify_date></list>\n</result>\n")
+
+
+def test_corp_code_lookup_streams_instead_of_loading_whole_file(monkeypatch, tmp_path):
+    """조회 피크 메모리가 **파일 크기에 비례하지 않아야** 한다.
+
+    예전 구현(ElementTree.fromstring)은 파일의 8~9배를 썼다. 이 테스트를
+    두고 구현을 되돌리면 피크가 파일 크기를 훌쩍 넘어 실패한다(교란 확인).
+    """
+    import tracemalloc
+    import app.ingestion.opendart_client as mod
+
+    cache = tmp_path / "corpcode.xml"
+    _write_corpcode_cache(cache, 60_000, "051910", "LG화학")
+    size = cache.stat().st_size
+    monkeypatch.setattr(mod, "_CORP_CODE_CACHE", cache)
+
+    tracemalloc.start()
+    found = mod._scan_corp_code_cache("051910")
+    peak = tracemalloc.get_traced_memory()[1]
+    tracemalloc.stop()
+
+    assert found == ("00356361", "LG화학")       # 끝까지 훑어 제대로 찾았는지
+    assert size > 3_000_000, "합성 캐시가 너무 작으면 차이가 드러나지 않는다"
+    assert peak < size / 4, (
+        f"조회 피크 {peak/1024/1024:.1f}MB가 파일 {size/1024/1024:.1f}MB에 비례한다 — "
+        "전체를 DOM에 올리고 있다(Railway Free 512MB에서 OOM난 그 코드)"
+    )
+
+
+def test_corp_code_lookup_returns_expected_fields(monkeypatch, tmp_path):
+    """스트리밍으로 바꾼 뒤에도 corp_code·corp_name을 둘 다 바르게 돌려주고,
+    없는 종목코드에는 각각 예외와 빈 문자열이어야 한다."""
+    import app.ingestion.opendart_client as mod
+
+    cache = tmp_path / "corpcode.xml"
+    _write_corpcode_cache(cache, 50, "051910", "LG화학")
+    monkeypatch.setattr(mod, "_CORP_CODE_CACHE", cache)
+    client = mod.OpenDartClient(api_key="test-key")
+
+    assert client.get_corp_code_for_stock_code("051910") == "00356361"
+    assert client.get_corp_name_for_stock_code("051910") == "LG화학"
+    assert client.get_corp_name_for_stock_code("999999") == ""
+    with pytest.raises(ValueError, match="corp_code를 찾지 못함"):
+        client.get_corp_code_for_stock_code("999999")
